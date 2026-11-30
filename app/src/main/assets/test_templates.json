@@ -77,6 +77,111 @@
           "minutes": 11
         }
       ]
+    },
+    "FBN_HCP_APTITUDE": {
+      "title": "HCP First Bank Aptitude Test Mock",
+      "company_id": "FBN",
+      "company": "First Bank of Nigeria",
+      "provider": "HCP (Human Capital Partners)",
+      "sections": [
+        {
+          "section": "Numerical Reasoning",
+          "count": 15,
+          "minutes": 18
+        },
+        {
+          "section": "Verbal Reasoning",
+          "count": 15,
+          "minutes": 18
+        },
+        {
+          "section": "Logical Reasoning",
+          "count": 10,
+          "minutes": 12
+        },
+        {
+          "section": "Banking Awareness",
+          "count": 10,
+          "minutes": 12
+        }
+      ]
+    },
+    "DEL_APTITUDE": {
+      "title": "Deloitte Aptitude Test Mock",
+      "company_id": "DEL",
+      "company": "Deloitte",
+      "provider": "TestStreams sample",
+      "sections": [
+        {
+          "section": "Numerical Reasoning",
+          "count": 20,
+          "minutes": 20
+        },
+        {
+          "section": "Verbal Reasoning",
+          "count": 20,
+          "minutes": 10
+        }
+      ],
+      "source": "https://www.teststreams.com/"
+    },
+    "KPMG_APTITUDE": {
+      "title": "KPMG Graduate Aptitude Mock",
+      "company_id": "KPMG",
+      "company": "KPMG",
+      "provider": "PM Tutor / POeTSolvers sample",
+      "sections": [
+        {
+          "section": "Numerical Reasoning",
+          "count": 10,
+          "minutes": 15
+        },
+        {
+          "section": "Logical Reasoning",
+          "count": 10,
+          "minutes": 15
+        },
+        {
+          "section": "Verbal Reasoning",
+          "count": 24,
+          "minutes": 30
+        }
+      ],
+      "source": "https://www.pmtutor.org/"
+    },
+    "PTB_GRADUATE_TRAINEE": {
+      "title": "Premium Trust Bank Graduate Trainee Mock",
+      "company_id": "PTB",
+      "company": "Premium Trust Bank",
+      "provider": "In-house / getpastquestions.com.ng",
+      "sections": [
+        {
+          "section": "Numerical Reasoning",
+          "count": 50,
+          "minutes": 30
+        },
+        {
+          "section": "Verbal Reasoning",
+          "count": 50,
+          "minutes": 30
+        },
+        {
+          "section": "Logical Reasoning",
+          "count": 50,
+          "minutes": 30
+        },
+        {
+          "section": "Banking Awareness",
+          "count": 50,
+          "minutes": 30
+        },
+        {
+          "section": "Computer Knowledge",
+          "count": 50,
+          "minutes": 30
+        }
+      ],
+      "source": "https://getpastquestions.com.ng/"
     }
   }
 }
