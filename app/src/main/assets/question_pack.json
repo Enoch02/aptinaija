@@ -16104,6 +16104,2460 @@
       ],
       "source": "https://getpastquestions.com.ng/",
       "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0001",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A rectangle is twice as long as it is wide. If its width is a, what is the length of a diagonal?",
+      "options": [
+        "a√3",
+        "a√5",
+        "2a",
+        "3a"
+      ],
+      "answer": 1,
+      "explanation": "The length is 2a. By Pythagoras, the diagonal is √(a² + (2a)²) = √(5a²) = a√5.",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "pythagoras"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0002",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Last year Jose sold a painting for $2,000. If he made a 25% profit on the sale, how much had he paid for the painting?",
+      "options": [
+        "$1,200",
+        "$1,500",
+        "$1,600",
+        "$2,400"
+      ],
+      "answer": 2,
+      "explanation": "If the cost was x, then 1.25x = 2,000, so x = 2,000 ÷ 1.25 = $1,600.",
+      "difficulty": "easy",
+      "tags": [
+        "percentage",
+        "profit-and-loss"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0003",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A lacrosse team used 74% of the money it raised to buy uniforms and 18% for equipment. The remaining $216 was spent on a party. How much money did the team raise?",
+      "options": [
+        "$2,400",
+        "$2,500",
+        "$2,700",
+        "$3,000"
+      ],
+      "answer": 2,
+      "explanation": "The party used 100% - 74% - 18% = 8% of the money. If 8% is $216, the total is 216 ÷ 0.08 = $2,700.",
+      "difficulty": "medium",
+      "tags": [
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0004",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "The length of a rectangle is four times its width. If its area is 144, what is its perimeter?",
+      "options": [
+        "30",
+        "48",
+        "60",
+        "96"
+      ],
+      "answer": 2,
+      "explanation": "Let the width be w. Then 4w² = 144, so w = 6 and the length is 24. The perimeter is 2(6 + 24) = 60.",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "area-and-perimeter"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0005",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "The angles of a triangle are in the ratio 1:2:3. If the perimeter is 30 + 10√3, what is the length of the smallest side?",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "20"
+      ],
+      "answer": 0,
+      "explanation": "The angles are 30°, 60° and 90°, so the sides are x, x√3 and 2x. Then x(3 + √3) = 30 + 10√3, giving x = 10. The smallest side is 10.",
+      "difficulty": "hard",
+      "tags": [
+        "geometry",
+        "triangles"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0006",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "In a right triangle, the difference between the two smaller angles is 20°. What is the measure of the smallest angle?",
+      "options": [
+        "30°",
+        "35°",
+        "40°",
+        "45°"
+      ],
+      "answer": 1,
+      "explanation": "The two smaller angles add to 90°. If they differ by 20°, they are 55° and 35°. The smallest is 35°.",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0007",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A cash box contains some money. Ann takes half of the money plus $1. Dan then takes half of the remaining money plus $1. Stan takes the last $11. How much money was in the box at the start?",
+      "options": [
+        "$38",
+        "$40",
+        "$45",
+        "$50"
+      ],
+      "answer": 3,
+      "explanation": "Work backwards. Before Stan took $11, Dan had left $11. Before Dan's extra $1, the amount was $12, which was half of what Ann left, so Ann left $24. Before Ann's extra $1, the amount was $25, which was half the original, so the original was $50.",
+      "difficulty": "hard",
+      "tags": [
+        "working-backwards",
+        "algebra"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0008",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Ten basketball players each shot 100 free throws. Their average was 75 baskets. When the highest and lowest scores were removed, the remaining eight players averaged 79. What is the smallest number of baskets anyone could have made?",
+      "options": [
+        "14",
+        "16",
+        "18",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "The ten players made 10 x 75 = 750 baskets. The remaining eight made 8 x 79 = 632, so the two removed players made 118. If the highest score was 100, the lowest was at least 18.",
+      "difficulty": "hard",
+      "tags": [
+        "averages",
+        "statistics"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0009",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Karen receives $5 every time she wins a game and pays $2 every time she loses. The ratio of wins to losses is 3:2, and her net winnings are $66. How many games did she play?",
+      "options": [
+        "30",
+        "35",
+        "40",
+        "45"
+      ],
+      "answer": 0,
+      "explanation": "Let wins be 3x and losses 2x. Net winnings are 5(3x) - 2(2x) = 11x = 66, so x = 6. She played 5x = 30 games.",
+      "difficulty": "medium",
+      "tags": [
+        "ratio",
+        "algebra"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0010",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Since 1950, Martin has gained 2 pounds every year. In 1980 he was 40% heavier than in 1950. What percent of his 1995 weight was his 1980 weight?",
+      "options": [
+        "80%",
+        "85%",
+        "87.5%",
+        "90%"
+      ],
+      "answer": 2,
+      "explanation": "By 1980 he had gained 60 pounds, which was 40% of his 1950 weight, so his 1950 weight was 150 pounds. His 1980 weight was 210 pounds and his 1995 weight was 240 pounds. 210/240 = 87.5%.",
+      "difficulty": "hard",
+      "tags": [
+        "percentage",
+        "ratios"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0011",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Henry drove 100 miles to visit a friend. If he had driven 8 miles per hour faster, he would have arrived in 5/6 of the time he actually took. How many minutes did the trip take?",
+      "options": [
+        "100",
+        "120",
+        "125",
+        "150"
+      ],
+      "answer": 3,
+      "explanation": "Let his speed be v. Then 100/(v + 8) = (5/6)(100/v), so 6v = 5v + 40 and v = 40 mph. The time was 100/40 = 2.5 hours = 150 minutes.",
+      "difficulty": "hard",
+      "tags": [
+        "speed-distance-time",
+        "algebra"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0012",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Two printing presses working together can complete a job in 2.5 hours. Working alone, press A can do the job in 10 hours. How many hours will press B take to do the job alone?",
+      "options": [
+        "10/3",
+        "4",
+        "5",
+        "25/4"
+      ],
+      "answer": 0,
+      "explanation": "In one hour the presses complete 1/2.5 = 2/5 of the job. Press A completes 1/10, so press B completes 2/5 - 1/10 = 3/10. Press B alone takes 10/3 hours.",
+      "difficulty": "medium",
+      "tags": [
+        "work-rate",
+        "fractions"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0013",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Ace Marketing's total business is $82,041. Aardvark Cellular accounts for $44,089. Approximately what percentage of the total is Aardvark Cellular?",
+      "options": [
+        "49%",
+        "50%",
+        "54%",
+        "57%"
+      ],
+      "answer": 2,
+      "explanation": "44,089 ÷ 82,041 ≈ 0.537, which is approximately 54%.",
+      "difficulty": "medium",
+      "tags": [
+        "data-interpretation",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0014",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Ace Marketing's total business is $82,041. Blue Arrow accounts for $21,659. Approximately what percentage of the total is Blue Arrow?",
+      "options": [
+        "18%",
+        "22%",
+        "26%",
+        "30%"
+      ],
+      "answer": 2,
+      "explanation": "21,659 ÷ 82,041 ≈ 0.264, which is approximately 26%.",
+      "difficulty": "medium",
+      "tags": [
+        "data-interpretation",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0015",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Ace Marketing's total business is $82,041. Aardvark accounts for 54% and Blue Arrow for 26%. Approximately what percentage is left for the three smallest clients?",
+      "options": [
+        "16%",
+        "18%",
+        "20%",
+        "22%"
+      ],
+      "answer": 2,
+      "explanation": "The three smallest clients account for 100% - 54% - 26% = 20%.",
+      "difficulty": "easy",
+      "tags": [
+        "data-interpretation",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0016",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "In Q4 2005, SleazyJet carried 10,000 passengers to London, 14,000 to Paris, 20,000 to Rome and 7,000 to Berlin. Approximately what fraction of these passengers flew to Berlin?",
+      "options": [
+        "1/8",
+        "1/7",
+        "1/5",
+        "1/4"
+      ],
+      "answer": 1,
+      "explanation": "The total was 10,000 + 14,000 + 20,000 + 7,000 = 51,000. Berlin's share was 7,000/51,000 = 1/7.",
+      "difficulty": "medium",
+      "tags": [
+        "data-interpretation",
+        "fractions"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0017",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "SleazyJet carried 12,000 passengers to Rome in Q2 2004 and 13,000 in Q2 2005. How many more passengers travelled to Rome in Q2 2005?",
+      "options": [
+        "1,000",
+        "2,000",
+        "3,000",
+        "5,000"
+      ],
+      "answer": 0,
+      "explanation": "13,000 - 12,000 = 1,000 more passengers.",
+      "difficulty": "easy",
+      "tags": [
+        "data-interpretation",
+        "subtraction"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0018",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "In Q2 2004, SleazyJet carried 18,000 passengers to London and 10,000 to Paris. What was the ratio of London passengers to Paris passengers?",
+      "options": [
+        "0.75:1",
+        "1.8:1",
+        "2:1",
+        "2.2:1"
+      ],
+      "answer": 1,
+      "explanation": "18,000 : 10,000 simplifies to 1.8 : 1.",
+      "difficulty": "easy",
+      "tags": [
+        "data-interpretation",
+        "ratio"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0019",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "In Q4 2004, SleazyJet carried 11,000 passengers to London, 14,000 to Paris, 13,000 to Rome and 8,000 to Berlin. How many passengers travelled in that quarter?",
+      "options": [
+        "42,000",
+        "43,000",
+        "44,000",
+        "46,000"
+      ],
+      "answer": 3,
+      "explanation": "11,000 + 14,000 + 13,000 + 8,000 = 46,000.",
+      "difficulty": "easy",
+      "tags": [
+        "data-interpretation",
+        "addition"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0020",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A dealer sold 10,804 FreeRangers. Twenty percent were fitted with body kits costing $350 each, and the profit margin on body kits is 30%. If the dealer doubled the number of body kits fitted, how much extra profit would be generated?",
+      "options": [
+        "$113,400",
+        "$226,800",
+        "$453,600",
+        "$500,000"
+      ],
+      "answer": 1,
+      "explanation": "Twenty percent of 10,804 is about 2,161. Revenue is 2,161 x $350 = $756,350, and 30% profit is about $226,905, or about $226,800. Doubling the number adds the same profit again.",
+      "difficulty": "hard",
+      "tags": [
+        "data-interpretation",
+        "percentage",
+        "profit-and-loss"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0021",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A dealer sold 10,804 FreeRangers. Fifty percent had cruise control costing $220, and the profit margin is 40%. What profit, in millions of dollars, came from cruise control on the FreeRanger?",
+      "options": [
+        "0.21",
+        "0.36",
+        "0.48",
+        "0.61"
+      ],
+      "answer": 2,
+      "explanation": "Fifty percent of 10,804 is 5,402. Revenue is 5,402 x $220 = $1,188,440. Forty percent profit is about $475,376, or $0.48 million.",
+      "difficulty": "hard",
+      "tags": [
+        "data-interpretation",
+        "percentage",
+        "profit-and-loss"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0022",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A dealer sold 10,804 FreeRangers. Sixty percent were fitted with alloy wheels costing $210 each. What total revenue, in millions of dollars, did the alloy wheels generate?",
+      "options": [
+        "1.28",
+        "1.30",
+        "1.36",
+        "1.41"
+      ],
+      "answer": 2,
+      "explanation": "Sixty percent of 10,804 is about 6,482. Revenue is 6,482 x $210 = $1,361,220, or about $1.36 million.",
+      "difficulty": "hard",
+      "tags": [
+        "data-interpretation",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0023",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A dealer sold 10,804 FreeRangers. If 50% of the customers specified cruise control, how many customers specified it?",
+      "options": [
+        "2,566",
+        "4,861",
+        "5,320",
+        "5,402"
+      ],
+      "answer": 3,
+      "explanation": "Fifty percent of 10,804 is 5,402.",
+      "difficulty": "easy",
+      "tags": [
+        "data-interpretation",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0024",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A dealer sold 7,762 SportRangers. Sixty percent were fitted with body kits costing $350 each, and the profit margin is 30%. What profit, in millions of dollars, came from those body kits?",
+      "options": [
+        "0.36",
+        "0.49",
+        "1.48",
+        "4.80"
+      ],
+      "answer": 1,
+      "explanation": "Sixty percent of 7,762 is about 4,657. Revenue is 4,657 x $350 = $1,629,950. Thirty percent profit is about $488,985, or $0.49 million.",
+      "difficulty": "hard",
+      "tags": [
+        "data-interpretation",
+        "percentage",
+        "profit-and-loss"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0025",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Identify the missing number in the series: 100, 96, 91, 85, ?",
+      "options": [
+        "74",
+        "75",
+        "78",
+        "79"
+      ],
+      "answer": 2,
+      "explanation": "The differences are -4, -5, -6, so the next difference is -7. 85 - 7 = 78.",
+      "difficulty": "easy",
+      "tags": [
+        "number-series"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0026",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Identify the missing number in the series: 11, 16, 26, 41, ?",
+      "options": [
+        "51",
+        "56",
+        "61",
+        "66"
+      ],
+      "answer": 3,
+      "explanation": "The differences are +5, +10, +15, so the next difference is +25. 41 + 25 = 66.",
+      "difficulty": "medium",
+      "tags": [
+        "number-series"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0027",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Identify the missing number in the series: 5, 12, 19, 26, ?",
+      "options": [
+        "31",
+        "33",
+        "34",
+        "35"
+      ],
+      "answer": 1,
+      "explanation": "Each number increases by 7, so the next number is 26 + 7 = 33.",
+      "difficulty": "easy",
+      "tags": [
+        "number-series"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0028",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Anna bought $4,000 of company stock. She sold 75% of it when the value doubled, and the remainder when the value was four times the purchase price. What was her total profit?",
+      "options": [
+        "$4,000",
+        "$5,000",
+        "$6,000",
+        "$6,750"
+      ],
+      "answer": 2,
+      "explanation": "She sold $3,000 worth at double price for $6,000. The remaining $1,000 worth sold at four times price for $4,000. Total cash was $10,000, so profit was $10,000 - $4,000 = $6,000.",
+      "difficulty": "medium",
+      "tags": [
+        "profit-and-loss",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0029",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A shop sold 1,000 copies of a CD. Forty percent were sold at a 50% discount, 10% at a 20% discount, and the rest at the full price of $10. What was the total revenue?",
+      "options": [
+        "$7,200",
+        "$7,500",
+        "$7,800",
+        "$8,000"
+      ],
+      "answer": 2,
+      "explanation": "400 copies sold for $5 each = $2,000. 100 copies sold for $8 each = $800. 500 copies sold for $10 each = $5,000. Total = $7,800.",
+      "difficulty": "medium",
+      "tags": [
+        "percentage",
+        "discount"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0030",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Anna receives $400 worth of stock plus a 12% bonus. John receives $300 worth plus a 20% bonus. What is the difference between the two bonuses?",
+      "options": [
+        "$10",
+        "$12",
+        "$14",
+        "$20"
+      ],
+      "answer": 1,
+      "explanation": "Anna's bonus is 12% of $400 = $48. John's bonus is 20% of $300 = $60. The difference is $12.",
+      "difficulty": "easy",
+      "tags": [
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0031",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Components X, Y and Z are ordered in the ratio 1:5:4. How many Z components are in an order of 8,000 components?",
+      "options": [
+        "1,600",
+        "1,800",
+        "3,200",
+        "6,400"
+      ],
+      "answer": 2,
+      "explanation": "The total number of ratio parts is 1 + 5 + 4 = 10. One part is 8,000 ÷ 10 = 800. Z is 4 parts, so 4 x 800 = 3,200.",
+      "difficulty": "medium",
+      "tags": [
+        "ratio"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0032",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A bank offers 10% interest per year, added once a year. Another bank offers 10% per year, added every six months. What is the difference in interest on $800 after one year?",
+      "options": [
+        "$2.00",
+        "$2.20",
+        "$2.40",
+        "$4.00"
+      ],
+      "answer": 0,
+      "explanation": "The first bank pays $800 x 1.10 = $880. The second pays 5% twice: $800 x 1.05 x 1.05 = $882. The difference is $2.00.",
+      "difficulty": "medium",
+      "tags": [
+        "compound-interest",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0033",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "It costs a manufacturer $4.50 per component for the first 500 components. Each later component costs one-fifth as much. How much does it cost to make 4,000 components?",
+      "options": [
+        "$4,600",
+        "$5,200",
+        "$5,400",
+        "$5,600"
+      ],
+      "answer": 2,
+      "explanation": "The first 500 cost 500 x $4.50 = $2,250. The next 3,500 cost 3,500 x $0.90 = $3,150. Total = $5,400.",
+      "difficulty": "medium",
+      "tags": [
+        "cost",
+        "arithmetic"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0034",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "In a table, each number in the bottom row is 13 more than the number above it. The top row is 2, 6, 44, 8, 10 and the bottom row is 15, 19, ?, 21, 23. What is the missing number?",
+      "options": [
+        "55",
+        "57",
+        "66",
+        "72"
+      ],
+      "answer": 1,
+      "explanation": "The missing number is 44 + 13 = 57.",
+      "difficulty": "easy",
+      "tags": [
+        "number-pattern",
+        "addition"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0035",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A trader borrows ₦250,000 at 8% simple interest per year for 3 years. How much interest does the trader pay?",
+      "options": [
+        "₦20,000",
+        "₦40,000",
+        "₦60,000",
+        "₦80,000"
+      ],
+      "answer": 2,
+      "explanation": "Simple interest is principal x rate x time = 250,000 x 0.08 x 3 = ₦60,000.",
+      "difficulty": "medium",
+      "tags": [
+        "simple-interest"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0036",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Three partners share a profit in the ratio 2:3:5. If the smallest share is ₦24,000, what is the total profit?",
+      "options": [
+        "₦96,000",
+        "₦108,000",
+        "₦120,000",
+        "₦144,000"
+      ],
+      "answer": 2,
+      "explanation": "Two ratio parts equal ₦24,000, so one part is ₦12,000. Total parts = 2 + 3 + 5 = 10, so total profit = 10 x ₦12,000 = ₦120,000.",
+      "difficulty": "medium",
+      "tags": [
+        "ratio"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0037",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A trader bought an item for ₦1,200 and sold it for ₦1,500. What was the percentage increase in price?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "35%"
+      ],
+      "answer": 1,
+      "explanation": "The increase is ₦300. 300 ÷ 1,200 = 0.25, or 25%.",
+      "difficulty": "easy",
+      "tags": [
+        "percentage",
+        "profit-and-loss"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0038",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A car travels from town A to town B at 60 km/h and returns along the same road at 40 km/h. What is the average speed for the whole journey?",
+      "options": [
+        "45 km/h",
+        "48 km/h",
+        "50 km/h",
+        "52 km/h"
+      ],
+      "answer": 1,
+      "explanation": "Average speed for equal distances is 2ab/(a + b) = (2 x 60 x 40)/(60 + 40) = 4,800/100 = 48 km/h.",
+      "difficulty": "medium",
+      "tags": [
+        "speed-distance-time",
+        "averages"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0039",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Six workers can complete a job in 8 days. How long will four workers take to complete the same job at the same rate?",
+      "options": [
+        "10 days",
+        "12 days",
+        "14 days",
+        "16 days"
+      ],
+      "answer": 1,
+      "explanation": "The job needs 6 x 8 = 48 worker-days. With four workers, the time is 48 ÷ 4 = 12 days.",
+      "difficulty": "easy",
+      "tags": [
+        "work-rate",
+        "ratio"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0040",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A 40-litre mixture contains 20% alcohol. How much water must be added to make the mixture 10% alcohol?",
+      "options": [
+        "20 litres",
+        "30 litres",
+        "40 litres",
+        "50 litres"
+      ],
+      "answer": 2,
+      "explanation": "The mixture contains 8 litres of alcohol. For this to be 10% of the new mixture, the new total must be 80 litres. Add 80 - 40 = 40 litres of water.",
+      "difficulty": "medium",
+      "tags": [
+        "mixtures",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0041",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A trader buys goods for ₦8,000 and sells them for ₦9,600. What is the profit percentage?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "answer": 1,
+      "explanation": "Profit is ₦1,600. 1,600 ÷ 8,000 = 0.20, or 20%.",
+      "difficulty": "easy",
+      "tags": [
+        "profit-and-loss",
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0042",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A bag contains 4 red balls and 6 blue balls. If one ball is drawn at random, what is the probability that it is red?",
+      "options": [
+        "1/5",
+        "2/5",
+        "3/5",
+        "4/5"
+      ],
+      "answer": 1,
+      "explanation": "There are 10 balls in total and 4 are red. The probability is 4/10 = 2/5.",
+      "difficulty": "easy",
+      "tags": [
+        "probability"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0043",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "What is the area of a circle of radius 7 cm? Use π = 22/7.",
+      "options": [
+        "44 cm²",
+        "154 cm²",
+        "308 cm²",
+        "616 cm²"
+      ],
+      "answer": 1,
+      "explanation": "Area = πr² = (22/7) x 7 x 7 = 154 cm².",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "area-and-perimeter"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0044",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "What is the volume of a cylinder with radius 3 cm and height 10 cm? Use π = 3.14.",
+      "options": [
+        "94.2 cm³",
+        "188.4 cm³",
+        "282.6 cm³",
+        "314.0 cm³"
+      ],
+      "answer": 2,
+      "explanation": "Volume = πr²h = 3.14 x 3² x 10 = 3.14 x 9 x 10 = 282.6 cm³.",
+      "difficulty": "medium",
+      "tags": [
+        "geometry",
+        "volume"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0045",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A sum of ₦100,000 is invested at 10% compound interest per year for 2 years. What is the total interest earned?",
+      "options": [
+        "₦20,000",
+        "₦21,000",
+        "₦22,000",
+        "₦25,000"
+      ],
+      "answer": 1,
+      "explanation": "Amount = 100,000 x 1.10² = 121,000. Interest = 121,000 - 100,000 = ₦21,000.",
+      "difficulty": "medium",
+      "tags": [
+        "compound-interest"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0046",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "₦45,000 is shared among three people in the ratio 2:3:4. How much does the person with the largest share receive?",
+      "options": [
+        "₦10,000",
+        "₦15,000",
+        "₦20,000",
+        "₦25,000"
+      ],
+      "answer": 2,
+      "explanation": "Total parts = 9. One part = ₦45,000 ÷ 9 = ₦5,000. The largest share is 4 parts = ₦20,000.",
+      "difficulty": "easy",
+      "tags": [
+        "ratio"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0047",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "What is 15% of 420?",
+      "options": [
+        "42",
+        "60",
+        "63",
+        "70"
+      ],
+      "answer": 2,
+      "explanation": "10% of 420 is 42 and 5% is 21. 42 + 21 = 63.",
+      "difficulty": "easy",
+      "tags": [
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0048",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A train 150 metres long passes a pole in 12 seconds. What is its speed in kilometres per hour?",
+      "options": [
+        "36 km/h",
+        "45 km/h",
+        "50 km/h",
+        "54 km/h"
+      ],
+      "answer": 1,
+      "explanation": "Speed = 150/12 = 12.5 m/s. Multiply by 3.6 to get 45 km/h.",
+      "difficulty": "medium",
+      "tags": [
+        "speed-distance-time"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0049",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "One pipe fills a tank in 6 hours and another pipe empties it in 9 hours. If both pipes are open, how long will the tank take to fill?",
+      "options": [
+        "3 hours",
+        "6 hours",
+        "9 hours",
+        "18 hours"
+      ],
+      "answer": 3,
+      "explanation": "The net rate is 1/6 - 1/9 = 3/18 - 2/18 = 1/18 of the tank per hour. The tank fills in 18 hours.",
+      "difficulty": "medium",
+      "tags": [
+        "work-rate",
+        "fractions"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0050",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "What is the sum of the first 10 positive integers?",
+      "options": [
+        "45",
+        "50",
+        "55",
+        "60"
+      ],
+      "answer": 2,
+      "explanation": "The sum is 10 x 11 ÷ 2 = 55.",
+      "difficulty": "easy",
+      "tags": [
+        "number-series",
+        "arithmetic"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0051",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Three angles of a quadrilateral are 90°, 80° and 100°. What is the fourth angle?",
+      "options": [
+        "80°",
+        "90°",
+        "100°",
+        "110°"
+      ],
+      "answer": 1,
+      "explanation": "The angles of a quadrilateral add to 360°. The three known angles add to 270°, so the fourth is 360° - 270° = 90°.",
+      "difficulty": "easy",
+      "tags": [
+        "geometry",
+        "angles"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0052",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "If 2x + 3 = 17, what is the value of x?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Subtract 3 from both sides: 2x = 14. Divide by 2: x = 7.",
+      "difficulty": "easy",
+      "tags": [
+        "algebra"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0053",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "Simplify: 2/3 + 3/4",
+      "options": [
+        "5/7",
+        "17/12",
+        "3/2",
+        "19/12"
+      ],
+      "answer": 1,
+      "explanation": "The lowest common denominator is 12. 2/3 = 8/12 and 3/4 = 9/12, so the sum is 17/12.",
+      "difficulty": "easy",
+      "tags": [
+        "fractions"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0054",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A number is increased by 20% and then decreased by 20%. What is the net change?",
+      "options": [
+        "4% decrease",
+        "4% increase",
+        "no change",
+        "20% decrease"
+      ],
+      "answer": 0,
+      "explanation": "Multiply by 1.20 and then by 0.80: 1.20 x 0.80 = 0.96. The result is 96% of the original, which is a 4% decrease.",
+      "difficulty": "medium",
+      "tags": [
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0055",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "The sum of three consecutive integers is 72. What is the smallest of the three integers?",
+      "options": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "answer": 1,
+      "explanation": "Let the integers be x, x + 1 and x + 2. Then 3x + 3 = 72, so 3x = 69 and x = 23.",
+      "difficulty": "easy",
+      "tags": [
+        "algebra",
+        "number-series"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0056",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A car uses 8 litres of fuel per 100 km. How many litres will it use for a journey of 450 km?",
+      "options": [
+        "32 litres",
+        "36 litres",
+        "40 litres",
+        "45 litres"
+      ],
+      "answer": 1,
+      "explanation": "Fuel used = 450/100 x 8 = 4.5 x 8 = 36 litres.",
+      "difficulty": "easy",
+      "tags": [
+        "ratio",
+        "speed-distance-time"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0057",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "If $1 is worth ₦1,500, how many dollars can be bought with ₦45,000?",
+      "options": [
+        "$25",
+        "$30",
+        "$35",
+        "$45"
+      ],
+      "answer": 1,
+      "explanation": "$45,000 ÷ ₦1,500 = $30.",
+      "difficulty": "easy",
+      "tags": [
+        "ratio",
+        "currency"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0058",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A town's population is 2.4 million. If it grows by 5%, what is the new population?",
+      "options": [
+        "2.46 million",
+        "2.50 million",
+        "2.52 million",
+        "2.64 million"
+      ],
+      "answer": 2,
+      "explanation": "2.4 million x 1.05 = 2.52 million.",
+      "difficulty": "easy",
+      "tags": [
+        "percentage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0059",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "The mean of five numbers is 18. Four of the numbers are 15, 17, 19 and 20. What is the fifth number?",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "The total of the five numbers is 5 x 18 = 90. The four known numbers add to 71, so the fifth is 90 - 71 = 19.",
+      "difficulty": "medium",
+      "tags": [
+        "averages"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-QUA-0060",
+      "company_id": "NNPC",
+      "section": "Quantitative Analysis",
+      "stem": "A meeting starts at 2:45 p.m. and ends at 5:15 p.m. How long does the meeting last?",
+      "options": [
+        "120 minutes",
+        "135 minutes",
+        "150 minutes",
+        "165 minutes"
+      ],
+      "answer": 2,
+      "explanation": "From 2:45 to 5:15 is 2 hours 30 minutes, which is 150 minutes.",
+      "difficulty": "easy",
+      "tags": [
+        "time"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0001",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Which word can be formed using only the letters of MADELEINE?",
+      "options": [
+        "Deed",
+        "Date",
+        "Elder",
+        "Line"
+      ],
+      "answer": 3,
+      "explanation": "MADELEINE contains L, I, N and E. Deed needs two Ds, Date needs a T, and Elder needs an R.",
+      "difficulty": "medium",
+      "tags": [
+        "word-formation"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0002",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Which word can be formed using only the letters of ENVANGELISM?",
+      "options": [
+        "Manager",
+        "Glide",
+        "Slim",
+        "Every"
+      ],
+      "answer": 2,
+      "explanation": "ENVANGELISM contains S, L, I and M. Manager needs an R and two As, Glide needs a D, and Every needs an R and a Y.",
+      "difficulty": "medium",
+      "tags": [
+        "word-formation"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0003",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Which word can be formed using only the letters of DICTATION?",
+      "options": [
+        "Icon",
+        "Tate",
+        "Ione",
+        "Data"
+      ],
+      "answer": 0,
+      "explanation": "DICTATION contains I, C, O and N. Tate and Ione need an E, and Data needs two As.",
+      "difficulty": "medium",
+      "tags": [
+        "word-formation"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0004",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Which word can be formed using only the letters of ECONOMICS?",
+      "options": [
+        "Economical",
+        "Come",
+        "Cooks",
+        "Song"
+      ],
+      "answer": 1,
+      "explanation": "ECONOMICS contains C, O, M and E. Economical needs an A and an L, Cooks needs a K, and Song needs a G.",
+      "difficulty": "medium",
+      "tags": [
+        "word-formation"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0005",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "According to the passage, trespass can be either a criminal act or a civil wrong.",
+      "options": [
+        "True",
+        "False",
+        "Can't say"
+      ],
+      "answer": 0,
+      "explanation": "The passage says trespass can be a criminal act and can also be a civil wrong for which the owner may seek damages.",
+      "difficulty": "easy",
+      "tags": [
+        "reading-comprehension"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published",
+      "passage": "In law, trespass can be the criminal act of going into another person's land or property without the permission of the owner or lessee. It can also be a civil wrong for which the owner may seek damages through a lawsuit. Property owners and their agents may use only reasonable force to protect their property. Setting booby traps or shooting at trespassers is usually forbidden except in extreme circumstances. Not everyone who enters property is a trespasser: licensees have express permission, and invitees have a legal right to be there. A meter reader who is on the property to read the meter is an invitee."
+    },
+    {
+      "id": "NNPC-VER-0006",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Property owners may use whatever force they consider necessary against trespassers.",
+      "options": [
+        "True",
+        "False",
+        "Can't say"
+      ],
+      "answer": 1,
+      "explanation": "The passage says owners and their agents may use only reasonable force.",
+      "difficulty": "easy",
+      "tags": [
+        "reading-comprehension"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published",
+      "passage": "In law, trespass can be the criminal act of going into another person's land or property without the permission of the owner or lessee. It can also be a civil wrong for which the owner may seek damages through a lawsuit. Property owners and their agents may use only reasonable force to protect their property. Setting booby traps or shooting at trespassers is usually forbidden except in extreme circumstances. Not everyone who enters property is a trespasser: licensees have express permission, and invitees have a legal right to be there. A meter reader who is on the property to read the meter is an invitee."
+    },
+    {
+      "id": "NNPC-VER-0007",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "A meter reader who has a legal right to be on private property is an example of an invitee.",
+      "options": [
+        "True",
+        "False",
+        "Can't say"
+      ],
+      "answer": 0,
+      "explanation": "The passage says invitees have a legal right to be there, and gives a meter reader as an example.",
+      "difficulty": "easy",
+      "tags": [
+        "reading-comprehension"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published",
+      "passage": "In law, trespass can be the criminal act of going into another person's land or property without the permission of the owner or lessee. It can also be a civil wrong for which the owner may seek damages through a lawsuit. Property owners and their agents may use only reasonable force to protect their property. Setting booby traps or shooting at trespassers is usually forbidden except in extreme circumstances. Not everyone who enters property is a trespasser: licensees have express permission, and invitees have a legal right to be there. A meter reader who is on the property to read the meter is an invitee."
+    },
+    {
+      "id": "NNPC-VER-0008",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "The passage says that trespass laws are the same in every jurisdiction.",
+      "options": [
+        "True",
+        "False",
+        "Can't say"
+      ],
+      "answer": 1,
+      "explanation": "The passage says criminal and civil trespass laws vary from jurisdiction to jurisdiction.",
+      "difficulty": "easy",
+      "tags": [
+        "reading-comprehension"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published",
+      "passage": "In law, trespass can be the criminal act of going into another person's land or property without the permission of the owner or lessee. It can also be a civil wrong for which the owner may seek damages through a lawsuit. Property owners and their agents may use only reasonable force to protect their property. Setting booby traps or shooting at trespassers is usually forbidden except in extreme circumstances. Not everyone who enters property is a trespasser: licensees have express permission, and invitees have a legal right to be there. A meter reader who is on the property to read the meter is an invitee."
+    },
+    {
+      "id": "NNPC-VER-0009",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "The passage states that shooting at trespassers is always allowed.",
+      "options": [
+        "True",
+        "False",
+        "Can't say"
+      ],
+      "answer": 1,
+      "explanation": "The passage says shooting at trespassers is usually strictly forbidden except in extreme circumstances.",
+      "difficulty": "easy",
+      "tags": [
+        "reading-comprehension"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published",
+      "passage": "In law, trespass can be the criminal act of going into another person's land or property without the permission of the owner or lessee. It can also be a civil wrong for which the owner may seek damages through a lawsuit. Property owners and their agents may use only reasonable force to protect their property. Setting booby traps or shooting at trespassers is usually forbidden except in extreme circumstances. Not everyone who enters property is a trespasser: licensees have express permission, and invitees have a legal right to be there. A meter reader who is on the property to read the meter is an invitee."
+    },
+    {
+      "id": "NNPC-VER-0010",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "deplete : decrease ::",
+      "options": [
+        "overlook : find",
+        "shun : avoid",
+        "danger : evade",
+        "like : detest"
+      ],
+      "answer": 1,
+      "explanation": "Deplete and decrease are synonyms, just as shun and avoid are synonyms.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies",
+        "synonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0011",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "anaesthetic : numb ::",
+      "options": [
+        "vaccine : virus",
+        "disease : drug",
+        "sedative : drowsy",
+        "action : lunacy"
+      ],
+      "answer": 2,
+      "explanation": "An anaesthetic makes something numb, just as a sedative makes someone drowsy.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0012",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "evaporate : vapour ::",
+      "options": [
+        "centrifuge : gas",
+        "petrify : stone",
+        "saturate : fluid",
+        "corrode : acid"
+      ],
+      "answer": 1,
+      "explanation": "Vapour is the result of evaporation, just as stone is the result of petrifaction.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0013",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "welt : blow ::",
+      "options": [
+        "fall : height",
+        "strike : pain",
+        "stain : spill",
+        "throw : fly"
+      ],
+      "answer": 2,
+      "explanation": "A welt is the result of a blow, just as a stain is the result of a spill.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0014",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "paltry is to substantial as acute is to:",
+      "options": [
+        "angle",
+        "redundant",
+        "obtuse",
+        "sharp"
+      ],
+      "answer": 2,
+      "explanation": "Paltry and substantial are opposites, just as acute and obtuse are opposites.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies",
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0015",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "chapter is to book as colour is to:",
+      "options": [
+        "hue",
+        "artist",
+        "palette",
+        "spectrum"
+      ],
+      "answer": 3,
+      "explanation": "A book is divided into chapters, just as a spectrum is divided into colours.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0016",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "liability is to asset as expenditure is to:",
+      "options": [
+        "income",
+        "payments",
+        "benefit",
+        "costs"
+      ],
+      "answer": 0,
+      "explanation": "Liability and asset are opposites, just as expenditure and income are opposites.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies",
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0017",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "sculptor is to marble as painter is to:",
+      "options": [
+        "easel",
+        "artist",
+        "canvas",
+        "brush"
+      ],
+      "answer": 2,
+      "explanation": "A sculptor works with marble, just as a painter works with canvas.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0018",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "hold is to hatch as room is to:",
+      "options": [
+        "ship",
+        "window",
+        "space",
+        "door"
+      ],
+      "answer": 3,
+      "explanation": "A hatch is the entrance to a hold, just as a door is the entrance to a room.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0019",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "nile, amazon, rhine :",
+      "options": [
+        "baltic",
+        "michigan",
+        "danube",
+        "victoria"
+      ],
+      "answer": 2,
+      "explanation": "The first three are rivers. The Danube is also a river.",
+      "difficulty": "easy",
+      "tags": [
+        "analogies",
+        "classification"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0020",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "snake, lizard, tortoise :",
+      "options": [
+        "frog",
+        "crocodile",
+        "newt",
+        "toad"
+      ],
+      "answer": 1,
+      "explanation": "The first three are reptiles. The crocodile is also a reptile.",
+      "difficulty": "easy",
+      "tags": [
+        "analogies",
+        "classification"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0021",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "capricorn, aries, aquarius :",
+      "options": [
+        "gemini",
+        "zodiac",
+        "andromeda",
+        "astrology"
+      ],
+      "answer": 0,
+      "explanation": "The first three are signs of the zodiac. Gemini is also a sign of the zodiac.",
+      "difficulty": "easy",
+      "tags": [
+        "analogies",
+        "classification"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0022",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "ash, beech, elm :",
+      "options": [
+        "pine",
+        "cactus",
+        "ivy",
+        "oak"
+      ],
+      "answer": 3,
+      "explanation": "The first three are deciduous trees. The oak is also a deciduous tree.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies",
+        "classification"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0023",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "diamond, ruby, sapphire :",
+      "options": [
+        "gold",
+        "emerald",
+        "platinum",
+        "pearl"
+      ],
+      "answer": 1,
+      "explanation": "The first three are gemstones. The emerald is also a gemstone.",
+      "difficulty": "easy",
+      "tags": [
+        "analogies",
+        "classification"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0024",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "rook : chess ::",
+      "options": [
+        "cricket : ball",
+        "chip : poker",
+        "football : goal",
+        "swing : golf"
+      ],
+      "answer": 1,
+      "explanation": "A rook is used in chess, just as a chip is used in poker.",
+      "difficulty": "medium",
+      "tags": [
+        "analogies"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0025",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: heed",
+      "options": [
+        "ignore",
+        "express",
+        "converse",
+        "attend"
+      ],
+      "answer": 0,
+      "explanation": "To heed is to pay attention to. The opposite is to ignore.",
+      "difficulty": "easy",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0026",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: frustrate",
+      "options": [
+        "encourage",
+        "irritate",
+        "delay",
+        "block"
+      ],
+      "answer": 0,
+      "explanation": "To frustrate is to hinder or discourage. The opposite is to encourage.",
+      "difficulty": "easy",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0027",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: abandon",
+      "options": [
+        "keep",
+        "discover",
+        "recover",
+        "locate"
+      ],
+      "answer": 0,
+      "explanation": "To abandon is to leave behind or give up. The opposite is to keep.",
+      "difficulty": "easy",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0028",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: mordant",
+      "options": [
+        "gentle",
+        "harsh",
+        "biting",
+        "caustic"
+      ],
+      "answer": 0,
+      "explanation": "Mordant means biting or sharply critical. The opposite is gentle.",
+      "difficulty": "medium",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0029",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: dissonance",
+      "options": [
+        "note",
+        "conformist",
+        "chord",
+        "harmony"
+      ],
+      "answer": 3,
+      "explanation": "Dissonance is a lack of harmony. The opposite is harmony.",
+      "difficulty": "medium",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0030",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: refute",
+      "options": [
+        "confirm",
+        "deny",
+        "contradict",
+        "reject"
+      ],
+      "answer": 0,
+      "explanation": "To refute is to prove wrong. The opposite is to confirm or support.",
+      "difficulty": "medium",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0031",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: sedentary",
+      "options": [
+        "exciting",
+        "inanimate",
+        "wearisome",
+        "active"
+      ],
+      "answer": 3,
+      "explanation": "Sedentary means involving little physical activity. The opposite is active.",
+      "difficulty": "easy",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0032",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: compromise",
+      "options": [
+        "confrontation",
+        "concession",
+        "indulgence",
+        "allowance"
+      ],
+      "answer": 0,
+      "explanation": "A compromise is a settlement reached by mutual concession. The opposite is confrontation.",
+      "difficulty": "medium",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0033",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: opulence",
+      "options": [
+        "magnanimity",
+        "abstinence",
+        "moderation",
+        "poverty"
+      ],
+      "answer": 3,
+      "explanation": "Opulence means great wealth. The opposite is poverty.",
+      "difficulty": "medium",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0034",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most nearly opposite in meaning to: deliberate",
+      "options": [
+        "purposeful",
+        "conscious",
+        "accidental",
+        "intentional"
+      ],
+      "answer": 2,
+      "explanation": "Deliberate means done on purpose. The opposite is accidental.",
+      "difficulty": "easy",
+      "tags": [
+        "antonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0035",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to: mesmerize",
+      "options": [
+        "contradict",
+        "fascinate",
+        "attack",
+        "confuse"
+      ],
+      "answer": 1,
+      "explanation": "To mesmerize is to hold someone's attention completely, or to fascinate.",
+      "difficulty": "medium",
+      "tags": [
+        "synonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0036",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to: quirky",
+      "options": [
+        "appreciation",
+        "ungrateful",
+        "interruption",
+        "peculiar"
+      ],
+      "answer": 3,
+      "explanation": "Quirky means peculiar or unusual.",
+      "difficulty": "medium",
+      "tags": [
+        "synonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0037",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to: exonerate",
+      "options": [
+        "deteriorate",
+        "convey",
+        "deliberate",
+        "absolve"
+      ],
+      "answer": 3,
+      "explanation": "To exonerate is to clear someone of blame, or to absolve.",
+      "difficulty": "medium",
+      "tags": [
+        "synonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0038",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to: consecrate",
+      "options": [
+        "dedicate",
+        "decay",
+        "appease",
+        "plead"
+      ],
+      "answer": 0,
+      "explanation": "To consecrate is to dedicate something to a sacred purpose.",
+      "difficulty": "medium",
+      "tags": [
+        "synonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0039",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to: lament",
+      "options": [
+        "mourn",
+        "impulse",
+        "peril",
+        "fraud"
+      ],
+      "answer": 0,
+      "explanation": "To lament is to express grief or mourn.",
+      "difficulty": "easy",
+      "tags": [
+        "synonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0040",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to: abstruse",
+      "options": [
+        "simple",
+        "unadorned",
+        "painful",
+        "perplexing"
+      ],
+      "answer": 3,
+      "explanation": "Abstruse means difficult to understand, or perplexing.",
+      "difficulty": "medium",
+      "tags": [
+        "synonyms"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0001",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Watt's law states the relationship of power to energy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Watt's law relates power to current, voltage and resistance, not directly to energy.",
+      "difficulty": "easy",
+      "tags": [
+        "electrical"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0002",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Energy is equal to power multiplied by voltage.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Energy equals power multiplied by time. Power itself equals voltage multiplied by current.",
+      "difficulty": "easy",
+      "tags": [
+        "electrical",
+        "energy"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0003",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The capacity of a battery is measured in milliamperes.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Battery capacity is measured in ampere-hours, not milliamperes.",
+      "difficulty": "easy",
+      "tags": [
+        "electrical"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0004",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The joule is a unit of energy.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The joule is the SI unit of energy.",
+      "difficulty": "easy",
+      "tags": [
+        "energy"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0005",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "If you use 400 W of power for 30 hours, how much energy have you used?",
+      "options": [
+        "1.2 kWh",
+        "12 kWh",
+        "120 kWh",
+        "1,200 kWh"
+      ],
+      "answer": 1,
+      "explanation": "Energy = power x time = 400 W x 30 h = 12,000 Wh = 12 kWh.",
+      "difficulty": "easy",
+      "tags": [
+        "energy"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0006",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "At the end of 14 days, a utility bill shows that 18 kWh has been used. What is the average daily consumption?",
+      "options": [
+        "1.286 kWh",
+        "12.85 kWh",
+        "252 kWh",
+        "535 kWh"
+      ],
+      "answer": 0,
+      "explanation": "Average daily consumption is 18 kWh ÷ 14 days ≈ 1.286 kWh per day.",
+      "difficulty": "medium",
+      "tags": [
+        "energy",
+        "averages"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0007",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A 15 V source is connected across a 12 Ω resistor for three minutes. How much energy is used?",
+      "options": [
+        "0.938 Wh",
+        "5.6 Wh",
+        "56.25 Wh",
+        "938 Wh"
+      ],
+      "answer": 0,
+      "explanation": "Current = 15/12 = 1.25 A. Power = 15 x 1.25 = 18.75 W. Three minutes is 0.05 hours, so energy = 18.75 x 0.05 = 0.9375 Wh ≈ 0.938 Wh.",
+      "difficulty": "hard",
+      "tags": [
+        "electrical",
+        "energy"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0008",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A power supply provides 6 A for 3.5 hours. What is its ampere-hour rating?",
+      "options": [
+        "0.58 Ah",
+        "2.1 Ah",
+        "21 Ah",
+        "58 Ah"
+      ],
+      "answer": 2,
+      "explanation": "Ampere-hour rating = current x time = 6 A x 3.5 h = 21 Ah.",
+      "difficulty": "easy",
+      "tags": [
+        "electrical"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0009",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A power supply produces a 0.6 W output from a 0.7 W input. What is its efficiency?",
+      "options": [
+        "8.57%",
+        "42.85%",
+        "85.7%",
+        "4.28%"
+      ],
+      "answer": 2,
+      "explanation": "Efficiency = output/input = 0.6/0.7 ≈ 0.857, or 85.7%.",
+      "difficulty": "medium",
+      "tags": [
+        "electrical",
+        "efficiency"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0010",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "An appliance uses 350 W and runs continuously for 24 days. How many kilowatt-hours does it consume?",
+      "options": [
+        "20.16 kWh",
+        "201.6 kWh",
+        "2.01 kWh",
+        "8.4 kWh"
+      ],
+      "answer": 1,
+      "explanation": "Energy = 350 W x 24 h/day x 24 days = 201,600 Wh = 201.6 kWh.",
+      "difficulty": "medium",
+      "tags": [
+        "energy"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0011",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "What controls the way a computer system functions and provides a means for users to interact with it?",
+      "options": [
+        "The operating system",
+        "The motherboard",
+        "The platform",
+        "Application software"
+      ],
+      "answer": 0,
+      "explanation": "The operating system manages the computer's functions and provides the user interface.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0012",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "What is the difference between people with access to computers and the Internet and those without that access called?",
+      "options": [
+        "digital divide",
+        "Internet divide",
+        "Web divide",
+        "cyberway divide"
+      ],
+      "answer": 0,
+      "explanation": "This gap is known as the digital divide.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0013",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Servers are computers that provide resources to other computers connected to a:",
+      "options": [
+        "mainframe",
+        "supercomputer",
+        "network",
+        "client"
+      ],
+      "answer": 2,
+      "explanation": "A server provides resources to other computers over a network.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics",
+        "networking"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0014",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Word processing, spreadsheet and photo-editing programs are examples of:",
+      "options": [
+        "application software",
+        "system software",
+        "operating system software",
+        "platform software"
+      ],
+      "answer": 0,
+      "explanation": "These are application software because they help the user perform specific tasks.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics",
+        "software"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0015",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A gigabyte is approximately one billion:",
+      "options": [
+        "bits",
+        "kilobytes",
+        "bytes",
+        "megabytes"
+      ],
+      "answer": 2,
+      "explanation": "A gigabyte is approximately one billion bytes.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics",
+        "storage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0016",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "All of the following are input devices EXCEPT a:",
+      "options": [
+        "scanner",
+        "mouse",
+        "printer",
+        "keyboard"
+      ],
+      "answer": 2,
+      "explanation": "A printer is an output device. A scanner, mouse and keyboard are input devices.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics",
+        "hardware"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0017",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Computers use which language to process data?",
+      "options": [
+        "relational",
+        "megabyte",
+        "binary",
+        "processing"
+      ],
+      "answer": 2,
+      "explanation": "Computers process data using binary, which uses two states, 0 and 1.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0018",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In binary language, each letter, number and special character is made up of a unique combination of:",
+      "options": [
+        "eight bytes",
+        "eight characters",
+        "eight bits",
+        "eight kilobytes"
+      ],
+      "answer": 2,
+      "explanation": "A character is represented by eight bits, which is one byte.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0019",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which component is the heart of the computer, where most computing is done?",
+      "options": [
+        "Keyboard",
+        "Monitor",
+        "Central Processing Unit",
+        "Printer"
+      ],
+      "answer": 2,
+      "explanation": "The Central Processing Unit (CPU) performs the main processing work.",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics",
+        "hardware"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0020",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "1024 bytes equals:",
+      "options": [
+        "1 KB",
+        "1 MB",
+        "1 GB",
+        "1 TB"
+      ],
+      "answer": 0,
+      "explanation": "In binary storage, 1024 bytes equals 1 kilobyte (KB).",
+      "difficulty": "easy",
+      "tags": [
+        "computer-basics",
+        "storage"
+      ],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
     }
   ]
 }

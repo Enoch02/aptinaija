@@ -182,6 +182,30 @@
         }
       ],
       "source": "https://getpastquestions.com.ng/"
+    },
+    "NNPC_GT": {
+      "title": "NNPC Graduate Trainee Mock",
+      "company_id": "NNPC",
+      "company": "NNPC",
+      "provider": "In-house / Naira Bookstore",
+      "sections": [
+        {
+          "section": "Quantitative Analysis",
+          "count": 60,
+          "minutes": 60
+        },
+        {
+          "section": "Verbal Reasoning",
+          "count": 40,
+          "minutes": 40
+        },
+        {
+          "section": "General Knowledge",
+          "count": 20,
+          "minutes": 20
+        }
+      ],
+      "source": "https://nairabookstore.com/"
     }
   }
 }
