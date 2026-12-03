@@ -2078,6 +2078,1752 @@
       "status": "published"
     },
     {
+      "id": "SEP-SJT-0101",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "You observe a safety violation on the rig. What should you do?",
+      "options": [
+        "Ignore it if no one is watching",
+        "Report it to your supervisor immediately",
+        "Wait to see if it becomes a problem",
+        "Handle it yourself without telling anyone"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Report it to your supervisor immediately\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0102",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "A colleague is struggling with a task. What should you do?",
+      "options": [
+        "Let them figure it out on their own",
+        "Offer to help them",
+        "Tell the supervisor they can't do it",
+        "Do the task for them without asking"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Offer to help them\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0103",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "What is the most important priority in oil and gas operations?",
+      "options": [
+        "Production volume",
+        "Cost reduction",
+        "Safety",
+        "Speed"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Safety\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0104",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "Your supervisor asks you to perform a task that seems unsafe. What should you do?",
+      "options": [
+        "Do it anyway, they are the boss",
+        "Ask questions and request clarification",
+        "Refuse immediately",
+        "Find someone else to do it"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Ask questions and request clarification\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0105",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "In a team meeting, you disagree with a proposal. What should you do?",
+      "options": [
+        "Remain quiet",
+        "Express your concerns respectfully",
+        "Agree to avoid conflict",
+        "Argue aggressively"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Express your concerns respectfully\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0106",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "If you see a co-worker not wearing proper PPE, what should you do?",
+      "options": [
+        "Ignore it",
+        "Report it to the safety officer",
+        "Remind them of the requirement",
+        "Let the supervisor handle it"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Remind them of the requirement\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0107",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "Your team has a tight deadline, what is your best response?",
+      "options": [
+        "Work as efficiently as possible while maintaining quality",
+        "Rush through the work to meet the deadline",
+        "Ask for more time",
+        "Stop and ask for help immediately"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Work as efficiently as possible while maintaining quality\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0108",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "In the oil and gas industry, what is the primary role of a technical trainee?",
+      "options": [
+        "To manage projects",
+        "To learn and develop technical skills",
+        "To supervise senior staff",
+        "To handle public relations"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"To learn and develop technical skills\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0109",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "A situation arises where you need to make a decision but lack complete information. What should you do?",
+      "options": [
+        "Make a guess and hope for the best",
+        "Gather as much relevant information as possible then decide",
+        "Wait until you have every possible piece of information",
+        "Ask someone else to make the decision"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Gather as much relevant information as possible then decide\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0110",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "You notice a minor issue that could lead to a major problem later. What should you do?",
+      "options": [
+        "Report it immediately",
+        "Wait and see if it worsens",
+        "Fix it yourself if you can",
+        "Both A and C are appropriate"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Both A and C are appropriate\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0111",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "How would you handle working in a multicultural team environment?",
+      "options": [
+        "Stick to your own cultural practices",
+        "Be open, respectful, and learn from others",
+        "Avoid interaction",
+        "Only work with people who share your background"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Be open, respectful, and learn from others\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0112",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "Your work requires you to be on the rig for an extended period. What is the best way to maintain health and effectiveness?",
+      "options": [
+        "Ignore rest and work continuously",
+        "Prioritize sleep, nutrition, and exercise",
+        "Socialize with colleagues in the evenings",
+        "Focus only on work and nothing else"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Prioritize sleep, nutrition, and exercise\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0113",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "When learning a new technical procedure, what is the best approach?",
+      "options": [
+        "Memorize steps without understanding",
+        "Ask questions, practice, and learn the principles",
+        "Watch others and learn passively",
+        "Read the manual once and start working"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Ask questions, practice, and learn the principles\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0114",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "You notice that an incident report was filed inaccurately. What should you do?",
+      "options": [
+        "Ignore it",
+        "Correct the record and inform the appropriate person",
+        "Wait for someone else to notice",
+        "File a separate report without mentioning the discrepancy"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Correct the record and inform the appropriate person\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0115",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "In a fast-paced environment, what quality is most essential for success?",
+      "options": [
+        "Speed",
+        "Adaptability",
+        "Perfectionism",
+        "Independence"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Adaptability\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0116",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "A vendor offers you a gift. What should you do?",
+      "options": [
+        "Accept it as a friendly gesture",
+        "Reject it and report the offer to management",
+        "Accept it but don't tell anyone",
+        "Wait and see if others are accepting gifts"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Reject it and report the offer to management\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0117",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "What is the best way to build a good working relationship with your supervisor?",
+      "options": [
+        "Always agree with them",
+        "Keep them informed of your progress and ask for feedback",
+        "Avoid them unless necessary",
+        "Complete tasks without any communication"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Keep them informed of your progress and ask for feedback\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0118",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "What should you do if you make a mistake in a critical task?",
+      "options": [
+        "Try to hide it",
+        "Admit it promptly and work to correct it",
+        "Blame someone else",
+        "Wait to see if anyone notices"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Admit it promptly and work to correct it\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0119",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "When working on a complex project, the most effective strategy is:",
+      "options": [
+        "Start working immediately without planning",
+        "Create a plan, set milestones, and execute",
+        "Wait for instructions on every step",
+        "Work in isolation without collaboration"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Create a plan, set milestones, and execute\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0120",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "What is your approach to continuous learning?",
+      "options": [
+        "Learn only what is required for your job",
+        "Actively seek out new information and skills",
+        "Rely on your current knowledge",
+        "Learn from experience only"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Actively seek out new information and skills\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0121",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "A colleague takes credit for your work. What should you do?",
+      "options": [
+        "Let it go",
+        "Speak to the colleague privately",
+        "Immediately confront them publicly",
+        "Go directly to the supervisor without talking to the colleague"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Speak to the colleague privately\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0122",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "When asked to work on something outside your area of expertise, what should you do?",
+      "options": [
+        "Refuse the task",
+        "Accept the task and attempt to learn what is needed",
+        "Do it poorly and hope for the best",
+        "Ask someone else to do it for you"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Accept the task and attempt to learn what is needed\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0123",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "What is the best way to manage stress in a demanding technical role?",
+      "options": [
+        "Work longer hours to catch up",
+        "Practice good time management and seek support when needed",
+        "Ignore the stress and push through",
+        "Reduce work output"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Practice good time management and seek support when needed\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0124",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "You have multiple deadlines approaching. What should you do?",
+      "options": [
+        "Prioritize tasks and manage your time effectively",
+        "Do them all at the same time",
+        "Work on the easiest ones first",
+        "Ask others to complete some of your tasks"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Prioritize tasks and manage your time effectively\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0125",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "What does it mean to be \"proactive\" in a work environment?",
+      "options": [
+        "Waiting for instructions",
+        "Anticipating needs and taking initiative",
+        "Completing tasks as assigned",
+        "Following procedures exactly"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Anticipating needs and taking initiative\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0126",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "Why is teamwork important in the oil and gas industry?",
+      "options": [
+        "It makes work more enjoyable",
+        "It ensures safety and efficiency",
+        "It reduces training requirements",
+        "It allows for less responsibility"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"It ensures safety and efficiency\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0127",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "How would you handle working night shifts on a rig?",
+      "options": [
+        "Sleep during the day and maintain regular rest cycles",
+        "Stay awake and try to function",
+        "Rely on caffeine to stay alert",
+        "Avoid night shifts entirely if possible"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Sleep during the day and maintain regular rest cycles\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0128",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "You see a potential safety hazard that hasn't been reported. What should you do?",
+      "options": [
+        "Report it immediately to the safety team",
+        "Wait to see if it becomes dangerous",
+        "Fix it yourself",
+        "Tell a colleague and move on"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Report it immediately to the safety team\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0129",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "What should a trainee do to make a positive impression?",
+      "options": [
+        "Arrive late but work hard",
+        "Show enthusiasm, ask questions, and demonstrate willingness to learn",
+        "Only speak when spoken to",
+        "Focus solely on their own tasks"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Show enthusiasm, ask questions, and demonstrate willingness to learn\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-SJT-0130",
+      "company_id": "SEP",
+      "section": "Situational Judgement",
+      "stem": "What is the most important skill to develop during a graduate trainee program?",
+      "options": [
+        "Technical competence and professionalism",
+        "Speed in completing tasks",
+        "Ability to avoid responsibility",
+        "Memorization of procedures"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Technical competence and professionalism\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0131",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a major oil and gas producing region in Nigeria?",
+      "options": [
+        "Niger Delta",
+        "Jos Plateau",
+        "Obudu Plateau",
+        "Mambilla Plateau"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Niger Delta\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0132",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "OPEC stands for:",
+      "options": [
+        "Organization of Petroleum Exporting Countries",
+        "Organization of Petroleum Energy Countries",
+        "Organization of Petroleum Exporting Corporations",
+        "Organization of Petroleum Energy Corporations"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Organization of Petroleum Exporting Countries\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0133",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the full meaning of \"NCDMB\"?",
+      "options": [
+        "Nigerian Content Development and Monitoring Board",
+        "Nigerian Corporation for Development of Maritime Board",
+        "National Content Development and Management Board",
+        "Nigerian Content Development and Management Bureau"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Nigerian Content Development and Monitoring Board\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0134",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of these is a major oil and gas company in Nigeria?",
+      "options": [
+        "Seplat Energy",
+        "Jumia",
+        "MTN",
+        "Dangote Cement"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Seplat Energy\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0135",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The main regulatory body for the oil and gas industry in Nigeria is:",
+      "options": [
+        "Nigerian National Petroleum Corporation (NNPC)",
+        "Nigerian Communications Commission (NCC)",
+        "National Electricity Regulatory Commission (NERC)",
+        "Nigerian Copyright Commission (NCC)"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Nigerian National Petroleum Corporation (NNPC)\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0136",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the full meaning of \"LNG\"?",
+      "options": [
+        "Liquid Natural Gas",
+        "Light Natural Gas",
+        "Liquefied Natural Gas",
+        "Low Natural Gas"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Liquefied Natural Gas\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0137",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which country is the largest oil producer in Africa?",
+      "options": [
+        "South Africa",
+        "Nigeria",
+        "Angola",
+        "Egypt"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Nigeria\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0138",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"Gas Flaring\"?",
+      "options": [
+        "The process of burning natural gas",
+        "The process of releasing gas into the atmosphere",
+        "The process of compressing gas",
+        "The process of liquefying gas"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"The process of burning natural gas\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0139",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"Energy Transition\" refers to:",
+      "options": [
+        "Moving from fossil fuels to renewable energy sources",
+        "Transitioning from oil to gas",
+        "Shifting from renewable to fossil fuels",
+        "Moving to nuclear energy"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Moving from fossil fuels to renewable energy sources\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0140",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the headquarters of OPEC?",
+      "options": [
+        "Riyadh, Saudi Arabia",
+        "Vienna, Austria",
+        "Lagos, Nigeria",
+        "Houston, USA"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Vienna, Austria\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0141",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is NOT a renewable energy source?",
+      "options": [
+        "Solar",
+        "Wind",
+        "Natural Gas",
+        "Hydroelectric"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Natural Gas\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0142",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the current CEO of the Nigerian National Petroleum Company (NNPC) Limited?",
+      "options": [
+        "Mele Kyari",
+        "Godwin Emefiele",
+        "Amina Mohammed",
+        "Ngozi Okonjo-Iweala"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Mele Kyari\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0143",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "\"Nigerian Content\" policy in the oil and gas sector aims to:",
+      "options": [
+        "Increase foreign participation",
+        "Promote local content and participation",
+        "Reduce oil production",
+        "Increase gas flaring"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Promote local content and participation\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0144",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The Paris Agreement primarily concerns:",
+      "options": [
+        "Climate change and carbon emissions",
+        "Trade agreements",
+        "Nuclear non-proliferation",
+        "Human rights"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Climate change and carbon emissions\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0145",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"ESG\" in the context of oil and gas companies?",
+      "options": [
+        "Energy, Security, and Governance",
+        "Environmental, Social, and Governance",
+        "Economic, Social, and Growth",
+        "Energy, Society, and Government"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Environmental, Social, and Governance\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0146",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a common benchmark for crude oil pricing?",
+      "options": [
+        "Brent Crude",
+        "Lagos Crude",
+        "Asian Crude",
+        "Pacific Crude"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Brent Crude\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0147",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the full meaning of \"EIA\"?",
+      "options": [
+        "Environmental Impact Assessment",
+        "Energy Impact Analysis",
+        "Economic Impact Assessment",
+        "Environmental Impact Analysis"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Environmental Impact Assessment\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0148",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the term for the natural process of oil formation?",
+      "options": [
+        "Photosynthesis",
+        "Diagenesis",
+        "Catagenesis",
+        "Metamorphosis"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Catagenesis\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0149",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The term \"Upstream\" in oil and gas refers to:",
+      "options": [
+        "Exploration and production",
+        "Transportation and storage",
+        "Refining and processing",
+        "Marketing and distribution"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Exploration and production\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0150",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The term \"Downstream\" in oil and gas refers to:",
+      "options": [
+        "Exploration and production",
+        "Refining and marketing",
+        "Drilling operations",
+        "Well completion"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Refining and marketing\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0151",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"Net Zero\" in the energy context?",
+      "options": [
+        "Achieving balance between carbon emissions and removals",
+        "Producing zero oil",
+        "Having zero energy consumption",
+        "Generating zero profit"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Achieving balance between carbon emissions and removals\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0152",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a major Nigerian gas project?",
+      "options": [
+        "Ajaokuta-Kaduna-Kano (AKK) pipeline",
+        "Lagos-Ibadan road",
+        "Abuja-Kano rail",
+        "Second Niger Bridge"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Ajaokuta-Kaduna-Kano (AKK) pipeline\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0153",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The Department of Petroleum Resources (DPR) is now known as:",
+      "options": [
+        "Nigerian Petroleum Regulatory Agency",
+        "Nigerian Upstream Regulatory Commission and Nigerian Midstream and Downstream Regulatory Authority",
+        "Nigerian Petroleum Commission",
+        "Oil and Gas Regulatory Authority"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Nigerian Upstream Regulatory Commission and Nigerian Midstream and Downstream Regulatory Authority\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0154",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the primary greenhouse gas produced from burning fossil fuels?",
+      "options": [
+        "Carbon dioxide",
+        "Methane",
+        "Nitrous oxide",
+        "Sulphur dioxide"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Carbon dioxide\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0155",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"Decade of Gas\" in Nigeria refers to:",
+      "options": [
+        "2020-2030",
+        "2021-2030",
+        "2015-2025",
+        "2010-2020"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"2021-2030\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0156",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a major international oil company (IOC) operating in Nigeria?",
+      "options": [
+        "Shell",
+        "MTN",
+        "Globacom",
+        "Dangote"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Shell\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0157",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"SWAMP\" in the Nigerian oil and gas context?",
+      "options": [
+        "South West Area Mature Ponds",
+        "Shallow Water Area/Marginal Ponds",
+        "South West Atlantic Marginal Project",
+        "Shallow Water Marginal Project"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Shallow Water Area/Marginal Ponds\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0158",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"Petroleum Industry Act\" (PIA) was signed into law in:",
+      "options": [
+        "2021",
+        "2019",
+        "2020",
+        "2022"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"2021\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0159",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a type of Enhanced Oil Recovery (EOR)?",
+      "options": [
+        "Thermal recovery",
+        "Chemical flooding",
+        "Miscible gas injection",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0160",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The acronym \"GMD\" in Seplat Energy refers to:",
+      "options": [
+        "General Managing Director",
+        "Group Managing Director",
+        "Global Management Director",
+        "Gas Marketing Director"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Group Managing Director\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0161",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of these is a major natural gas processing plant in Nigeria?",
+      "options": [
+        "Bonny LNG",
+        "Kaduna Refinery",
+        "Warri Refinery",
+        "Port Harcourt Refinery"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Bonny LNG\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0162",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"Carbon Capture and Storage\" (CCS)?",
+      "options": [
+        "A process of capturing carbon dioxide emissions and storing them underground",
+        "A process of capturing carbon dioxide and releasing it into the atmosphere",
+        "A method of increasing carbon emissions",
+        "A type of renewable energy"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"A process of capturing carbon dioxide emissions and storing them underground\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0163",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"Niger Delta\" is significant for which of the following?",
+      "options": [
+        "Agriculture",
+        "Oil and gas reserves",
+        "Tourism",
+        "Manufacturing"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Oil and gas reserves\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0164",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"fracking\"?",
+      "options": [
+        "A method of drilling wells",
+        "A hydraulic fracturing technique to extract oil and gas",
+        "A method of refining crude oil",
+        "A type of pipeline construction"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"A hydraulic fracturing technique to extract oil and gas\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0165",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a byproduct of crude oil refining?",
+      "options": [
+        "Petrol",
+        "Diesel",
+        "Kerosene",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0166",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the full meaning of \"PSA\" in the oil and gas industry?",
+      "options": [
+        "Production Sharing Agreement",
+        "Petroleum Safety Authority",
+        "Production Service Agreement",
+        "Petroleum Sharing Agreement"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Production Sharing Agreement\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0167",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a major oil field in Nigeria?",
+      "options": [
+        "Oando",
+        "Bonny",
+        "Escravos",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0168",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The term \"marginal field\" refers to:",
+      "options": [
+        "A field that is not economically viable",
+        "A field with small reserves that requires special incentives",
+        "A field that is offshore",
+        "A field that has been abandoned"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"A field with small reserves that requires special incentives\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0170",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which organization is responsible for setting oil prices globally?",
+      "options": [
+        "World Bank",
+        "IMF",
+        "OPEC",
+        "WTO"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"OPEC\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0171",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"flaring\" in the oil and gas context?",
+      "options": [
+        "The controlled burning of natural gas",
+        "The uncontrolled release of gas",
+        "The process of refining oil",
+        "The process of transporting oil"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"The controlled burning of natural gas\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0172",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"Greenhouse Effect\" is caused primarily by:",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Carbon dioxide\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0173",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is a \"joint venture\" in the oil and gas industry?",
+      "options": [
+        "A partnership between two or more companies to explore and produce oil",
+        "A single company operating independently",
+        "A government-owned company",
+        "A non-profit organization"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"A partnership between two or more companies to explore and produce oil\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0174",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is NOT a component of crude oil?",
+      "options": [
+        "Hydrocarbons",
+        "Sulphur compounds",
+        "Nitrogen compounds",
+        "Silica"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Silica\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0175",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"oil window\" refers to:",
+      "options": [
+        "The depth and temperature range where oil is formed",
+        "The time when oil is most profitable",
+        "The period when oil prices are highest",
+        "The opening in a drilling rig"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"The depth and temperature range where oil is formed\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0176",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"decommissioning\" in the oil and gas industry?",
+      "options": [
+        "The process of retiring a well or facility",
+        "The process of starting operations",
+        "The process of increasing production",
+        "The process of selling assets"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"The process of retiring a well or facility\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0177",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a safety management system used in the oil and gas industry?",
+      "options": [
+        "ISO 9001",
+        "ISO 14001",
+        "OHSAS 18001/ISO 45001",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0178",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"SPDC\" stands for:",
+      "options": [
+        "Shell Petroleum Development Company",
+        "Standard Petroleum Development Company",
+        "Shell Petroleum Distribution Company",
+        "Standard Petroleum Distribution Company"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Shell Petroleum Development Company\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0179",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the purpose of an environmental audit in the oil and gas industry?",
+      "options": [
+        "To ensure compliance with environmental regulations",
+        "To increase production",
+        "To reduce costs",
+        "To improve employee morale"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"To ensure compliance with environmental regulations\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0181",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"pipeline integrity management\"?",
+      "options": [
+        "Ensuring pipelines are safe and leak-free",
+        "Managing pipeline construction",
+        "Reducing pipeline costs",
+        "Increasing pipeline capacity"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Ensuring pipelines are safe and leak-free\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0182",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The term \"brownfield\" in oil and gas refers to:",
+      "options": [
+        "An existing field with ongoing production",
+        "A newly discovered field",
+        "A field that has been abandoned",
+        "A field that is offshore"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"An existing field with ongoing production\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0183",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"greenfield\" in the oil and gas context?",
+      "options": [
+        "A new development in a previously undeveloped area",
+        "An environmentally friendly field",
+        "A field that produces green energy",
+        "A field with no oil reserves"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"A new development in a previously undeveloped area\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0184",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a key performance indicator (KPI) in oil and gas production?",
+      "options": [
+        "Production rate",
+        "Cost per barrel",
+        "Safety performance",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0185",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"PMS\" in the Nigerian context?",
+      "options": [
+        "Premium Motor Spirit",
+        "Petroleum Management System",
+        "Pipeline Monitoring System",
+        "Production Management System"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Premium Motor Spirit\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0186",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"Nigerian Oil and Gas Industry Content Development Act\" was enacted in:",
+      "options": [
+        "2010",
+        "2015",
+        "2007",
+        "2018"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"2010\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0188",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is an example of a renewable energy source?",
+      "options": [
+        "Solar power",
+        "Natural gas",
+        "Coal",
+        "Oil"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Solar power\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0189",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"energy security\"?",
+      "options": [
+        "Ensuring reliable and affordable energy supply",
+        "Reducing energy consumption",
+        "Increasing oil production",
+        "Exporting energy resources"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Ensuring reliable and affordable energy supply\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0190",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"DTI\" in the oil and gas context stands for:",
+      "options": [
+        "Department of Trade and Industry",
+        "Downstream Technical Inspection",
+        "Development and Technology Initiative",
+        "Drilling Technical Information"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Department of Trade and Industry\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0191",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the difference between API gravity and specific gravity?",
+      "options": [
+        "API gravity is a measure of density relative to water; specific gravity is the same concept but expressed differently",
+        "API gravity is used for solids; specific gravity is used for liquids",
+        "There is no difference",
+        "API gravity measures volume; specific gravity measures mass"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"API gravity is a measure of density relative to water; specific gravity is the same concept but expressed differently\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0192",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a common type of drilling rig?",
+      "options": [
+        "Jack-up rig",
+        "Semi-submersible rig",
+        "Drillship",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0193",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is a \"blowout preventer\" (BOP)?",
+      "options": [
+        "A device used to prevent uncontrolled release of oil or gas",
+        "A device used to increase production",
+        "A device used to measure pressure",
+        "A device used to clean the wellbore"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"A device used to prevent uncontrolled release of oil or gas\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0194",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"well stimulation\"?",
+      "options": [
+        "Techniques used to enhance production from a well",
+        "The process of drilling a well",
+        "The process of abandoning a well",
+        "The process of testing a well"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Techniques used to enhance production from a well\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0195",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is the role of a \"petroleum engineer\"?",
+      "options": [
+        "To design and develop methods for extracting oil and gas",
+        "To market oil and gas products",
+        "To manage finances",
+        "To oversee environmental compliance"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"To design and develop methods for extracting oil and gas\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0196",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"seismic survey\"?",
+      "options": [
+        "A method of exploring for oil and gas using sound waves",
+        "A method of measuring oil production",
+        "A method of transporting oil",
+        "A method of refining oil"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"A method of exploring for oil and gas using sound waves\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0197",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"produced water\"?",
+      "options": [
+        "Water that is brought to the surface during oil and gas production",
+        "Water used for drilling",
+        "Water used in refineries",
+        "Water that is injected into the reservoir"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Water that is brought to the surface during oil and gas production\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0198",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "Which of the following is a major challenge facing the Nigerian oil and gas industry?",
+      "options": [
+        "Oil theft and pipeline vandalism",
+        "Lack of oil reserves",
+        "Lack of demand for oil",
+        "Lack of technology"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Oil theft and pipeline vandalism\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0199",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "What is \"global warming potential\" (GWP)?",
+      "options": [
+        "A measure of how much a gas contributes to global warming",
+        "A measure of oil reserves",
+        "A measure of energy efficiency",
+        "A measure of production capacity"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"A measure of how much a gas contributes to global warming\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
+      "id": "SEP-GEN-0200",
+      "company_id": "SEP",
+      "section": "General Knowledge",
+      "stem": "The \"Nigerian Gas Flare Commercialisation Programme\" aims to:",
+      "options": [
+        "Reduce gas flaring by promoting commercial use of gas",
+        "Increase gas flaring",
+        "Reduce oil production",
+        "Increase oil production"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"Reduce gas flaring by promoting commercial use of gas\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.jobsregion.com/wp-content/uploads/2026/06/SEPLAT-Technical-Trainee-Programme-Aptitude-Test-Jobsregion.pdf",
+      "status": "published"
+    },
+    {
       "id": "FCSC-VER-0001",
       "company_id": "FCSC",
       "section": "Verbal Reasoning",
@@ -10066,6 +11812,24 @@
         "analogies",
         "vocabulary"
       ],
+      "source": "https://www.teststreams.com/",
+      "status": "published"
+    },
+    {
+      "id": "DEL-NUM-0133",
+      "company_id": "DEL",
+      "section": "Numerical Reasoning",
+      "stem": "Some birds are sitting in an oak tree. Ten more birds land. More birds arrive until the oak tree has four times as many birds as it had after the ten landed. A nearby maple tree has 16 fewer than 12 times as many birds as the oak tree originally had. If both trees now have the same number of birds, how many birds were originally in the oak tree before the first 10 landed?",
+      "options": [
+        "4",
+        "7",
+        "16",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "Let x be the original number. The oak tree now has 4(x + 10) birds and the maple has 12x - 16. Set them equal: 4x + 40 = 12x - 16, so 8x = 56 and x = 7.",
+      "difficulty": "medium",
+      "tags": [],
       "source": "https://www.teststreams.com/",
       "status": "published"
     },
@@ -18557,6 +20321,3322 @@
         "storage"
       ],
       "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0021",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The power rating of a resistor determines the minimum power that it can handle safely",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"False\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0022",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "If you used 400 W of power for 30 h, you have used",
+      "options": [
+        "1.3 kWh",
+        "13.3 kWh",
+        "1.2 kWh",
+        "12 kWh"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation: The power is multiplied by time then the energy is: E = P*T. E = 400*30 = 12*10^3. = 12KWH.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0023",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "At the end of a 14 day period, your utility bill shows that you have used 18 kWh. What is your average daily power?",
+      "options": [
+        "1.286 kWh",
+        "12.85 kWh",
+        "535 kWh",
+        "252 kWh"
+      ],
+      "answer": 0,
+      "explanation": "Option A Explanation: 18 kwh for 14 days. For one day power consumption is = 18/14. = 1.2857",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0024",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A given power supply is capable of providing 6 A for 3.5 h. Its ampere-hour rating is",
+      "options": [
+        "0.58 Ah",
+        "2.1 Ah",
+        "21 Ah",
+        "58 Ah"
+      ],
+      "answer": 2,
+      "explanation": "Option C Explanation: The capacity of battery generally expressed in AH, so that in this case AH is 6A*3.5H=21AH",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0025",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A power supply produces a 0.6 W output with an input of 0.7 W. Its percentage of efficiency is",
+      "options": [
+        "8.57%",
+        "42.85%",
+        "4.28%",
+        "85.7%"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"85.7%\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0026",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In 0.025 W, there are",
+      "options": [
+        "25 kW",
+        "0.00025 mW",
+        "2,500 µW",
+        "25 mW"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation: 0.025w=25*10^-3=25mw",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0027",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "When the pointer of an analog ohmmeter reads close to zero, the resistor being measured is",
+      "options": [
+        "overheated",
+        "shorted",
+        "open",
+        "reversed"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"shorted\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0028",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A 33 Ω half-watt resistor and a 330Ω half-watt resistor are connected across a 12 V source. Which one(s) will overheat?",
+      "options": [
+        "33",
+        "330",
+        "both resistors",
+        "neither resistor"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation:",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0029",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The current in a given circuit is not to exceed 24 A. Which value of fuse is best?",
+      "options": [
+        "a fuse is not necessary",
+        "10 A",
+        "24 A",
+        "20 A"
+      ],
+      "answer": 2,
+      "explanation": "Option C Explanation: Yes, answer is 24A. If current flow exceeds 24A then fuse works and breaks up the circuit, till then circuit is safe",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0030",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "An ohmmeter is an instrument for measuring",
+      "options": [
+        "current",
+        "voltage",
+        "resistance",
+        "wattage"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"resistance\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0031",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "An ammeter is an electrical instrument used to measure",
+      "options": [
+        "current",
+        "voltage",
+        "resistance",
+        "none of the above"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"current\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0032",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A circuit breaker is a",
+      "options": [
+        "fuse",
+        "switch",
+        "resettable protective device",
+        "resistor"
+      ],
+      "answer": 2,
+      "explanation": "Option C Explanation: Circuit breaker break the circuit when it sense any abnormal condition in the circuit using relay. Relay is a very important component in a circuit breaker.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0033",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A neutral atom with an atomic number of five has how many electrons?",
+      "options": [
+        "1",
+        "5",
+        "none",
+        "depends on the type of atom"
+      ],
+      "answer": 1,
+      "explanation": "Option B Explanation: 1 st orbit = 2 electrons 2 nd orbit = 3 electron atomic no = no.of protons in nucleus there fore 2+3=5",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0034",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A wiper is the sliding contact in a",
+      "options": [
+        "switch",
+        "photoconductive cell",
+        "thermistor",
+        "potentiometer"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation: Wiper is connected on metal rod of potentiometer, we can vary it.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0035",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "If there is 6 A of current through the filament of a lamp, how many coulombs of charge move through the filament in 1.75 s?",
+      "options": [
+        "10.5 C",
+        "105 C",
+        "3.4 C",
+        "34 C"
+      ],
+      "answer": 0,
+      "explanation": "Option A Explanation: Charge(Q) = current/time(sec)=i/t so i = Q/t Q = i*t=(6*1.75) Q = 10.5",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0036",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A multimeter measures",
+      "options": [
+        "current",
+        "voltage",
+        "resistance",
+        "current, voltage, and resistance"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"current, voltage, and resistance\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0037",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A material that does not allow current under normal conditions is a(n)",
+      "options": [
+        "insulator",
+        "conductor",
+        "semiconductor",
+        "valence"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"insulator\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0038",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The colored bands for a 4,700 ohm resistor with a ten percent tolerance are",
+      "options": [
+        "yellow, violet, red, gold",
+        "yellow, violet, orange, gold",
+        "yellow, violet, red, silver",
+        "orange, violet, red, silver"
+      ],
+      "answer": 3,
+      "explanation": "Option C E",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0039",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Eight-tenths coulomb passes a point in 4 s. The current in amperes is",
+      "options": [
+        "1.6 A",
+        "16 A",
+        "2A",
+        "0.2 A"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation: Q = 8/10 given; t=4s Now current i = Q / t i = (8/10)/4 i = 2/10; i = 0.2 A",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0040",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The tool material, for faster machining, should have",
+      "options": [
+        "wear resistance",
+        "red hardness",
+        "toughness",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"all of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0041",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Dielectric is used in",
+      "options": [
+        "electro-chemical machining",
+        "ultra-sonic machining",
+        "electro-discharge machining",
+        "laser machining"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"electro-discharge machining\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0042",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In a single point tool, the angle between the surface of the flank immediately below the point and a line drawn from the point perpendicular to the base, is known as",
+      "options": [
+        "side relief angle",
+        "end relief angle",
+        "back rake angle",
+        "side rake angle"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"end relief angle\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0043",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The type of reamer used for reaming operation in a blind hole, is",
+      "options": [
+        "straight fluted reamer",
+        "left hand spiral fluted reamer",
+        "right hand spiral fluted reamer",
+        "any one of the above"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"right hand spiral fluted reamer\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0044",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In centreless grinders, the maximum angular adjustment of the regulating wheel is",
+      "options": [
+        "5º",
+        "10º",
+        "15º",
+        "20º"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"10º\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0045",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The lathe spindles are usually made hollow and provided with",
+      "options": [
+        "internal taper",
+        "external taper",
+        "internal and external taper",
+        "no taper"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"internal taper\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0046",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which of the following parameters influence the axial feed rate in centreless grinding?",
+      "options": [
+        "Regulating wheel diameter",
+        "Speed of the regulating wheel",
+        "Angle between the axes of grinding and regulating wheels",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"all of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0047",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The example of snag grinding is",
+      "options": [
+        "trimming the surface left by sprues and risers on castings",
+        "grinding the parting line left on castings",
+        "removing flash on forgings",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"all of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0048",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "internal gears can be made by",
+      "options": [
+        "hobbing",
+        "shaping with pinion cutter",
+        "shaping with rack cutter"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"shaping with pinion cutter\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0049",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "If the diameter of the hole is subject to considerable variation, then for locating in jigs and fixtures, the pressure type of locator used is",
+      "options": [
+        "conical locator",
+        "cylindrical locator",
+        "diamond pin lovator",
+        "vee locator"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"conical locator\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0050",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Segmental chips are formed during machining",
+      "options": [
+        "mild steel",
+        "cast iron",
+        "high speed steel",
+        "high carbon steel"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"cast iron\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0051",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The leakage in a refrigeration system using ammonia is detected by",
+      "options": [
+        "halide torch",
+        "sulphur sticks",
+        "soap and water",
+        "all of the above"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"sulphur sticks\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0052",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The process, generally used in summer air conditioning to cool and dehumidify the air, is called",
+      "options": [
+        "humidification",
+        "dehumidification",
+        "heating and humidification",
+        "cooling and dehumidification"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"cooling and dehumidification\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0053",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The heat transfer from a hot body to a cold body is directly proportional to the surface area and difference of temperatures between the two bodies. This statement is called",
+      "options": [
+        "First law of thermodynamics",
+        "Newton's law of cooling",
+        "Newton's law of heating",
+        "Stefan's law"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Newton's law of cooling\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0054",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The rate of heat flow through a body is . The term x/kA is known as",
+      "options": [
+        "thermal coefficient",
+        "thermal resistance",
+        "thermal conductivity",
+        "none of the above"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"thermal resistance\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0055",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In counter-current flow heat exchangers",
+      "options": [
+        "both the fluids at inlet are in their hottest state",
+        "both the fluids at inlet are in their coldest state",
+        "both the fluids at exit are in their hottest state",
+        "one fluid is coldest and the other is hottest at inlet"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"both the fluids at inlet are in their hottest state\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0056",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The most commonly used method for the design of duct size is the",
+      "options": [
+        "velocity reduction method",
+        "equal friction method",
+        "static regain method",
+        "dual or double method"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"static regain method\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0057",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In a shell and tube heat exchanger, baffles are provided on the shell side to",
+      "options": [
+        "improve heat transfer",
+        "provide support for tubes",
+        "prevent stagnation of shell side fluid",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"all of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0058",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A condenser of refrigeration system rejects heat at the rate of 120 kW, while its compressor consumes a power of 30 kW. The coefficient of performance of the system will be",
+      "options": [
+        "1/4",
+        "1/3",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"4\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0059",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "If the energy radiated per second per sq. cm. of the surface for wave lengths lying between λ, and λ + dλ is represented by (eλ.dλ), then eλ is called",
+      "options": [
+        "absorptive power",
+        "emissive power",
+        "emissivity",
+        "none of the above"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"emissive power\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0060",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The temperature of air recorded by a thermometer, when its bulb is surrounded by a wet cloth exposed to the air, is called",
+      "options": [
+        "wet bulb temperature",
+        "dry bulb temperature",
+        "dew point temperature",
+        "none of the above"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"wet bulb temperature\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0061",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "R-12 is generally preferred over R-22 in deep freezers since",
+      "options": [
+        "it has low operating pressures",
+        "it gives higher coefficient of performance",
+        "it is miscible with oil over large range of temperatures",
+        "all of the above"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"it is miscible with oil over large range of temperatures\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0062",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The evaporator used in house-hold refrigerators is",
+      "options": [
+        "frosting evaporator",
+        "non-frosting evaporator",
+        "defrosting evaporator",
+        "none of the above"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"frosting evaporator\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0063",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The pressure at the outlet of a refrigerant compressor is called",
+      "options": [
+        "suction pressure",
+        "discharge pressure",
+        "critical pressure",
+        "back pressure"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"discharge pressure\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0064",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The dry bulb temperature lines, on the psychrometric chart are",
+      "options": [
+        "vertical and uniformly spaced",
+        "horizontal and uniformly spaced",
+        "horizontal and non-uniformly spaced",
+        "curved lines"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"vertical and uniformly spaced\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0065",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In electrolux refrigerator",
+      "options": [
+        "ammonia is absorbed in hydrogen",
+        "ammonia is absorbed in water",
+        "ammonia evaporates in hydrogen",
+        "hydrogen evaporates in ammonia"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"ammonia evaporates in hydrogen\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0066",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which of the following statement is correct?",
+      "options": [
+        "The constant enthalpy lines are also constant wet bulb temperature lines",
+        "The wet bulb and dry bulb temperature are equal at saturation condition",
+        "The wet bulb temperature is a measure of enthalpy of moist air",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"all of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0067",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which of the following refrigerant has the maximum ozone depletion potential in the stratophere?",
+      "options": [
+        "Ammonia",
+        "Carbon dioxide",
+        "Sulphur dioxide",
+        "Flourine"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Flourine\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0068",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A heat pump working on a reversed Carnot cycle has a C.O.P. of 5. It works as a refrigerator taking 1 kW of work input. The refrigerating effect will be",
+      "options": [
+        "1 kW",
+        "2 kW",
+        "3 kW",
+        "4 kW"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"4 kW\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0069",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The automobile radiator is a heat exchanger of",
+      "options": [
+        "parallel flow type",
+        "counter flow type",
+        "cross flow type",
+        "regenerator type"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"cross flow type\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0070",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The centrifugal compressors are generally used for refrigerants that require",
+      "options": [
+        "small displacements and low condensing pressures",
+        "large displacements and high condensing pressures",
+        "small displacements and high condensing pressures",
+        "large displacements and low condensing pressures"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"large displacements and low condensing pressures\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0071",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The humidity ratio or specific humidity is the mass of water vapour present in",
+      "options": [
+        "1 m³ of wet air",
+        "1 m³ of dry air",
+        "1 kg of wet air",
+        "1 kg of dry air"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"1 kg of dry air\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0072",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In free convection heat transfer transition from laminar to turbulent flow is governed by the critical value of the",
+      "options": [
+        "Reynold's number",
+        "Grashoff's number",
+        "Reynold's number, Grashoff's number",
+        "Prandtl number, Grashoff's number"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Prandtl number, Grashoff's number\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0073",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which of the following statements is wrong?",
+      "options": [
+        "The heat transfer in liquid and gases takes place according to convection",
+        "The amount of heat flow through a body is dependent upon the material of the body",
+        "The thermal conductivity of solid metals increases with rise in temperature",
+        "Logarithmic mean temperature difference is not equal to the arithmetic mean temperature"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"The thermal conductivity of solid metals increases with rise in temperature\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0074",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which one of the following is the effect of blade shape on performance of a centrifugal compressor ?",
+      "options": [
+        "Backward curved blades has poor efficiency",
+        "Backward curved blades lead to stable performance",
+        "Forward curved blades has higher efficiency",
+        "Forward curved blades produce lower pressure ratio"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Forward curved blades produce lower pressure ratio\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0075",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In a series RLC circuit, the larger reactance determines the net reactance of the circuit.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Option A Explanation: In a series RLC circuit, the net reactance= inductive reactance Xl-capacitive reactance Xc. therefore if any one reactances is large enough then other can be neglected and that primarily determines almost the net reactance of the circuit....",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0076",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Resonance is a condition in a series RLC circuit in which the capacitive and inductive reactances are equal in magnitude.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Option A Explanation: Because at resonance XL=XC.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0077",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A certain series resonant circuit has a bandwidth of 2 kHz. If the existing coil is replaced with one having a higher value of Q, the bandwidth will",
+      "options": [
+        "increase",
+        "remain the same",
+        "decrease",
+        "be less selective"
+      ],
+      "answer": 2,
+      "explanation": "Option C Explanation: We know, Bw = F/Q. When Q increase, the bandwidth decreases.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0078",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "In a certain series resonant circuit, VC = 125 V, VL = 125 V, and VR = 40 V. The value of the source voltage is",
+      "options": [
+        "125 V",
+        "250 V",
+        "290 V",
+        "40 V"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation: Vs ^2 = (Vr^2 + (Vl-Vc)^2 ), For resonance , Vl = Vc , So , Vs = Vr.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0079",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "To tune a parallel resonant circuit to a higher frequency, the capacitance should be",
+      "options": [
+        "increased",
+        "decreased",
+        "left alone",
+        "replaced with inductance"
+      ],
+      "answer": 1,
+      "explanation": "Option B Explanation: Because fr=1/(2*pi*root(LC)).",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0080",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A 24 Ω resistor, an inductor with a reactance of 120 Ω, and a capacitor with a reactance of 120 Ω are in series across a 60 V source. The circuit is at resonance. The voltage across the inductor is",
+      "options": [
+        "60 V",
+        "660 V",
+        "30 V",
+        "300 V"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation: As in resonace impedance equal to resistance Current = 60/24 = 2.5 Vtg across inductor = 120*2.5 = 300V",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0081",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "If the value of C in a series RLC circuit is decreased, the resonant frequency",
+      "options": [
+        "is not affected",
+        "increases",
+        "is reduced to zero",
+        "decreases"
+      ],
+      "answer": 1,
+      "explanation": "Option B Explanation:",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0082",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A resonant circuit has a lower critical frequency of 7 kHz and an upper critical frequency of 13 kHz. The bandwidth of the circuit is",
+      "options": [
+        "7 kHz",
+        "13 kHz",
+        "20 kHz",
+        "6 kHz"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation: B.W = f2-f1. B.W = 13-7 = 6.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0083",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A 90 Ω resistor, a coil with 30 Ω of reactance, and a capacitor with 50 Ω of reactance are in series across a 12 V ac source. The current through the resistor is",
+      "options": [
+        "9 mA",
+        "90 mA",
+        "13 mA",
+        "130 mA"
+      ],
+      "answer": 3,
+      "explanation": "Option D Explanation: V=IR I=V/R So.. R is nothing but Z (R=Z) Z=sqrrt(R^2+( xl-xc)) OR (R^2+(xc-xl)) z=sqrrt_(90^2+(50-30^2) Z=SQRRT(8100+400) z=92.195 I=V/Z=12/92.195=0.13015=130mA.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0084",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "____________ controls the way in which the computer system functions and provides a means by which users can interact with the computer.",
+      "options": [
+        "The operating system",
+        "The motherboard",
+        "The platform",
+        "Application software"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"The operating system\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0085",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "A ____________ is approximately one billion bytes.",
+      "options": [
+        "bit",
+        "kilobyte",
+        "gigabyte",
+        "megabyte"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"gigabyte\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0086",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "____________ is data that has been organized or presented in a meaningful way.",
+      "options": [
+        "A process",
+        "Information",
+        "Software",
+        "Storage"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Information\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0087",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "All of the following are examples of real security and privacy risks EXCEPT:",
+      "options": [
+        "Viruses",
+        "Identity theft",
+        "Hackers",
+        "Spam"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Spam\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0088",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which of the following is an input device?",
+      "options": [
+        "Mouse",
+        "Keyboard",
+        "Scanner",
+        "All the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0089",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The set of instructions that tells the computer what to do is",
+      "options": [
+        "Softcopy",
+        "Software",
+        "Hardware",
+        "Hardcopy"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Software\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0090",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which of the following stores more data?",
+      "options": [
+        "DVD",
+        "CD ROM",
+        "Floppy Disk",
+        "CD RW"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"DVD\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0091",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "-- is the heart of the computer and this is where all the computing is done.",
+      "options": [
+        "Keyboard",
+        "Monitor",
+        "Central Processing Unit",
+        "Printer"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Central Processing Unit\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0092",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "One byte is equivalent to",
+      "options": [
+        "8 bit",
+        "16 bit",
+        "32 bit",
+        "64 bit"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"8 bit\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0093",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "To move forward through the tabs",
+      "options": [
+        "CTRL+TAB",
+        "CTRL+SHIFT+TAB",
+        "SHIFT+TAB",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"CTRL+TAB\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0094",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Personal computers can be connected together to form a",
+      "options": [
+        "server",
+        "network",
+        "supercomputer",
+        "Enterprise"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"network\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0095",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Choose the smallest memory size",
+      "options": [
+        "kilobyte",
+        "megabyte",
+        "gigabyte",
+        "terabyte"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"kilobyte\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0096",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The steps and tasks needed to process data, such as responses to questions or clicking an icon, are called:",
+      "options": [
+        "instructions",
+        "operating system",
+        "application software",
+        "system unit"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"instructions\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0097",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The operating system is the most common type of ____________ software.",
+      "options": [
+        "system",
+        "communication",
+        "application",
+        "word-processing"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"system\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0098",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The ability to recover and read deleted or damaged files from a criminals computer is an example of a law enforcement specialty called:",
+      "options": [
+        "simulation",
+        "animation",
+        "robotics",
+        "computer forensics"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"computer forensics\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0099",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The base of the hexadecimal number system is",
+      "options": [
+        "2",
+        "8",
+        "10",
+        "16"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"16\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0100",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Computer software includes",
+      "options": [
+        "Packaged programs",
+        "Application programs",
+        "Operating system programs",
+        "All of these"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All of these\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0101",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "The Operating System Manages",
+      "options": [
+        "Processes",
+        "Memory",
+        "Disks and I/O devices",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All of the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0102",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Allocation of a resources in a time dependent manner to several program simultaneously called",
+      "options": [
+        "multi user",
+        "multi tasking",
+        "time sharing",
+        "None of these"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"time sharing\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0103",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Data that are accumulated and processed in group called",
+      "options": [
+        "Group processing",
+        "Batch Processing",
+        "Time sharing",
+        "None of these"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Batch Processing\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0104",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Multiprocessing supports more then one..................at the same time",
+      "options": [
+        "User",
+        "Process",
+        "Hardware",
+        "None of these"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Process\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0105",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "Which of the following are true about firewalls?",
+      "options": [
+        "Follows a set of rules",
+        "Can be either a hardware or software device",
+        "Filters network traffic",
+        "All the above"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"All the above\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-GEN-0106",
+      "company_id": "NNPC",
+      "section": "General Knowledge",
+      "stem": "What are the four things needed to connect to the Internet?",
+      "options": [
+        "Monitor, keyboard, mouse, modem",
+        "Telephone line, PDA, modem and computer",
+        "Telephone line, modem, computer, and an ISP",
+        "Modem, computer, PDA and ISP"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Telephone line, modem, computer, and an ISP\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0041",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "It is very difficult to successfully prosecute someone for trespass.",
+      "options": [
+        "True",
+        "False",
+        "Can't say"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Can't say\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published",
+      "passage": "In law, trespass can be the criminal act of going into another person's land or property without the permission of the owner or lessee. It can also be a civil wrong for which the owner may seek damages through a lawsuit. In some jurisdictions trespassing is a criminal offence; in others it is not a crime, and property is protected from trespass under civil law and privacy acts. In England and Wales, despite notices saying that trespassers will be prosecuted, trespass is usually only a civil wrong unless it is aggravated. Although laws vary, most jurisdictions share some rules: property owners and their agents may use only reasonable force to protect their property, and setting booby traps or shooting at trespassers is usually forbidden except in extreme circumstances. Not everyone who enters property is a trespasser. The law recognises licensees, who have express permission, and invitees, who have a legal right to be on the property, such as a meter reader, a travelling salesperson, or a police officer executing a warrant."
+    },
+    {
+      "id": "NNPC-VER-0042",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Property is only ever protected from trespass under civil law and privacy acts.",
+      "options": [
+        "True",
+        "False",
+        "Can't say"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"False\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published",
+      "passage": "In law, trespass can be the criminal act of going into another person's land or property without the permission of the owner or lessee. It can also be a civil wrong for which the owner may seek damages through a lawsuit. In some jurisdictions trespassing is a criminal offence; in others it is not a crime, and property is protected from trespass under civil law and privacy acts. In England and Wales, despite notices saying that trespassers will be prosecuted, trespass is usually only a civil wrong unless it is aggravated. Although laws vary, most jurisdictions share some rules: property owners and their agents may use only reasonable force to protect their property, and setting booby traps or shooting at trespassers is usually forbidden except in extreme circumstances. Not everyone who enters property is a trespasser. The law recognises licensees, who have express permission, and invitees, who have a legal right to be on the property, such as a meter reader, a travelling salesperson, or a police officer executing a warrant."
+    },
+    {
+      "id": "NNPC-VER-0043",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "In Texas it is legal to use deadly force against trespassers after dark.",
+      "options": [
+        "True",
+        "False",
+        "Can't say"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Can't say\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published",
+      "passage": "In law, trespass can be the criminal act of going into another person's land or property without the permission of the owner or lessee. It can also be a civil wrong for which the owner may seek damages through a lawsuit. In some jurisdictions trespassing is a criminal offence; in others it is not a crime, and property is protected from trespass under civil law and privacy acts. In England and Wales, despite notices saying that trespassers will be prosecuted, trespass is usually only a civil wrong unless it is aggravated. Although laws vary, most jurisdictions share some rules: property owners and their agents may use only reasonable force to protect their property, and setting booby traps or shooting at trespassers is usually forbidden except in extreme circumstances. Not everyone who enters property is a trespasser. The law recognises licensees, who have express permission, and invitees, who have a legal right to be on the property, such as a meter reader, a travelling salesperson, or a police officer executing a warrant."
+    },
+    {
+      "id": "NNPC-VER-0044",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "submerge : dip",
+      "options": [
+        "avoid : evade",
+        "dismiss : ban",
+        "plead : ask",
+        "crave : covet"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"plead : ask\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0045",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "bulky : streamlined",
+      "options": [
+        "cluttered : neat",
+        "sleek : fast",
+        "bloated : sink",
+        "light : massive"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"cluttered : neat\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0046",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "satchel : bag",
+      "options": [
+        "foot : shoe",
+        "cup : mug",
+        "hand : glove",
+        "top : hat"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"top : hat\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0047",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "cohesion : unity",
+      "options": [
+        "belief : denial",
+        "dearth : scarcity",
+        "fear : unknown",
+        "death : famine"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"dearth : scarcity\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0048",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to - manipulate",
+      "options": [
+        "gerrymander",
+        "condescend",
+        "conciliate",
+        "deviate"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"gerrymander\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0049",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to - incorporeal",
+      "options": [
+        "unbiased",
+        "insubstantial",
+        "deceptive",
+        "agricultural"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"insubstantial\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0050",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to - undermine",
+      "options": [
+        "subvert",
+        "demand",
+        "depreciate",
+        "dishearten"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"subvert\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0051",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the word most similar in meaning to - ignominious",
+      "options": [
+        "thorough",
+        "senseless",
+        "discomfiting",
+        "vague"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"discomfiting\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0052",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Which word means - to waste away; to wither",
+      "options": [
+        "atrophy",
+        "shrink",
+        "desiccate",
+        "contract"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"atrophy\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "NNPC-VER-0053",
+      "company_id": "NNPC",
+      "section": "Verbal Reasoning",
+      "stem": "Which word means - to understand; to figure out",
+      "options": [
+        "dissemble",
+        "improvise",
+        "Cosset",
+        "fathom"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"fathom\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://nairabookstore.com/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0001",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "Which of the following Bank's chief executive was recently banned from holding such a position and also lost the operating certificate to a sister company through a CBN sanction?",
+      "options": [
+        "Union Bank of Nigeria Plc",
+        "Liberty Bank Plc",
+        "First Interstate Merchant bank Plc",
+        "First City Monument Bank Plc",
+        "Savannah Bank of Nigeria Plc"
+      ],
+      "answer": 4,
+      "explanation": "The correct answer is \"Savannah Bank of Nigeria Plc\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0002",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "The Inter-Bank Foreign exchange market average rate for the month of December 2001 is",
+      "options": [
+        "N120.00 to US$",
+        "N112.00 to US$",
+        "N121.00 to US$",
+        "N132.00 to US$",
+        "N140.00 to US$"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"N112.00 to US$\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0003",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "The controversial Nigeria's Electoral Law passed by the National Assembly was signed into law by President Olusegun Obasanjo on which of the following dates?",
+      "options": [
+        "December 2001",
+        "November 2001",
+        "October 2001",
+        "May 1999",
+        "December 2000"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"December 2001\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0004",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "The Korea-Japan 2002 world cup match fixtures have pitched Nigeria in Group F with three other countries. Which of these combinations is correct?",
+      "options": [
+        "Argentina, Croatia, England, Nigeria",
+        "Argentina, Nigeria, Germany, England",
+        "Argentina, Nigeria, England, Sweden",
+        "Argentina, Mexico, Nigeria, England",
+        "Argentina, Nigeria, England, Ireland"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Argentina, Nigeria, England, Sweden\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0005",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "The three major GSM licensed operators in Nigeria are?",
+      "options": [
+        "NITEL, MTEL, ECONET",
+        "ECONET, NITEL, MTN",
+        "MTN, CIL, ECONET",
+        "NITEL, CIL, NCC",
+        "NCC, ECONET, MTN"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"MTN, CIL, ECONET\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0006",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "The terrorist attack on World Trade Centre and Pentagon was carried out on which of the following dates.",
+      "options": [
+        "11th September 2000",
+        "21st September 2001",
+        "11th September 2001",
+        "6th October 2001",
+        "11th October 2001"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"11th September 2001\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0007",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "Who was the immediate past president of the United States in 2001?",
+      "options": [
+        "George W. Bush (SNR)",
+        "Bill Clinton",
+        "Jimmy Carter",
+        "George W. Bush (JNR)",
+        "Ronald Reagan"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Bill Clinton\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0008",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "In the fight against terrorism, the major allied forces that started the attack on Afghanistan are:",
+      "options": [
+        "USA and France",
+        "USA and Pakistan",
+        "England and USA",
+        "USA and Canada",
+        "USA and Russia"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"England and USA\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-GEN-0009",
+      "company_id": "OTHERS",
+      "section": "General Knowledge",
+      "stem": "The oldest bank in Nigeria is:",
+      "options": [
+        "Union Bank of Nigeria Plc",
+        "FBN (Merchant Bankers) Ltd",
+        "Central Bank of Nigeria",
+        "First Bank of Nigeria Plc",
+        "National bank of Nigeria Plc"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"First Bank of Nigeria Plc\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0001",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Sales in Region X were twice that in Region Y for the 1st quarter. In the 2nd quarter, sales increased 10% for Region Y, and Region X had 1.5 as many sales as Region Y. If Region X sold 40,000 units in the 1st quarter, what were its sales in the 2nd quarter?",
+      "options": [
+        "31,050",
+        "32,700",
+        "33,000",
+        "35,000",
+        "37,450"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"33,000\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0002",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Brand X spends 10% of its budget on research while Brand Y spends 37%. If the company allocated 30% of its total budget to Brand X, 25% to Brand Z which spends nothing on research, and the remainder to Brand Y, what percentage of the company's budget was spent on research approximately?",
+      "options": [
+        "6%",
+        "10%",
+        "17%",
+        "20%",
+        "45%"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"20%\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0003",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Packaging costs for a product can be expressed as a percentage of the product's sales. Two products X and Y are sold at the same unit price. Last month's packaging costs were 12% for Product X and 5% for Product Y. If 10,000 units of Product X and 19,000 units of Product Y were sold, what percentage of last month's total sales went for packaging?",
+      "options": [
+        "6.0%",
+        "7.4%",
+        "9.6%",
+        "10.4%",
+        "13.2%"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"7.4%\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0004",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Plant A produces at a rate equal to 70% of that for Plant B. At full capacity, Plant B can manufacture 2,000 units of a product in one week. Last week, the two plants together were operating at 60% of capacity. How many total units were manufactured?",
+      "options": [
+        "1,982",
+        "2,040",
+        "2,465",
+        "3,010",
+        "3,230"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"2,040\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0005",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "By the end of June, Region X had reached 55% of its sales objective for the year. If that sales objective translates into average sales of 1,200 units per month, and the company expects to exceed that monthly objective by 15% for the remainder of the year, what will the total amount of sales be for the year?",
+      "options": [
+        "14,000 units",
+        "15,400 units",
+        "16,200 units",
+        "17,000 units",
+        "One cannot tell from the given data"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"16,200 units\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0006",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "If a store buys facial tissue at N500 a case with 30 boxes in a case, and sells the tissue at 3 boxes for N75, how many cases of facial tissue must be sold at this price to exceed purchase cost by N5000?",
+      "options": [
+        "15",
+        "17",
+        "20",
+        "25",
+        "32"
+      ],
+      "answer": 3,
+      "explanation": "Each case sells for 10 x N75 = N750, so profit is N250 per case. 20 cases give exactly N5,000, so 25 cases are needed to exceed N5,000.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0007",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "In June, the Northern Division of a company sold N280,000 more than the Western Division. The Northern Division made 28% of the company's sales that month, while the Western Division made 14%. What were the company's sales in June?",
+      "options": [
+        "N1,500,000",
+        "N1,730,000",
+        "N1,947,000",
+        "N2,000,000",
+        "N2,420,000"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"N2,000,000\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0008",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Three chemicals are used in a certain production process. For every 1 part of Chemical A, 5 parts of Chemical B and 4 parts of Chemical C are required. If four 20-liter containers of Chemical C are used each month, how many 5-liter containers of Chemical A are required?",
+      "options": [
+        "4",
+        "6",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"4\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0009",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Average Shareholder Return (ASR) through July of one year was down 10% from the previous year's average. During August and September, business improved and the ASR for those months improved 20% over the earlier months. If the increased ASR was 20.0, what was the previous year's average return?",
+      "options": [
+        "17.0",
+        "17.6",
+        "18.0",
+        "18.4",
+        "18.8"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"18.4\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0010",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "A tank contains 450 liters of water. Valve A on top adds 2.0 liters per hour. Valve B on bottom drains 5 liters per hour. With both valves open, how long will it take to empty the tank?",
+      "options": [
+        "75 hours",
+        "100 hours",
+        "150 hours",
+        "175 hours",
+        "200 hours"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"150 hours\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0011",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "As standardized against the European Currency Unit (ECU), the exchange rate for the German Mark was at one time 1.64. If the US dollar was worth 85% of a German Mark, then the dollar's ECU exchange rate was closest to:",
+      "options": [
+        ".80",
+        "1.39",
+        "1.50",
+        "1.80",
+        "One cannot tell from the given data"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"1.39\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0012",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "A store purchased 100 cases of toothpaste at N50.00 per case. The store was able to sell 40 of the cases for N70.00 each. If the remaining cases were sold for N60 each, how did sales compare to costs?",
+      "options": [
+        "20% less",
+        "24% more",
+        "28% more",
+        "34% more",
+        "40% more"
+      ],
+      "answer": 2,
+      "explanation": "Cost is 100 x N50 = N5,000. Sales are 40 x N70 + 60 x N60 = N6,400. Profit is N1,400, which is 28% of cost.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0013",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Machine A makes 500 units per hour. Machine B makes three-fifths as many units as machine A in the same amount of time. If it takes Machines A, B, and C six hours to make 6,000 units, how many units per hour does Machine C produce?",
+      "options": [
+        "150",
+        "175",
+        "195",
+        "200",
+        "225"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"200\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0014",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "A total of 2,100 items were produced at a rate of 300 items per hour. In half the time it took to manufacture the items, plus an additional hour, 2,250 items were packaged. How quickly were they packaged?",
+      "options": [
+        "238 per hour",
+        "355 per hour",
+        "420 per hour",
+        "485 per hour",
+        "500 per hour"
+      ],
+      "answer": 4,
+      "explanation": "The correct answer is \"500 per hour\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0015",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "For which month did Plant E's production deviate most from the average for Plants B and H?",
+      "options": [
+        "Month 1",
+        "Month 2",
+        "Month 3",
+        "Month 4",
+        "Month 5"
+      ],
+      "answer": 1,
+      "explanation": "At Month 2, Plant E produced 300 while the average of B and H was 255, a difference of 45, the largest deviation.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "SOAP PRODUCTION PER PLANT (in millions of kilograms)\nPlant | Month 1 | Month 2 | Month 3 | Month 4 | Month 5\nPlant A | 120 | 125 | 140 | 150 | 155\nPlant B | 205 | 210 | 220 | 225 | 245\nPlant C | 360 | 370 | 380 | 340 | 390\nPlant D | 250 | 250 | 260 | 260 | 270\nPlant E | 280 | 300 | 310 | 315 | 325\nPlant F | 200 | 200 | 210 | 210 | 225\nPlant G | 140 | 145 | 140 | 150 | 155\nPlant H | 300 | 300 | 330 | 335 | 340\nAverage | 232 | 238 | 249 | 248 | 263"
+    },
+    {
+      "id": "OTHERS-NUM-0016",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Which month had the smallest difference between the highest producing plant and the lowest producing plant?",
+      "options": [
+        "Month 1",
+        "Month 2",
+        "Month 3",
+        "Month 4",
+        "Month 5"
+      ],
+      "answer": 3,
+      "explanation": "In Month 4 the highest producer was C at 340 and the lowest was A at 150, a difference of 190, the smallest monthly spread.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "SOAP PRODUCTION PER PLANT (in millions of kilograms)\nPlant | Month 1 | Month 2 | Month 3 | Month 4 | Month 5\nPlant A | 120 | 125 | 140 | 150 | 155\nPlant B | 205 | 210 | 220 | 225 | 245\nPlant C | 360 | 370 | 380 | 340 | 390\nPlant D | 250 | 250 | 260 | 260 | 270\nPlant E | 280 | 300 | 310 | 315 | 325\nPlant F | 200 | 200 | 210 | 210 | 225\nPlant G | 140 | 145 | 140 | 150 | 155\nPlant H | 300 | 300 | 330 | 335 | 340\nAverage | 232 | 238 | 249 | 248 | 263"
+    },
+    {
+      "id": "OTHERS-NUM-0017",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "How many plants had at least three months in which production was between 160 and 260?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Plants B, D and F each had at least three months between 160 and 260 million kilograms.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "SOAP PRODUCTION PER PLANT (in millions of kilograms)\nPlant | Month 1 | Month 2 | Month 3 | Month 4 | Month 5\nPlant A | 120 | 125 | 140 | 150 | 155\nPlant B | 205 | 210 | 220 | 225 | 245\nPlant C | 360 | 370 | 380 | 340 | 390\nPlant D | 250 | 250 | 260 | 260 | 270\nPlant E | 280 | 300 | 310 | 315 | 325\nPlant F | 200 | 200 | 210 | 210 | 225\nPlant G | 140 | 145 | 140 | 150 | 155\nPlant H | 300 | 300 | 330 | 335 | 340\nAverage | 232 | 238 | 249 | 248 | 263"
+    },
+    {
+      "id": "OTHERS-NUM-0018",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "For which of the following two plants was the difference in production between them greatest for Month 4?",
+      "options": [
+        "Plants A and G",
+        "Plants B and F",
+        "Plants C and H",
+        "Plants D and E",
+        "Plants D and F"
+      ],
+      "answer": 3,
+      "explanation": "In Month 4, Plant D produced 260 and Plant E produced 315, a difference of 55, the largest among the listed pairs.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "SOAP PRODUCTION PER PLANT (in millions of kilograms)\nPlant | Month 1 | Month 2 | Month 3 | Month 4 | Month 5\nPlant A | 120 | 125 | 140 | 150 | 155\nPlant B | 205 | 210 | 220 | 225 | 245\nPlant C | 360 | 370 | 380 | 340 | 390\nPlant D | 250 | 250 | 260 | 260 | 270\nPlant E | 280 | 300 | 310 | 315 | 325\nPlant F | 200 | 200 | 210 | 210 | 225\nPlant G | 140 | 145 | 140 | 150 | 155\nPlant H | 300 | 300 | 330 | 335 | 340\nAverage | 232 | 238 | 249 | 248 | 263"
+    },
+    {
+      "id": "OTHERS-NUM-0019",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "For which of the following plants was there the highest percent increase in production between Month 2 and Month 5?",
+      "options": [
+        "Plant A",
+        "Plant B",
+        "Plant C",
+        "Plant F",
+        "Plant H"
+      ],
+      "answer": 0,
+      "explanation": "Plant A rose from 125 to 155, a 24% increase, the highest among the listed plants.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "SOAP PRODUCTION PER PLANT (in millions of kilograms)\nPlant | Month 1 | Month 2 | Month 3 | Month 4 | Month 5\nPlant A | 120 | 125 | 140 | 150 | 155\nPlant B | 205 | 210 | 220 | 225 | 245\nPlant C | 360 | 370 | 380 | 340 | 390\nPlant D | 250 | 250 | 260 | 260 | 270\nPlant E | 280 | 300 | 310 | 315 | 325\nPlant F | 200 | 200 | 210 | 210 | 225\nPlant G | 140 | 145 | 140 | 150 | 155\nPlant H | 300 | 300 | 330 | 335 | 340\nAverage | 232 | 238 | 249 | 248 | 263"
+    },
+    {
+      "id": "OTHERS-NUM-0020",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "How many plants increased production by more than 5% from Month 2 to Month 3?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Only Plants A (12%) and H (10%) increased by more than 5% from Month 2 to Month 3.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "SOAP PRODUCTION PER PLANT (in millions of kilograms)\nPlant | Month 1 | Month 2 | Month 3 | Month 4 | Month 5\nPlant A | 120 | 125 | 140 | 150 | 155\nPlant B | 205 | 210 | 220 | 225 | 245\nPlant C | 360 | 370 | 380 | 340 | 390\nPlant D | 250 | 250 | 260 | 260 | 270\nPlant E | 280 | 300 | 310 | 315 | 325\nPlant F | 200 | 200 | 210 | 210 | 225\nPlant G | 140 | 145 | 140 | 150 | 155\nPlant H | 300 | 300 | 330 | 335 | 340\nAverage | 232 | 238 | 249 | 248 | 263"
+    },
+    {
+      "id": "OTHERS-NUM-0021",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "For which plant was the percentage increase from Month 1 to Month 5 most similar to the increase of the average?",
+      "options": [
+        "Plant A",
+        "Plant C",
+        "Plant D",
+        "Plant G",
+        "Plant H"
+      ],
+      "answer": 4,
+      "explanation": "The average rose from 232 to 263, about 13.4%. Plant H rose from 300 to 340, about 13.3%, the closest match.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "SOAP PRODUCTION PER PLANT (in millions of kilograms)\nPlant | Month 1 | Month 2 | Month 3 | Month 4 | Month 5\nPlant A | 120 | 125 | 140 | 150 | 155\nPlant B | 205 | 210 | 220 | 225 | 245\nPlant C | 360 | 370 | 380 | 340 | 390\nPlant D | 250 | 250 | 260 | 260 | 270\nPlant E | 280 | 300 | 310 | 315 | 325\nPlant F | 200 | 200 | 210 | 210 | 225\nPlant G | 140 | 145 | 140 | 150 | 155\nPlant H | 300 | 300 | 330 | 335 | 340\nAverage | 232 | 238 | 249 | 248 | 263"
+    },
+    {
+      "id": "OTHERS-NUM-0022",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Which industry had the largest increase in the dollar amount of income from Year 1 to Year 2?",
+      "options": [
+        "Agriculture",
+        "Construction",
+        "Finance and Real Estate",
+        "Manufacturing",
+        "Transportation"
+      ],
+      "answer": 2,
+      "explanation": "Finance and Real Estate rose from 78 to 90 billion dollars, an increase of 12, the largest Year 1 to Year 2 increase.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "AMOUNT OF INCOME IN CERTAIN INDUSTRIES (in billions of dollars)\nIndustry | Year 1 | Year 2 | Year 3 | Year 4 | Year 5\nAgriculture | 22 | 26 | 26 | 30 | 51\nCommunication | 14 | 17 | 18 | 20 | 21\nConstruction | 36 | 43 | 47 | 52 | 57\nFinance and Real Estate | 78 | 90 | 100 | 108 | 118\nManufacturing | 213 | 218 | 226 | 253 | 287\nTransportation | 27 | 30 | 33 | 36 | 40"
+    },
+    {
+      "id": "OTHERS-NUM-0023",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Which industry had the smallest increase in the dollar amount of income from Year 1 to Year 5?",
+      "options": [
+        "Agriculture",
+        "Construction",
+        "Finance and Real Estate",
+        "Manufacturing",
+        "Transportation"
+      ],
+      "answer": 4,
+      "explanation": "Among the listed industries, Transportation rose from 27 to 40 billion dollars, an increase of 13, the smallest Year 1 to Year 5 increase.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "AMOUNT OF INCOME IN CERTAIN INDUSTRIES (in billions of dollars)\nIndustry | Year 1 | Year 2 | Year 3 | Year 4 | Year 5\nAgriculture | 22 | 26 | 26 | 30 | 51\nCommunication | 14 | 17 | 18 | 20 | 21\nConstruction | 36 | 43 | 47 | 52 | 57\nFinance and Real Estate | 78 | 90 | 100 | 108 | 118\nManufacturing | 213 | 218 | 226 | 253 | 287\nTransportation | 27 | 30 | 33 | 36 | 40"
+    },
+    {
+      "id": "OTHERS-NUM-0024",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Which industry experienced the largest percentage increase from Year 3 to Year 4?",
+      "options": [
+        "Agriculture",
+        "Communication",
+        "Construction",
+        "Finance and Real Estate",
+        "Manufacturing"
+      ],
+      "answer": 0,
+      "explanation": "Agriculture rose from 26 to 30 billion dollars between Year 3 and Year 4, about 15.4%, the largest percentage increase.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "AMOUNT OF INCOME IN CERTAIN INDUSTRIES (in billions of dollars)\nIndustry | Year 1 | Year 2 | Year 3 | Year 4 | Year 5\nAgriculture | 22 | 26 | 26 | 30 | 51\nCommunication | 14 | 17 | 18 | 20 | 21\nConstruction | 36 | 43 | 47 | 52 | 57\nFinance and Real Estate | 78 | 90 | 100 | 108 | 118\nManufacturing | 213 | 218 | 226 | 253 | 287\nTransportation | 27 | 30 | 33 | 36 | 40"
+    },
+    {
+      "id": "OTHERS-NUM-0025",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "If the trend in the Transportation industry were to continue, its income for Year 6 would most likely be about",
+      "options": [
+        "42 billion dollars",
+        "44 billion dollars",
+        "46 billion dollars",
+        "48 billion dollars",
+        "50 billion dollars"
+      ],
+      "answer": 1,
+      "explanation": "Transportation rose by about 3 to 4 billion dollars each year; continuing the trend gives about 44 billion dollars in Year 6.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "AMOUNT OF INCOME IN CERTAIN INDUSTRIES (in billions of dollars)\nIndustry | Year 1 | Year 2 | Year 3 | Year 4 | Year 5\nAgriculture | 22 | 26 | 26 | 30 | 51\nCommunication | 14 | 17 | 18 | 20 | 21\nConstruction | 36 | 43 | 47 | 52 | 57\nFinance and Real Estate | 78 | 90 | 100 | 108 | 118\nManufacturing | 213 | 218 | 226 | 253 | 287\nTransportation | 27 | 30 | 33 | 36 | 40"
+    },
+    {
+      "id": "OTHERS-NUM-0026",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "In which of the following instances has the first type of industry named consistently had an income about half that of the second?",
+      "options": [
+        "Agriculture; Finance and Real Estate",
+        "Communication; Agriculture",
+        "Construction; Finance and Real Estate",
+        "Finance and Real Estate; Manufacturing",
+        "Transportation; Communication"
+      ],
+      "answer": 2,
+      "explanation": "Construction was consistently about half of Finance and Real Estate in every year.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "AMOUNT OF INCOME IN CERTAIN INDUSTRIES (in billions of dollars)\nIndustry | Year 1 | Year 2 | Year 3 | Year 4 | Year 5\nAgriculture | 22 | 26 | 26 | 30 | 51\nCommunication | 14 | 17 | 18 | 20 | 21\nConstruction | 36 | 43 | 47 | 52 | 57\nFinance and Real Estate | 78 | 90 | 100 | 108 | 118\nManufacturing | 213 | 218 | 226 | 253 | 287\nTransportation | 27 | 30 | 33 | 36 | 40"
+    },
+    {
+      "id": "OTHERS-NUM-0027",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "In how many instances did a type of industry make a gain of 10% or more over the previous year listed?",
+      "options": [
+        "1 - 4",
+        "5 - 8",
+        "9 - 12",
+        "13 - 16",
+        "17 - 20"
+      ],
+      "answer": 3,
+      "explanation": "There were 15 year-on-year increases of 10% or more, which falls in the 13-16 range.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "AMOUNT OF INCOME IN CERTAIN INDUSTRIES (in billions of dollars)\nIndustry | Year 1 | Year 2 | Year 3 | Year 4 | Year 5\nAgriculture | 22 | 26 | 26 | 30 | 51\nCommunication | 14 | 17 | 18 | 20 | 21\nConstruction | 36 | 43 | 47 | 52 | 57\nFinance and Real Estate | 78 | 90 | 100 | 108 | 118\nManufacturing | 213 | 218 | 226 | 253 | 287\nTransportation | 27 | 30 | 33 | 36 | 40"
+    },
+    {
+      "id": "OTHERS-NUM-0028",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "In which one of the following groups did all three types of industry increase their respective incomes by most nearly one-third from Year 1 to Year 3?",
+      "options": [
+        "Agriculture; Communication; Transportation",
+        "Agriculture; Communication; Construction",
+        "Communication; Construction; Transportation",
+        "Construction; Finance and Real Estate, Transportation",
+        "Communication; Construction; Finance and Real Estate"
+      ],
+      "answer": 4,
+      "explanation": "Communication (28.6%), Construction (30.6%) and Finance and Real Estate (28.2%) all grew by close to one-third from Year 1 to Year 3.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "AMOUNT OF INCOME IN CERTAIN INDUSTRIES (in billions of dollars)\nIndustry | Year 1 | Year 2 | Year 3 | Year 4 | Year 5\nAgriculture | 22 | 26 | 26 | 30 | 51\nCommunication | 14 | 17 | 18 | 20 | 21\nConstruction | 36 | 43 | 47 | 52 | 57\nFinance and Real Estate | 78 | 90 | 100 | 108 | 118\nManufacturing | 213 | 218 | 226 | 253 | 287\nTransportation | 27 | 30 | 33 | 36 | 40"
+    },
+    {
+      "id": "OTHERS-NUM-0029",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "Among the following, the greatest percentage increase in income occurred for",
+      "options": [
+        "Agriculture between Year 3 and Year 4",
+        "Communication between Year 2 and Year 3",
+        "Construction between Year 1 and Year 2",
+        "Finance and Real Estate between Year 4 and Year 5",
+        "Manufacturing between Year 3 and Year 4"
+      ],
+      "answer": 2,
+      "explanation": "Construction rose from 36 to 43 billion dollars between Year 1 and Year 2, about 19.4%, the greatest percentage increase listed.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "AMOUNT OF INCOME IN CERTAIN INDUSTRIES (in billions of dollars)\nIndustry | Year 1 | Year 2 | Year 3 | Year 4 | Year 5\nAgriculture | 22 | 26 | 26 | 30 | 51\nCommunication | 14 | 17 | 18 | 20 | 21\nConstruction | 36 | 43 | 47 | 52 | 57\nFinance and Real Estate | 78 | 90 | 100 | 108 | 118\nManufacturing | 213 | 218 | 226 | 253 | 287\nTransportation | 27 | 30 | 33 | 36 | 40"
+    },
+    {
+      "id": "OTHERS-NUM-0030",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "A picture on a page was reduced on a copier to 60% of its original size, and this copy was then reduced by 20%. What percent of the size of the original picture was the final copy?",
+      "options": [
+        "12",
+        "20",
+        "40",
+        "48",
+        "52"
+      ],
+      "answer": 3,
+      "explanation": "The first reduction leaves 60% of the original. A further 20% reduction leaves 60% x 80% = 48%.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0031",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "In a certain department, 15% of the females and 25% of the males are working on a project. 60% of the department is female. What percent of the department is working on the project?",
+      "options": [
+        "12",
+        "19",
+        "40",
+        "48",
+        "One cannot tell from the information given"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"19\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0032",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "The total cost for five items of repair work on a car was N195,000. Overhaul of the carburetor cost twice as much as the tune-up, brake pads cost one-third as much as the carburetor overhaul, and alignment and wheel balancing each cost one-third as much as the tune-up. What did the tune-up cost?",
+      "options": [
+        "N30,000",
+        "N45,000",
+        "N60,000",
+        "N90,000",
+        "One cannot tell from the given data"
+      ],
+      "answer": 1,
+      "explanation": "Let the tune-up cost t. Then the carburettor overhaul is 2t, brake pads are 2t/3, and alignment and balancing are t/3 each. The total is 13t/3 = N195,000, so t = N45,000.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0033",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "A certain preparation consists of liquids x, y, and z in the proportion 5:2:1. How many gallons of the preparation can be made from a stock of materials consisting of 25 gallons of x, 20 gallons of y, and 8 gallons of z?",
+      "options": [
+        "25",
+        "40",
+        "80",
+        "53",
+        "50"
+      ],
+      "answer": 1,
+      "explanation": "The limiting ingredient is x: 25/5 = 5 batches. Each batch is 5 + 2 + 1 = 8 gallons, so 5 x 8 = 40 gallons.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-NUM-0034",
+      "company_id": "OTHERS",
+      "section": "Numerical Reasoning",
+      "stem": "A product costing 60 kobo per unit to produce had been selling at the average rate of 1,200,000 units per month. After the product was improved, sales increased to an average of 2,000,000 units per month. However, the new product cost five percent more to produce. If the manufacturer's selling price in each instance was 75 kobo per unit, what was the manufacturer's added profit per month with the newer product?",
+      "options": [
+        "N20,000",
+        "N60,000",
+        "N200,000",
+        "N240,000",
+        "One cannot tell from the given data"
+      ],
+      "answer": 1,
+      "explanation": "Old profit is 15 kobo x 1,200,000 = N180,000. New profit is 12 kobo x 2,000,000 = N240,000. The added profit is N60,000.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0001",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "A person is standing on a staircase. He walks down 4 steps, up 3 steps, down 6 steps, up 2 steps, up 9 steps and down 2 steps. Where is he standing in relation to the step on which he started?",
+      "options": [
+        "2 steps above",
+        "1 step above",
+        "the same place",
+        "1 step below",
+        "4 steps above"
+      ],
+      "answer": 0,
+      "explanation": "Net movement is -4 + 3 - 6 + 2 + 9 - 2 = +2 steps, so he is 2 steps above the starting step.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0002",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "In the Excel Manufacturing Company, 46 percent of the employees are men. If 60 percent of the employees are unionized and 70 percent of these are men, what percent of the non-unionized workers are women?",
+      "options": [
+        "90%",
+        "87.5%",
+        "66.7%",
+        "50%",
+        "36%"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"90%\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0003",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "For a certain concert, 560 tickets were sold for a total of N2,150. If an orchestra seat sold for twice the balcony seat price of N2.50, how many of the tickets sold were balcony seat tickets?",
+      "options": [
+        "235",
+        "260",
+        "300",
+        "325",
+        "358"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"260\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0004",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "Joe sells major appliances. For each appliance he sells, Joe receives a commission of N50 plus 10 percent of the selling price. During one particular week he sold 6 appliances for selling prices totalling N3,620. What was the total of Joe's commission for that week?",
+      "options": [
+        "N412",
+        "N526",
+        "N585",
+        "N605",
+        "N662"
+      ],
+      "answer": 4,
+      "explanation": "The correct answer is \"N662\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0005",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "What is the side of a square if its area is 36x²?",
+      "options": [
+        "9",
+        "9x",
+        "6x²",
+        "6",
+        "6x"
+      ],
+      "answer": 4,
+      "explanation": "The correct answer is \"6x\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0006",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "Mr. Akande purchased stock for N1,500 and sold two-thirds of it after its value doubled. He sold the remaining stock at 5 times its purchase price. What was his total profit on the stock?",
+      "options": [
+        "N1500",
+        "N2000",
+        "N2500",
+        "N3000",
+        "N6000"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"N3000\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0007",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "Chima is two years older than Dave, who is twice as old as Emeka. If the ages of the three total 27 years, how old is Dave?",
+      "options": [
+        "5 years",
+        "8 years",
+        "9 years",
+        "10 years",
+        "12 years"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"10 years\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0008",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "If Smart were twice as old as he is, he would be 40 years older than Chukwuka. If Chukwuka is 10 years younger than Smart, how old is Smart?",
+      "options": [
+        "30",
+        "20",
+        "40",
+        "50",
+        "60"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"30\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0009",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "A sales representative will receive a 15% commission on a sale of N5600. If he has already received an advance of N360 on that commission, how much more is he due on the commission?",
+      "options": [
+        "N840",
+        "N408",
+        "N480",
+        "N504",
+        "N450"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"N480\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0010",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "During a half-price sale, Mr. Omoniyi bought a tin of powdered milk for the usual price and the second time for one-half the usual price. If he had N180 for the 2 tins, what was the usual price of a tin of powdered milk?",
+      "options": [
+        "N120",
+        "N50",
+        "N90",
+        "N60",
+        "N240"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"N120\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0011",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "Professor Akinwale started his lecture at 1.21pm and ended it at 3.36pm the same afternoon. How many minutes long was the lecture?",
+      "options": [
+        "457",
+        "215",
+        "150",
+        "135",
+        "75"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"135\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0012",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "A certain tax rate is N0.82 per N100. What is this rate, expressed as a percent?",
+      "options": [
+        "82%",
+        "8.2%",
+        "0.82%",
+        "0.082%",
+        "0.0082%"
+      ],
+      "answer": 2,
+      "explanation": "N0.82 out of N100 is 0.82 percent.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0013",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "If a sales representative earned a total of N18000 in commissions in one year, what was the amount she earned in March if the total commissions she earned in that month was half her monthly average for the year?",
+      "options": [
+        "N3000",
+        "N1500",
+        "N900",
+        "N750",
+        "N500"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"N750\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0014",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "What is .03 times .05, expressed as a percent?",
+      "options": [
+        "15%",
+        "1.5%",
+        ".15%",
+        ".015%",
+        ".0015%"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \".15%\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0015",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "The number 50 is what percent of 2000?",
+      "options": [
+        "2.5%",
+        "5%",
+        "10%",
+        "40%",
+        "400%"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is \"2.5%\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0016",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "Which of the following are possible values for the angles of a parallelogram? I. 90, 90, 90, 90 II. 40, 70, 50, 140 III. 50, 130, 50, 130",
+      "options": [
+        "I only",
+        "II only",
+        "I and III only",
+        "II and III only",
+        "I, II and III"
+      ],
+      "answer": 2,
+      "explanation": "A parallelogram must have angles that sum to 360 degrees in opposite pairs. I and III qualify; II sums to 300 degrees.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0017",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "If x + y = 2 and x = 4, then x + 2y is",
+      "options": [
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"0\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0018",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "For which of the following can the area be found if the perimeter is given?",
+      "options": [
+        "Rectangle",
+        "Circle",
+        "Triangle",
+        "Parallelogram",
+        "Hexagon"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Circle\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-QUA-0019",
+      "company_id": "OTHERS",
+      "section": "Quantitative Analysis",
+      "stem": "A magazine cost N1.00 per copy to produce. If N20,000 was taken in for advertising in the magazine, how many copies at 75 kobo per copy must be sold to make a profit of exactly N10,000?",
+      "options": [
+        "10,000",
+        "20,000",
+        "25,000",
+        "35,000",
+        "40,000"
+      ],
+      "answer": 4,
+      "explanation": "Profit is N20,000 - N1.00x + N0.75x = N10,000, so 0.25x = N10,000 and x = 40,000 copies.",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0001",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "Which two personnel functions described in the passage appear to have the most in common?",
+      "options": [
+        "Research and advisory",
+        "Research and review",
+        "Advisory and review",
+        "Procedure and review",
+        "Research and procedure"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Research and review\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "A personnel department should first of all think of itself as a research group. The research I am thinking of is a questioning of personnel techniques and a re-examining of accepted procedures. It is searching for facts and anticipating future developments. It is thinking about your job and exploring new ways of carrying it out. Secondly, a personnel department should equip itself with the knowledge and experience that will enable it to advise top management on personnel policies and, when appropriate, to draw management's attention to the employee relations implications of contemplated courses of action. Third, personnel people should work closely with line management in developing guidelines and procedures that will help the operating people carry out their responsibilities in the employee relations area. Such guides will put the specialised skills of personnel people at the disposal of line managers without removing the essential day-to-day contact they should have with their own people. Finally, the personnel department should perform a review or survey function. Are personnel policies and programs being administered correctly? Are there particular problems that make modifications necessary? Are the programs accomplishing what they were intended to accomplish? Should changes be made to strengthen them? These are some important questions that a review function can help answer."
+    },
+    {
+      "id": "OTHERS-VER-0002",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "In the sentence \"Such guides will put the specialised skills of personnel people at the disposal of line managers without removing the essential day-to-day contact they should have with their own people\", \"they\" refers most clearly to",
+      "options": [
+        "\"personnel department\"",
+        "\"top management\"",
+        "\"guidelines and procedures\"",
+        "\"personnel people\"",
+        "\"line managers\""
+      ],
+      "answer": 4,
+      "explanation": "The correct answer is \"\"line managers\"\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "A personnel department should first of all think of itself as a research group. The research I am thinking of is a questioning of personnel techniques and a re-examining of accepted procedures. It is searching for facts and anticipating future developments. It is thinking about your job and exploring new ways of carrying it out. Secondly, a personnel department should equip itself with the knowledge and experience that will enable it to advise top management on personnel policies and, when appropriate, to draw management's attention to the employee relations implications of contemplated courses of action. Third, personnel people should work closely with line management in developing guidelines and procedures that will help the operating people carry out their responsibilities in the employee relations area. Such guides will put the specialised skills of personnel people at the disposal of line managers without removing the essential day-to-day contact they should have with their own people. Finally, the personnel department should perform a review or survey function. Are personnel policies and programs being administered correctly? Are there particular problems that make modifications necessary? Are the programs accomplishing what they were intended to accomplish? Should changes be made to strengthen them? These are some important questions that a review function can help answer."
+    },
+    {
+      "id": "OTHERS-VER-0003",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "The questions posed in the last paragraph are ones which are to be answered primarily through",
+      "options": [
+        "foreseeing possible developments",
+        "effective communication with employees",
+        "critical evaluation",
+        "conscientious application of policies",
+        "provision of flexibility in approaches"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"critical evaluation\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "A personnel department should first of all think of itself as a research group. The research I am thinking of is a questioning of personnel techniques and a re-examining of accepted procedures. It is searching for facts and anticipating future developments. It is thinking about your job and exploring new ways of carrying it out. Secondly, a personnel department should equip itself with the knowledge and experience that will enable it to advise top management on personnel policies and, when appropriate, to draw management's attention to the employee relations implications of contemplated courses of action. Third, personnel people should work closely with line management in developing guidelines and procedures that will help the operating people carry out their responsibilities in the employee relations area. Such guides will put the specialised skills of personnel people at the disposal of line managers without removing the essential day-to-day contact they should have with their own people. Finally, the personnel department should perform a review or survey function. Are personnel policies and programs being administered correctly? Are there particular problems that make modifications necessary? Are the programs accomplishing what they were intended to accomplish? Should changes be made to strengthen them? These are some important questions that a review function can help answer."
+    },
+    {
+      "id": "OTHERS-VER-0004",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "Why does the author regard the day-to-day contact with line managers as \"essential\"?",
+      "options": [
+        "This is needed to search for facts and anticipate developments",
+        "This is important for advising top management",
+        "This forms the basis for developing guidelines and procedures",
+        "This is basic for knowing that policies and programs are administered properly",
+        "The author does not clearly say why"
+      ],
+      "answer": 4,
+      "explanation": "The correct answer is \"The author does not clearly say why\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "A personnel department should first of all think of itself as a research group. The research I am thinking of is a questioning of personnel techniques and a re-examining of accepted procedures. It is searching for facts and anticipating future developments. It is thinking about your job and exploring new ways of carrying it out. Secondly, a personnel department should equip itself with the knowledge and experience that will enable it to advise top management on personnel policies and, when appropriate, to draw management's attention to the employee relations implications of contemplated courses of action. Third, personnel people should work closely with line management in developing guidelines and procedures that will help the operating people carry out their responsibilities in the employee relations area. Such guides will put the specialised skills of personnel people at the disposal of line managers without removing the essential day-to-day contact they should have with their own people. Finally, the personnel department should perform a review or survey function. Are personnel policies and programs being administered correctly? Are there particular problems that make modifications necessary? Are the programs accomplishing what they were intended to accomplish? Should changes be made to strengthen them? These are some important questions that a review function can help answer."
+    },
+    {
+      "id": "OTHERS-VER-0005",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "The function of the sentence beginning \"Such guides...\" is that of",
+      "options": [
+        "providing a rationale",
+        "emphasizing a point",
+        "indicating an analogy",
+        "adding details",
+        "presenting evidence"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"emphasizing a point\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "A personnel department should first of all think of itself as a research group. The research I am thinking of is a questioning of personnel techniques and a re-examining of accepted procedures. It is searching for facts and anticipating future developments. It is thinking about your job and exploring new ways of carrying it out. Secondly, a personnel department should equip itself with the knowledge and experience that will enable it to advise top management on personnel policies and, when appropriate, to draw management's attention to the employee relations implications of contemplated courses of action. Third, personnel people should work closely with line management in developing guidelines and procedures that will help the operating people carry out their responsibilities in the employee relations area. Such guides will put the specialised skills of personnel people at the disposal of line managers without removing the essential day-to-day contact they should have with their own people. Finally, the personnel department should perform a review or survey function. Are personnel policies and programs being administered correctly? Are there particular problems that make modifications necessary? Are the programs accomplishing what they were intended to accomplish? Should changes be made to strengthen them? These are some important questions that a review function can help answer."
+    },
+    {
+      "id": "OTHERS-VER-0006",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "All of the following are clearly indicated by the author as important for a personnel department to be effective except",
+      "options": [
+        "looking ahead to see what will be needed in the future",
+        "seeking to find new and better ways for handling personnel matters",
+        "giving counsel to high-level managers on matters of personnel policy",
+        "having day-to-day contacts with people in the various line departments",
+        "looking for new ways to make one's job more effective"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"having day-to-day contacts with people in the various line departments\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published",
+      "passage": "A personnel department should first of all think of itself as a research group. The research I am thinking of is a questioning of personnel techniques and a re-examining of accepted procedures. It is searching for facts and anticipating future developments. It is thinking about your job and exploring new ways of carrying it out. Secondly, a personnel department should equip itself with the knowledge and experience that will enable it to advise top management on personnel policies and, when appropriate, to draw management's attention to the employee relations implications of contemplated courses of action. Third, personnel people should work closely with line management in developing guidelines and procedures that will help the operating people carry out their responsibilities in the employee relations area. Such guides will put the specialised skills of personnel people at the disposal of line managers without removing the essential day-to-day contact they should have with their own people. Finally, the personnel department should perform a review or survey function. Are personnel policies and programs being administered correctly? Are there particular problems that make modifications necessary? Are the programs accomplishing what they were intended to accomplish? Should changes be made to strengthen them? These are some important questions that a review function can help answer."
+    },
+    {
+      "id": "OTHERS-VER-0007",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "BOOKKEEPER : ACCOUNTANT",
+      "options": [
+        "Player : Coach",
+        "Farmer : Cowboy",
+        "Senator : Congressman",
+        "Typist : Secretary",
+        "Janitor : Engineer"
+      ],
+      "answer": 2,
+      "explanation": "The correct answer is \"Senator : Congressman\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0008",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "LAWYER : JUDGE",
+      "options": [
+        "Message : Messenger",
+        "Capitalist : Interest",
+        "Mother : Daughter",
+        "Reporter : Editor",
+        "Lieutenant : Army"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Reporter : Editor\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0009",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "STARVATION : FAMINE",
+      "options": [
+        "Energy : Resistance",
+        "Ship : Harbour",
+        "Dissect : Join",
+        "Disease : Epidemic",
+        "Surgeon : Operation"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Disease : Epidemic\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0010",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "APPLE : PIE",
+      "options": [
+        "Dentist : Teeth",
+        "Milk : Cake",
+        "Sin : evil",
+        "Flour : bread",
+        "Eat : salad"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"Flour : bread\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0011",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "BOMB : TARGET",
+      "options": [
+        "Aim : Miss",
+        "Train : Station",
+        "Brow : Forehead",
+        "Ball : Throw",
+        "Vest : Suit"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"Train : Station\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0012",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the option opposite in meaning to \"overpriced\" in this sentence: \"I'm not interested in buying that shirt. I think it is overpriced.\"",
+      "options": [
+        "too expensive",
+        "cheap",
+        "priceless",
+        "overrated",
+        "costly"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"cheap\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0013",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the option opposite in meaning to \"drew the line\" in this sentence: \"Despite his laxity in other matters, Tunde's father drew the line on truancy.\"",
+      "options": [
+        "rejected",
+        "favoured",
+        "emphasized",
+        "ignored",
+        "hates"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"ignored\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0014",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the option opposite in meaning to \"rescinded\" in this sentence: \"The striking workers have vowed not to return to work until the decision is rescinded.\"",
+      "options": [
+        "changed",
+        "implemented",
+        "cancelled",
+        "dismissed",
+        "incorporated"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is \"implemented\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0015",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the option opposite in meaning to \"see eye to eye\" in this sentence: \"It is rare for a leader and his deputy to see eye to eye.\"",
+      "options": [
+        "reproach",
+        "respect each other",
+        "be of one kind",
+        "disagree",
+        "be generous"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"disagree\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0016",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "Choose the option opposite in meaning to \"renegade\" in this sentence: \"It is surprising that this politician has now turned renegade.\"",
+      "options": [
+        "militant",
+        "corrupt",
+        "quiet",
+        "loyal",
+        "useless"
+      ],
+      "answer": 3,
+      "explanation": "The correct answer is \"loyal\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0017",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "Since we are living in Lagos for five years, we are reluctant to move to another city.",
+      "options": [
+        "Since we are living",
+        "Being that we are living",
+        "Being that we have been",
+        "Since we have been living",
+        "Since we were living"
+      ],
+      "answer": 3,
+      "explanation": "The present perfect continuous \"have been living\" is needed with \"for five years\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
+      "status": "published"
+    },
+    {
+      "id": "OTHERS-VER-0018",
+      "company_id": "OTHERS",
+      "section": "Verbal Reasoning",
+      "stem": "It was us who had left before he arrived.",
+      "options": [
+        "us who had left before he arrived",
+        "we who had left before he arrived",
+        "we who had went before he arrived",
+        "us who had went before he arrived",
+        "we who had left before the time he had arrived"
+      ],
+      "answer": 1,
+      "explanation": "The subject complement after \"It was\" takes the subject pronoun \"we\", not \"us\".",
+      "difficulty": "medium",
+      "tags": [],
+      "source": "https://www.pmtutor.org/",
       "status": "published"
     }
   ]

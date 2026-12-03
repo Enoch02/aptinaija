@@ -206,6 +206,35 @@
         }
       ],
       "source": "https://nairabookstore.com/"
+    },
+    "OTHERS": {
+      "title": "P&G / Unity Bank Mock",
+      "company_id": "OTHERS",
+      "company": "P&G / Unity Bank",
+      "provider": "PM Tutor / POeTSolvers sample",
+      "sections": [
+        {
+          "section": "Numerical Reasoning",
+          "count": 20,
+          "minutes": 20
+        },
+        {
+          "section": "Verbal Reasoning",
+          "count": 16,
+          "minutes": 16
+        },
+        {
+          "section": "Quantitative Analysis",
+          "count": 19,
+          "minutes": 19
+        },
+        {
+          "section": "General Knowledge",
+          "count": 9,
+          "minutes": 10
+        }
+      ],
+      "source": "https://www.pmtutor.org/"
     }
   }
 }
