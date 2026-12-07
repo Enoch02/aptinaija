@@ -50,6 +50,7 @@ interface BookmarkRepository {
 interface SettingsRepository {
     val settings: Flow<AppSettings>
     suspend fun setThemeMode(value: AppThemeMode)
+    suspend fun setFontScale(value: Float)
     suspend fun setShuffleQuestions(value: Boolean)
     suspend fun setShuffleOptions(value: Boolean)
     suspend fun setDefaultQuestionCount(value: Int)

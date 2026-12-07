@@ -1,5 +1,6 @@
 package com.enoch02.aptinaija.feature.settings
 
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
@@ -9,6 +10,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeDown
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -91,6 +93,19 @@ class SettingsContentTest {
     }
 
     @Test
+    fun fontSizeSlider_invokesCallbackWithStop() {
+        var scale: Float? = null
+        setSettings(AppSettings(), onFontScale = { scale = it })
+
+        composeRule.onNodeWithTag("settings_font_size_slider")
+            .performSemanticsAction(SemanticsActions.SetProgress) { it(4f) }
+
+        composeRule.runOnIdle {
+            assertEquals(1.30f, scale ?: 0f, 0.001f)
+        }
+    }
+
+    @Test
     fun adsConsent_opensInformationalDialogAndDismisses() {
         setSettings(AppSettings())
 
@@ -148,6 +163,7 @@ class SettingsContentTest {
 
     private fun setSettings(
         settings: AppSettings,
+        onFontScale: (Float) -> Unit = {},
         onThemeMode: (AppThemeMode) -> Unit = {},
         onShuffleQuestions: (Boolean) -> Unit = {},
         onShuffleOptions: (Boolean) -> Unit = {},
@@ -158,6 +174,7 @@ class SettingsContentTest {
             AptiNaijaTheme(fontScale = fontScale) {
                 SettingsContent(
                     settings = settings,
+                    onFontScale = onFontScale,
                     onThemeMode = onThemeMode,
                     onShuffleQuestions = onShuffleQuestions,
                     onShuffleOptions = onShuffleOptions,

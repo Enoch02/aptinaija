@@ -3,6 +3,7 @@ package com.enoch02.aptinaija.feature.settings
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -20,16 +21,20 @@ import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
+import androidx.compose.material3.Slider
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
@@ -40,8 +45,10 @@ import com.enoch02.aptinaija.R
 import com.enoch02.aptinaija.core.designsystem.AptiNaijaTheme
 import com.enoch02.aptinaija.domain.model.AppSettings
 import com.enoch02.aptinaija.domain.model.AppThemeMode
+import com.enoch02.aptinaija.domain.model.FontSize
 import com.mikepenz.aboutlibraries.ui.compose.android.produceLibraries
 import com.mikepenz.aboutlibraries.ui.compose.m3.LibrariesContainer
+import kotlin.math.roundToInt
 
 @Composable
 fun SettingsScreen(
@@ -51,6 +58,7 @@ fun SettingsScreen(
 
     SettingsContent(
         settings = settings,
+        onFontScale = viewModel::setFontScale,
         onThemeMode = viewModel::setThemeMode,
         onShuffleQuestions = viewModel::setShuffleQuestions,
         onShuffleOptions = viewModel::setShuffleOptions,
@@ -62,6 +70,7 @@ fun SettingsScreen(
 @Composable
 internal fun SettingsContent(
     settings: AppSettings,
+    onFontScale: (Float) -> Unit,
     onThemeMode: (AppThemeMode) -> Unit,
     onShuffleQuestions: (Boolean) -> Unit,
     onShuffleOptions: (Boolean) -> Unit,
@@ -78,6 +87,8 @@ internal fun SettingsContent(
             .padding(horizontal = 16.dp, vertical = 8.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
+        FontSizeRow(scale = settings.fontScale, onScaleChange = onFontScale)
+
         ThemeModeRow(selected = settings.themeMode, onSelected = onThemeMode)
 
         SwitchRow(
@@ -142,6 +153,46 @@ internal fun SettingsContent(
                     .testTag("settings_open_source_licenses_sheet")
             )
         }
+    }
+}
+
+@Composable
+private fun FontSizeRow(scale: Float, onScaleChange: (Float) -> Unit) {
+    val stops = FontSize.SCALES
+    val selectedIndex = stops.indexOf(scale).takeIf { it >= 0 } ?: stops.indexOf(FontSize.DEFAULT)
+    var sliderPosition by remember(scale) { mutableFloatStateOf(selectedIndex.toFloat()) }
+
+    Column(modifier = Modifier.testTag("settings_font_size")) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(
+                text = stringResource(R.string.settings_font_size),
+                style = MaterialTheme.typography.titleMedium
+            )
+            Text(
+                text = stringResource(
+                    R.string.settings_font_size_value,
+                    (scale * 100).roundToInt()
+                ),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+        Slider(
+            value = sliderPosition,
+            onValueChange = { raw ->
+                val index = raw.roundToInt().coerceIn(stops.indices)
+                sliderPosition = index.toFloat()
+                val next = stops[index]
+                if (next != scale) onScaleChange(next)
+            },
+            valueRange = 0f..stops.lastIndex.toFloat(),
+            steps = stops.size - 2,
+            modifier = Modifier.testTag("settings_font_size_slider")
+        )
     }
 }
 
@@ -280,6 +331,7 @@ private fun SettingsContentPreview() {
     AptiNaijaTheme {
         SettingsContent(
             settings = AppSettings(themeMode = AppThemeMode.AUTO),
+            onFontScale = {},
             onThemeMode = {},
             onShuffleQuestions = {},
             onShuffleOptions = {},

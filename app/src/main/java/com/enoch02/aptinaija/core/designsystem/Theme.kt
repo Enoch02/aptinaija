@@ -10,6 +10,7 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
@@ -275,10 +276,15 @@ fun AptiNaijaTheme(
     }
 
     val density = LocalDensity.current
-    CompositionLocalProvider(LocalDensity provides Density(density.density, fontScale)) {
+    // FR-14 scales relative to the user's system font size instead of replacing it.
+    val effectiveFontScale = density.fontScale * fontScale
+    val typography = remember(effectiveFontScale) {
+        AppTypography.withMinimumRenderedSize(minimumSp = 12f, fontScale = effectiveFontScale)
+    }
+    CompositionLocalProvider(LocalDensity provides Density(density.density, effectiveFontScale)) {
         MaterialTheme(
             colorScheme = colorScheme,
-            typography = AppTypography,
+            typography = typography,
             content = content
         )
     }

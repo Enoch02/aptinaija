@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.enoch02.aptinaija.domain.model.AppSettings
 import com.enoch02.aptinaija.domain.model.AppThemeMode
+import com.enoch02.aptinaija.domain.model.FontSize
 import com.enoch02.aptinaija.domain.model.QuestionCount
 import com.enoch02.aptinaija.domain.repository.SettingsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -26,6 +27,10 @@ class SettingsViewModel @Inject constructor(
 
     fun setThemeMode(value: AppThemeMode) {
         viewModelScope.launch { repository.setThemeMode(value) }
+    }
+
+    fun setFontScale(value: Float) {
+        viewModelScope.launch { repository.setFontScale(FontSize.normalize(value)) }
     }
 
     fun setShuffleQuestions(value: Boolean) {

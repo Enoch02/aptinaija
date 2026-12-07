@@ -139,8 +139,21 @@ object QuestionCount {
 
 data class AppSettings(
     val themeMode: AppThemeMode = AppThemeMode.AUTO,
+    val fontScale: Float = FontSize.DEFAULT,
     val shuffleQuestions: Boolean = true,
     val shuffleOptions: Boolean = true,
     val defaultQuestionCount: Int = QuestionCount.DEFAULT,
     val passMarkPercent: Int = 50
 )
+
+/**
+ * FR-14 font-size stops. 1.00x is the middle stop so the slider's centre is the default.
+ * Lower stops keep the smallest text at 12sp via [com.enoch02.aptinaija.core.designsystem.AppTypography].
+ */
+object FontSize {
+    val SCALES = listOf(0.85f, 0.95f, 1.00f, 1.15f, 1.30f)
+    val DEFAULT = 1.00f
+
+    fun normalize(value: Float): Float =
+        SCALES.minByOrNull { kotlin.math.abs(it - value) } ?: DEFAULT
+}
