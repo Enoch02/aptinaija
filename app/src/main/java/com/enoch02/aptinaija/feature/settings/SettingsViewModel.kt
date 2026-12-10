@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import com.enoch02.aptinaija.domain.model.AppSettings
 import com.enoch02.aptinaija.domain.model.AppThemeMode
 import com.enoch02.aptinaija.domain.model.FontSize
+import com.enoch02.aptinaija.domain.model.PassMark
 import com.enoch02.aptinaija.domain.model.QuestionCount
 import com.enoch02.aptinaija.domain.repository.SettingsRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -46,6 +47,6 @@ class SettingsViewModel @Inject constructor(
     }
 
     fun setPassMarkPercent(value: Int) {
-        viewModelScope.launch { repository.setPassMarkPercent(value.coerceIn(10, 90)) }
+        viewModelScope.launch { repository.setPassMarkPercent(PassMark.normalize(value)) }
     }
 }

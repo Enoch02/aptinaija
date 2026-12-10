@@ -46,6 +46,7 @@ import com.enoch02.aptinaija.core.designsystem.AptiNaijaTheme
 import com.enoch02.aptinaija.domain.model.AppSettings
 import com.enoch02.aptinaija.domain.model.AppThemeMode
 import com.enoch02.aptinaija.domain.model.FontSize
+import com.enoch02.aptinaija.domain.model.PassMark
 import com.mikepenz.aboutlibraries.ui.compose.android.produceLibraries
 import com.mikepenz.aboutlibraries.ui.compose.m3.LibrariesContainer
 import kotlin.math.roundToInt
@@ -62,7 +63,8 @@ fun SettingsScreen(
         onThemeMode = viewModel::setThemeMode,
         onShuffleQuestions = viewModel::setShuffleQuestions,
         onShuffleOptions = viewModel::setShuffleOptions,
-        onDefaultCount = viewModel::setDefaultQuestionCount
+        onDefaultCount = viewModel::setDefaultQuestionCount,
+        onPassMarkPercent = viewModel::setPassMarkPercent
     )
 }
 
@@ -74,7 +76,8 @@ internal fun SettingsContent(
     onThemeMode: (AppThemeMode) -> Unit,
     onShuffleQuestions: (Boolean) -> Unit,
     onShuffleOptions: (Boolean) -> Unit,
-    onDefaultCount: (Int) -> Unit
+    onDefaultCount: (Int) -> Unit,
+    onPassMarkPercent: (Int) -> Unit
 ) {
     var showAdsDialog by rememberSaveable { mutableStateOf(false) }
     var showLibrariesSheet by rememberSaveable { mutableStateOf(false) }
@@ -108,6 +111,8 @@ internal fun SettingsContent(
         )
 
         DefaultCountRow(selected = settings.defaultQuestionCount, onSelected = onDefaultCount)
+
+        PassMarkRow(percent = settings.passMarkPercent, onPercentChange = onPassMarkPercent)
 
         TextRow(
             title = stringResource(R.string.settings_ads_consent),
@@ -291,6 +296,43 @@ private fun DefaultCountRow(selected: Int, onSelected: (Int) -> Unit) {
 }
 
 @Composable
+private fun PassMarkRow(percent: Int, onPercentChange: (Int) -> Unit) {
+    val stops = PassMark.VALUES
+    val selectedIndex = stops.indexOf(percent).takeIf { it >= 0 } ?: stops.indexOf(PassMark.DEFAULT)
+    var sliderPosition by remember(percent) { mutableFloatStateOf(selectedIndex.toFloat()) }
+
+    Column(modifier = Modifier.testTag("settings_pass_mark")) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(
+                text = stringResource(R.string.settings_pass_mark),
+                style = MaterialTheme.typography.titleMedium
+            )
+            Text(
+                text = stringResource(R.string.settings_pass_mark_value, stops[selectedIndex]),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+        }
+        Slider(
+            value = sliderPosition,
+            onValueChange = { raw ->
+                val index = raw.roundToInt().coerceIn(stops.indices)
+                sliderPosition = index.toFloat()
+                val next = stops[index]
+                if (next != percent) onPercentChange(next)
+            },
+            valueRange = 0f..stops.lastIndex.toFloat(),
+            steps = stops.size - 2,
+            modifier = Modifier.testTag("settings_pass_mark_slider")
+        )
+    }
+}
+
+@Composable
 private fun TextRow(
     title: String,
     subtitle: String,
@@ -335,7 +377,8 @@ private fun SettingsContentPreview() {
             onThemeMode = {},
             onShuffleQuestions = {},
             onShuffleOptions = {},
-            onDefaultCount = {}
+            onDefaultCount = {},
+            onPassMarkPercent = {}
         )
     }
 }

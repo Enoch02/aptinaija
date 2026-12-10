@@ -106,6 +106,32 @@ class SettingsContentTest {
     }
 
     @Test
+    fun passMarkSlider_invokesCallbackWithStop() {
+        var percent: Int? = null
+        setSettings(AppSettings(), onPassMarkPercent = { percent = it })
+
+        composeRule.onNodeWithTag("settings_pass_mark_slider")
+            .performSemanticsAction(SemanticsActions.SetProgress) { it(4f) }
+
+        composeRule.runOnIdle {
+            assertEquals(70, percent)
+        }
+    }
+
+    @Test
+    fun passMarkSlider_minimumIsFiftyPercent() {
+        var percent: Int? = null
+        setSettings(AppSettings(passMarkPercent = 70), onPassMarkPercent = { percent = it })
+
+        composeRule.onNodeWithTag("settings_pass_mark_slider")
+            .performSemanticsAction(SemanticsActions.SetProgress) { it(0f) }
+
+        composeRule.runOnIdle {
+            assertEquals(50, percent)
+        }
+    }
+
+    @Test
     fun adsConsent_opensInformationalDialogAndDismisses() {
         setSettings(AppSettings())
 
@@ -168,6 +194,7 @@ class SettingsContentTest {
         onShuffleQuestions: (Boolean) -> Unit = {},
         onShuffleOptions: (Boolean) -> Unit = {},
         onDefaultCount: (Int) -> Unit = {},
+        onPassMarkPercent: (Int) -> Unit = {},
         fontScale: Float = 1f
     ) {
         composeRule.setContent {
@@ -178,7 +205,8 @@ class SettingsContentTest {
                     onThemeMode = onThemeMode,
                     onShuffleQuestions = onShuffleQuestions,
                     onShuffleOptions = onShuffleOptions,
-                    onDefaultCount = onDefaultCount
+                    onDefaultCount = onDefaultCount,
+                    onPassMarkPercent = onPassMarkPercent
                 )
             }
         }

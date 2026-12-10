@@ -13,6 +13,7 @@ import androidx.datastore.preferences.preferencesDataStore
 import com.enoch02.aptinaija.domain.model.AppSettings
 import com.enoch02.aptinaija.domain.model.AppThemeMode
 import com.enoch02.aptinaija.domain.model.FontSize
+import com.enoch02.aptinaija.domain.model.PassMark
 import com.enoch02.aptinaija.domain.repository.SettingsRepository
 import dagger.hilt.android.qualifiers.ApplicationContext
 import java.io.IOException
@@ -40,7 +41,9 @@ class SettingsRepositoryImpl @Inject constructor(
                 shuffleQuestions = prefs[Keys.SHUFFLE_QUESTIONS] ?: true,
                 shuffleOptions = prefs[Keys.SHUFFLE_OPTIONS] ?: true,
                 defaultQuestionCount = prefs[Keys.DEFAULT_QUESTION_COUNT] ?: 20,
-                passMarkPercent = prefs[Keys.PASS_MARK_PERCENT] ?: 50
+                passMarkPercent = PassMark.normalize(
+                    prefs[Keys.PASS_MARK_PERCENT] ?: PassMark.DEFAULT
+                )
             )
         }
 

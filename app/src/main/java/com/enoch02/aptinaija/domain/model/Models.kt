@@ -137,13 +137,23 @@ object QuestionCount {
     fun normalize(value: Int): Int = value.coerceIn(MIN, MAX)
 }
 
+object PassMark {
+    const val MIN = 50
+    const val MAX = 90
+    const val STEP = 5
+    const val DEFAULT = MIN
+    val VALUES: List<Int> = (MIN..MAX step STEP).toList()
+
+    fun normalize(value: Int): Int = VALUES.minByOrNull { kotlin.math.abs(it - value) } ?: DEFAULT
+}
+
 data class AppSettings(
     val themeMode: AppThemeMode = AppThemeMode.AUTO,
     val fontScale: Float = FontSize.DEFAULT,
     val shuffleQuestions: Boolean = true,
     val shuffleOptions: Boolean = true,
     val defaultQuestionCount: Int = QuestionCount.DEFAULT,
-    val passMarkPercent: Int = 50
+    val passMarkPercent: Int = PassMark.DEFAULT
 )
 
 /**
