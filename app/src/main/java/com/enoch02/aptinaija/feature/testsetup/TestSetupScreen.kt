@@ -41,6 +41,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
@@ -193,12 +194,14 @@ private fun ModeSelector(
                 shape = SegmentedButtonDefaults.itemShape(index = index, count = modes.size),
                 label = {
                     Text(
-                        when (mode) {
+                        text = when (mode) {
                             AttemptMode.PRACTICE -> stringResource(R.string.mode_practice)
                             AttemptMode.DRILL -> stringResource(R.string.mode_drill)
                             AttemptMode.MOCK -> stringResource(R.string.mock)
                             AttemptMode.RANDOM_QUIZ -> stringResource(R.string.mode_random_quiz)
-                        }
+                        },
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                 },
                 modifier = Modifier
