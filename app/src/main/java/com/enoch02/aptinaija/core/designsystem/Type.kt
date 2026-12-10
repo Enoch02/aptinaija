@@ -2,45 +2,23 @@ package com.enoch02.aptinaija.core.designsystem
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.googlefonts.Font
-import androidx.compose.ui.text.googlefonts.GoogleFont
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.isSpecified
 import com.enoch02.aptinaija.R
 
-val provider: GoogleFont.Provider = GoogleFont.Provider(
-    providerAuthority = "com.google.android.gms.fonts",
-    providerPackage = "com.google.android.gms",
-    certificates = R.array.com_google_android_gms_fonts_certs
-)
-
 // IBM Plex Sans — single family for all type roles (design decision).
+// Bundled in res/font for offline use (FR-15); OFL text ships in res/raw.
 // All four weights must be registered explicitly: M3 baseline styles request
 // Medium (500) for labels/titles, and Bold (700) for emphasized styles.
 // With only 400 registered, Compose would silently render every style as Regular.
 val plexSans = FontFamily(
-    Font(
-        googleFont = GoogleFont("IBM Plex Sans"),
-        fontProvider = provider,
-        weight = FontWeight.Normal,
-    ),
-    Font(
-        googleFont = GoogleFont("IBM Plex Sans"),
-        fontProvider = provider,
-        weight = FontWeight.Medium,
-    ),
-    Font(
-        googleFont = GoogleFont("IBM Plex Sans"),
-        fontProvider = provider,
-        weight = FontWeight.SemiBold,
-    ),
-    Font(
-        googleFont = GoogleFont("IBM Plex Sans"),
-        fontProvider = provider,
-        weight = FontWeight.Bold,
-    ),
+    Font(R.font.ibm_plex_sans_regular, FontWeight.Normal),
+    Font(R.font.ibm_plex_sans_medium, FontWeight.Medium),
+    Font(R.font.ibm_plex_sans_semibold, FontWeight.SemiBold),
+    Font(R.font.ibm_plex_sans_bold, FontWeight.Bold),
 )
 
 // Default Material 3 typography values
