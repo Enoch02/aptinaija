@@ -2,44 +2,23 @@ package com.enoch02.aptinaija.core.designsystem
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.googlefonts.Font
-import androidx.compose.ui.text.googlefonts.GoogleFont
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.unit.isSpecified
 import com.enoch02.aptinaija.R
 
-val provider: GoogleFont.Provider = GoogleFont.Provider(
-    providerAuthority = "com.google.android.gms.fonts",
-    providerPackage = "com.google.android.gms",
-    certificates = R.array.com_google_android_gms_fonts_certs
-)
-
 // IBM Plex Sans — single family for all type roles (design decision).
+// Bundled in res/font for offline use (FR-15); OFL text ships in res/raw.
 // All four weights must be registered explicitly: M3 baseline styles request
 // Medium (500) for labels/titles, and Bold (700) for emphasized styles.
 // With only 400 registered, Compose would silently render every style as Regular.
 val plexSans = FontFamily(
-    Font(
-        googleFont = GoogleFont("IBM Plex Sans"),
-        fontProvider = provider,
-        weight = FontWeight.Normal,
-    ),
-    Font(
-        googleFont = GoogleFont("IBM Plex Sans"),
-        fontProvider = provider,
-        weight = FontWeight.Medium,
-    ),
-    Font(
-        googleFont = GoogleFont("IBM Plex Sans"),
-        fontProvider = provider,
-        weight = FontWeight.SemiBold,
-    ),
-    Font(
-        googleFont = GoogleFont("IBM Plex Sans"),
-        fontProvider = provider,
-        weight = FontWeight.Bold,
-    ),
+    Font(R.font.ibm_plex_sans_regular, FontWeight.Normal),
+    Font(R.font.ibm_plex_sans_medium, FontWeight.Medium),
+    Font(R.font.ibm_plex_sans_semibold, FontWeight.SemiBold),
+    Font(R.font.ibm_plex_sans_bold, FontWeight.Bold),
 )
 
 // Default Material 3 typography values
@@ -63,3 +42,45 @@ val AppTypography = Typography(
     // NFR-08 deviation: M3 labelSmall is 11sp; our spec requires min 12sp.
     labelSmall = baseline.labelSmall.copy(fontFamily = plexSans, fontSize = 12.sp),
 )
+
+/**
+ * Raises any text style below [minimumSp] after the [fontScale] multiplier is applied.
+ * The multiplier comes from LocalDensity, so style sizes are pre-scaled by dividing.
+ * Line height is scaled with the font size to keep the proportion intact.
+ */
+fun Typography.withMinimumRenderedSize(minimumSp: Float, fontScale: Float): Typography {
+    if (fontScale <= 0f) return this
+    val rawMin = (minimumSp / fontScale).sp
+
+    fun clamp(style: TextStyle): TextStyle {
+        val size = style.fontSize
+        if (!size.isSpecified || !size.isSp || size.value >= rawMin.value) return style
+        val factor = rawMin.value / size.value
+        return style.copy(
+            fontSize = rawMin,
+            lineHeight = if (style.lineHeight.isSpecified) {
+                style.lineHeight * factor
+            } else {
+                style.lineHeight
+            }
+        )
+    }
+
+    return Typography(
+        displayLarge = clamp(displayLarge),
+        displayMedium = clamp(displayMedium),
+        displaySmall = clamp(displaySmall),
+        headlineLarge = clamp(headlineLarge),
+        headlineMedium = clamp(headlineMedium),
+        headlineSmall = clamp(headlineSmall),
+        titleLarge = clamp(titleLarge),
+        titleMedium = clamp(titleMedium),
+        titleSmall = clamp(titleSmall),
+        bodyLarge = clamp(bodyLarge),
+        bodyMedium = clamp(bodyMedium),
+        bodySmall = clamp(bodySmall),
+        labelLarge = clamp(labelLarge),
+        labelMedium = clamp(labelMedium),
+        labelSmall = clamp(labelSmall),
+    )
+}

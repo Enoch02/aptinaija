@@ -117,10 +117,16 @@
     <string name="settings_theme_light">Light</string>
     <string name="settings_theme_dark">Dark</string>
     <string name="settings_theme_auto">Auto</string>
+    <string name="settings_high_contrast">High contrast</string>
+    <string name="settings_high_contrast_body">Stronger text and outline colours</string>
+    <string name="settings_font_size">Font size</string>
+    <string name="settings_font_size_value">%1$d%%</string>
     <string name="settings_shuffle_questions">Shuffle questions</string>
     <string name="settings_shuffle_questions_body">Applies to practice and mocks</string>
     <string name="settings_shuffle_options">Shuffle options</string>
     <string name="settings_default_count">Default question count</string>
+    <string name="settings_pass_mark">Pass mark</string>
+    <string name="settings_pass_mark_value">%1$d%%</string>
     <string name="settings_ads_consent">Ads consent</string>
     <string name="settings_ads_manage">Manage preference</string>
     <string name="settings_ads_dialog_title">Ads consent</string>

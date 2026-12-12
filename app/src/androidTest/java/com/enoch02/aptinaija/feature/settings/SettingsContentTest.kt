@@ -1,5 +1,6 @@
 package com.enoch02.aptinaija.feature.settings
 
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsOff
 import androidx.compose.ui.test.assertIsOn
@@ -9,6 +10,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeDown
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -78,6 +80,25 @@ class SettingsContentTest {
     }
 
     @Test
+    fun highContrastSwitch_reflectsSetting() {
+        setSettings(AppSettings(highContrast = true))
+
+        composeRule.onNodeWithTag("settings_high_contrast").assertIsOn()
+    }
+
+    @Test
+    fun highContrastSwitch_invokesCallbackWithNewValue() {
+        var highContrast: Boolean? = null
+        setSettings(AppSettings(), onHighContrast = { highContrast = it })
+
+        composeRule.onNodeWithTag("settings_high_contrast").performClick()
+
+        composeRule.runOnIdle {
+            assert(highContrast == true)
+        }
+    }
+
+    @Test
     fun defaultCountButtons_invokeCallback() {
         var count: Int? = null
         setSettings(AppSettings(), onDefaultCount = { count = it })
@@ -87,6 +108,45 @@ class SettingsContentTest {
 
         composeRule.runOnIdle {
             assertEquals(40, count)
+        }
+    }
+
+    @Test
+    fun fontSizeSlider_invokesCallbackWithStop() {
+        var scale: Float? = null
+        setSettings(AppSettings(), onFontScale = { scale = it })
+
+        composeRule.onNodeWithTag("settings_font_size_slider")
+            .performSemanticsAction(SemanticsActions.SetProgress) { it(4f) }
+
+        composeRule.runOnIdle {
+            assertEquals(1.30f, scale ?: 0f, 0.001f)
+        }
+    }
+
+    @Test
+    fun passMarkSlider_invokesCallbackWithStop() {
+        var percent: Int? = null
+        setSettings(AppSettings(), onPassMarkPercent = { percent = it })
+
+        composeRule.onNodeWithTag("settings_pass_mark_slider")
+            .performSemanticsAction(SemanticsActions.SetProgress) { it(4f) }
+
+        composeRule.runOnIdle {
+            assertEquals(70, percent)
+        }
+    }
+
+    @Test
+    fun passMarkSlider_minimumIsFiftyPercent() {
+        var percent: Int? = null
+        setSettings(AppSettings(passMarkPercent = 70), onPassMarkPercent = { percent = it })
+
+        composeRule.onNodeWithTag("settings_pass_mark_slider")
+            .performSemanticsAction(SemanticsActions.SetProgress) { it(0f) }
+
+        composeRule.runOnIdle {
+            assertEquals(50, percent)
         }
     }
 
@@ -137,6 +197,9 @@ class SettingsContentTest {
         setSettings(AppSettings(), fontScale = 2f)
 
         composeRule.onNodeWithTag("settings_theme").performScrollTo().assertIsDisplayed()
+        composeRule.onNodeWithTag("settings_high_contrast_row")
+            .performScrollTo()
+            .assertIsDisplayed()
         composeRule.onNodeWithTag("settings_shuffle_questions_row")
             .performScrollTo()
             .assertIsDisplayed()
@@ -148,20 +211,26 @@ class SettingsContentTest {
 
     private fun setSettings(
         settings: AppSettings,
+        onFontScale: (Float) -> Unit = {},
         onThemeMode: (AppThemeMode) -> Unit = {},
+        onHighContrast: (Boolean) -> Unit = {},
         onShuffleQuestions: (Boolean) -> Unit = {},
         onShuffleOptions: (Boolean) -> Unit = {},
         onDefaultCount: (Int) -> Unit = {},
+        onPassMarkPercent: (Int) -> Unit = {},
         fontScale: Float = 1f
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
                 SettingsContent(
                     settings = settings,
+                    onFontScale = onFontScale,
                     onThemeMode = onThemeMode,
+                    onHighContrast = onHighContrast,
                     onShuffleQuestions = onShuffleQuestions,
                     onShuffleOptions = onShuffleOptions,
-                    onDefaultCount = onDefaultCount
+                    onDefaultCount = onDefaultCount,
+                    onPassMarkPercent = onPassMarkPercent
                 )
             }
         }

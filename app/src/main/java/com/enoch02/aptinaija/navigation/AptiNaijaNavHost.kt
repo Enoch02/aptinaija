@@ -60,7 +60,11 @@ fun AptiNaijaApp(navController: NavHostController = rememberNavController()) {
         AppThemeMode.AUTO -> isSystemInDarkTheme()
     }
 
-    AptiNaijaTheme(darkTheme = darkTheme) {
+    AptiNaijaTheme(
+        darkTheme = darkTheme,
+        fontScale = settings.fontScale,
+        highContrast = settings.highContrast
+    ) {
         Scaffold(
             contentWindowInsets = WindowInsets(0, 0, 0, 0),
             topBar = {
