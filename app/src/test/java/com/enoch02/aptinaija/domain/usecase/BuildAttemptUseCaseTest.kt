@@ -323,6 +323,8 @@ class BuildAttemptUseCaseTest {
 
         override suspend fun setFontScale(value: Float) = Unit
 
+        override suspend fun setHighContrast(value: Boolean) = Unit
+
         override suspend fun setShuffleQuestions(value: Boolean) = Unit
 
         override suspend fun setShuffleOptions(value: Boolean) = Unit

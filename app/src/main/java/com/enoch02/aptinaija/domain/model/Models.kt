@@ -150,6 +150,7 @@ object PassMark {
 data class AppSettings(
     val themeMode: AppThemeMode = AppThemeMode.AUTO,
     val fontScale: Float = FontSize.DEFAULT,
+    val highContrast: Boolean = false,
     val shuffleQuestions: Boolean = true,
     val shuffleOptions: Boolean = true,
     val defaultQuestionCount: Int = QuestionCount.DEFAULT,

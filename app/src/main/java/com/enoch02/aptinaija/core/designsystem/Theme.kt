@@ -92,10 +92,6 @@ private val darkScheme = darkColorScheme(
     surfaceContainerHighest = surfaceContainerHighestDark,
 )
 
-// NOTE: The four medium/high-contrast schemes below are intentionally staged
-// for the future "High contrast" settings toggle (NFR-08). They are not yet
-// wired into AppTheme — expect "never used" warnings until the toggle lands.
-
 private val mediumContrastLightColorScheme = lightColorScheme(
     primary = primaryLightMediumContrast,
     onPrimary = onPrimaryLightMediumContrast,
@@ -263,9 +259,13 @@ fun AptiNaijaTheme(
     // Dynamic color remains available as an opt-in for a future settings toggle.
     dynamicColor: Boolean = false,
     fontScale: Float = 1f,
+    highContrast: Boolean = false,
     content: @Composable() () -> Unit
 ) {
+    // High contrast is an accessibility setting, so it overrides dynamic color.
     val colorScheme = when {
+        highContrast && darkTheme -> highContrastDarkColorScheme
+        highContrast -> highContrastLightColorScheme
         dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
             val context = LocalContext.current
             if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)

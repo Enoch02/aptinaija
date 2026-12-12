@@ -34,6 +34,10 @@ class SettingsViewModel @Inject constructor(
         viewModelScope.launch { repository.setFontScale(FontSize.normalize(value)) }
     }
 
+    fun setHighContrast(value: Boolean) {
+        viewModelScope.launch { repository.setHighContrast(value) }
+    }
+
     fun setShuffleQuestions(value: Boolean) {
         viewModelScope.launch { repository.setShuffleQuestions(value) }
     }

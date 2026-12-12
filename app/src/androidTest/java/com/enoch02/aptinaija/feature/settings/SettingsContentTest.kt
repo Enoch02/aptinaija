@@ -80,6 +80,25 @@ class SettingsContentTest {
     }
 
     @Test
+    fun highContrastSwitch_reflectsSetting() {
+        setSettings(AppSettings(highContrast = true))
+
+        composeRule.onNodeWithTag("settings_high_contrast").assertIsOn()
+    }
+
+    @Test
+    fun highContrastSwitch_invokesCallbackWithNewValue() {
+        var highContrast: Boolean? = null
+        setSettings(AppSettings(), onHighContrast = { highContrast = it })
+
+        composeRule.onNodeWithTag("settings_high_contrast").performClick()
+
+        composeRule.runOnIdle {
+            assert(highContrast == true)
+        }
+    }
+
+    @Test
     fun defaultCountButtons_invokeCallback() {
         var count: Int? = null
         setSettings(AppSettings(), onDefaultCount = { count = it })
@@ -178,6 +197,9 @@ class SettingsContentTest {
         setSettings(AppSettings(), fontScale = 2f)
 
         composeRule.onNodeWithTag("settings_theme").performScrollTo().assertIsDisplayed()
+        composeRule.onNodeWithTag("settings_high_contrast_row")
+            .performScrollTo()
+            .assertIsDisplayed()
         composeRule.onNodeWithTag("settings_shuffle_questions_row")
             .performScrollTo()
             .assertIsDisplayed()
@@ -191,6 +213,7 @@ class SettingsContentTest {
         settings: AppSettings,
         onFontScale: (Float) -> Unit = {},
         onThemeMode: (AppThemeMode) -> Unit = {},
+        onHighContrast: (Boolean) -> Unit = {},
         onShuffleQuestions: (Boolean) -> Unit = {},
         onShuffleOptions: (Boolean) -> Unit = {},
         onDefaultCount: (Int) -> Unit = {},
@@ -203,6 +226,7 @@ class SettingsContentTest {
                     settings = settings,
                     onFontScale = onFontScale,
                     onThemeMode = onThemeMode,
+                    onHighContrast = onHighContrast,
                     onShuffleQuestions = onShuffleQuestions,
                     onShuffleOptions = onShuffleOptions,
                     onDefaultCount = onDefaultCount,

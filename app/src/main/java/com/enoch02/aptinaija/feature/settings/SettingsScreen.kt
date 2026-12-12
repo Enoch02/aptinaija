@@ -61,6 +61,7 @@ fun SettingsScreen(
         settings = settings,
         onFontScale = viewModel::setFontScale,
         onThemeMode = viewModel::setThemeMode,
+        onHighContrast = viewModel::setHighContrast,
         onShuffleQuestions = viewModel::setShuffleQuestions,
         onShuffleOptions = viewModel::setShuffleOptions,
         onDefaultCount = viewModel::setDefaultQuestionCount,
@@ -74,6 +75,7 @@ internal fun SettingsContent(
     settings: AppSettings,
     onFontScale: (Float) -> Unit,
     onThemeMode: (AppThemeMode) -> Unit,
+    onHighContrast: (Boolean) -> Unit,
     onShuffleQuestions: (Boolean) -> Unit,
     onShuffleOptions: (Boolean) -> Unit,
     onDefaultCount: (Int) -> Unit,
@@ -93,6 +95,14 @@ internal fun SettingsContent(
         FontSizeRow(scale = settings.fontScale, onScaleChange = onFontScale)
 
         ThemeModeRow(selected = settings.themeMode, onSelected = onThemeMode)
+
+        SwitchRow(
+            title = stringResource(R.string.settings_high_contrast),
+            subtitle = stringResource(R.string.settings_high_contrast_body),
+            checked = settings.highContrast,
+            onCheckedChange = onHighContrast,
+            testTag = "settings_high_contrast"
+        )
 
         SwitchRow(
             title = stringResource(R.string.settings_shuffle_questions),
@@ -375,6 +385,7 @@ private fun SettingsContentPreview() {
             settings = AppSettings(themeMode = AppThemeMode.AUTO),
             onFontScale = {},
             onThemeMode = {},
+            onHighContrast = {},
             onShuffleQuestions = {},
             onShuffleOptions = {},
             onDefaultCount = {},
