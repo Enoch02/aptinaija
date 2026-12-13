@@ -17,8 +17,6 @@ interface QuestionRepository {
     suspend fun ensurePackImported()
     fun observeCompanies(): Flow<List<CompanySummary>>
     fun observeSections(company: String): Flow<List<SectionSummary>>
-    fun observeQuestions(company: String, section: String?): Flow<List<Question>>
-    suspend fun questionById(id: String): Question?
     suspend fun randomQuestions(company: String?, section: String?, limit: Int): List<Question>
 }
 
@@ -37,13 +35,11 @@ interface AttemptRepository {
     fun observeWeakSections(limit: Int): Flow<List<SectionWeakness>>
     suspend fun sectionScores(attemptId: String): List<SectionScore>
     fun observeWrongQuestions(): Flow<List<Question>>
-    suspend fun resolveWrong(questionId: String)
 }
 
 interface BookmarkRepository {
     fun observeBookmarks(): Flow<List<Question>>
     fun observeCount(): Flow<Int>
-    fun observeIsBookmarked(questionId: String): Flow<Boolean>
     suspend fun toggle(questionId: String)
 }
 

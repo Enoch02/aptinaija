@@ -21,9 +21,6 @@ interface BookmarkDao {
     )
     fun observeAll(): Flow<List<QuestionEntity>>
 
-    @Query("SELECT EXISTS(SELECT 1 FROM bookmarks WHERE questionId = :questionId)")
-    fun observeIsBookmarked(questionId: String): Flow<Boolean>
-
     @Query("SELECT COUNT(*) FROM bookmarks")
     fun observeCount(): Flow<Int>
 

@@ -232,11 +232,6 @@ class BuildAttemptUseCaseTest {
         override fun observeSections(company: String): Flow<List<SectionSummary>> =
             flowOf(emptyList())
 
-        override fun observeQuestions(company: String, section: String?): Flow<List<Question>> =
-            flowOf(emptyList())
-
-        override suspend fun questionById(id: String): Question? = null
-
         override suspend fun randomQuestions(
             company: String?,
             section: String?,
@@ -300,8 +295,6 @@ class BuildAttemptUseCaseTest {
             emptyList()
 
         override fun observeWrongQuestions(): Flow<List<Question>> = flowOf(wrongQuestions)
-
-        override suspend fun resolveWrong(questionId: String) = Unit
     }
 
     private class FakeBookmarkRepository(
@@ -309,8 +302,6 @@ class BuildAttemptUseCaseTest {
     ) : BookmarkRepository {
         override fun observeBookmarks(): Flow<List<Question>> = flowOf(bookmarked)
         override fun observeCount(): Flow<Int> = flowOf(bookmarked.size)
-        override fun observeIsBookmarked(questionId: String): Flow<Boolean> =
-            flowOf(bookmarked.any { it.id == questionId })
         override suspend fun toggle(questionId: String) = Unit
     }
 

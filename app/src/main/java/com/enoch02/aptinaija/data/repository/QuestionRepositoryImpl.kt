@@ -30,11 +30,6 @@ class QuestionRepositoryImpl @Inject constructor(
             rows.map { SectionSummary(section = it.section, questionCount = it.questionCount) }
         }
 
-    override fun observeQuestions(company: String, section: String?): Flow<List<Question>> =
-        questionDao.observeFiltered(company, section).map { rows -> rows.map { it.toDomain() } }
-
-    override suspend fun questionById(id: String): Question? = questionDao.byId(id)?.toDomain()
-
     override suspend fun randomQuestions(
         company: String?,
         section: String?,
