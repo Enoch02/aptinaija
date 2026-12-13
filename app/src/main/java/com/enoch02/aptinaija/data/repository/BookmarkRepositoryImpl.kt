@@ -20,9 +20,6 @@ class BookmarkRepositoryImpl @Inject constructor(
 
     override fun observeCount(): Flow<Int> = bookmarkDao.observeCount()
 
-    override fun observeIsBookmarked(questionId: String): Flow<Boolean> =
-        bookmarkDao.observeIsBookmarked(questionId)
-
     override suspend fun toggle(questionId: String) {
         if (bookmarkDao.isBookmarked(questionId)) {
             bookmarkDao.delete(questionId)

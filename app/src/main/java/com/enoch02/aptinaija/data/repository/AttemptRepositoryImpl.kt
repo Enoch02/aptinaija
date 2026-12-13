@@ -110,8 +110,4 @@ class AttemptRepositoryImpl @Inject constructor(
 
     override fun observeWrongQuestions(): Flow<List<Question>> =
         wrongQuestionDao.observeUnresolved().map { rows -> rows.map { it.toDomain() } }
-
-    override suspend fun resolveWrong(questionId: String) {
-        wrongQuestionDao.resolve(questionId, System.currentTimeMillis())
-    }
 }

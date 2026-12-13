@@ -11,7 +11,7 @@ enum class Difficulty {
 
 enum class AttemptMode { PRACTICE, DRILL, MOCK, RANDOM_QUIZ }
 
-enum class AttemptStatus { IN_PROGRESS, COMPLETED, ABANDONED }
+enum class AttemptStatus { IN_PROGRESS, COMPLETED }
 
 data class Question(
     val id: String,
