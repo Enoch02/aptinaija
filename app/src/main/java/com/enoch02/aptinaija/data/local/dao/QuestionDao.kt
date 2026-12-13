@@ -9,17 +9,16 @@ import kotlinx.coroutines.flow.Flow
 
 data class CompanyCountRow(
     val company: String,
-    val questionCount: Int
+    val questionCount: Int,
 )
 
 data class SectionCountRow(
     val section: String,
-    val questionCount: Int
+    val questionCount: Int,
 )
 
 @Dao
 interface QuestionDao {
-
     @Query("SELECT COUNT(*) FROM questions")
     suspend fun count(): Int
 
@@ -30,9 +29,13 @@ interface QuestionDao {
           AND (:section IS NULL OR section = :section)
         ORDER BY RANDOM()
         LIMIT :limit
-        """
+        """,
     )
-    suspend fun random(company: String?, section: String?, limit: Int): List<QuestionEntity>
+    suspend fun random(
+        company: String?,
+        section: String?,
+        limit: Int,
+    ): List<QuestionEntity>
 
     @Query(
         """
@@ -40,7 +43,7 @@ interface QuestionDao {
         FROM questions
         GROUP BY company
         ORDER BY company
-        """
+        """,
     )
     fun observeCompanyCounts(): Flow<List<CompanyCountRow>>
 
@@ -51,7 +54,7 @@ interface QuestionDao {
         WHERE company = :company
         GROUP BY section
         ORDER BY section
-        """
+        """,
     )
     fun observeSectionCounts(company: String): Flow<List<SectionCountRow>>
 

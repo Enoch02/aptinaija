@@ -4,7 +4,6 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 
 class PassMarkTest {
-
     @Test
     fun valuesRunFromFiftyToNinetyInFivePercentSteps() {
         assertEquals((50..90 step 5).toList(), PassMark.VALUES)

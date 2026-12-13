@@ -7,7 +7,7 @@ import androidx.room.PrimaryKey
 
 @Entity(
     tableName = "questions",
-    indices = [Index("company"), Index("section"), Index("difficulty")]
+    indices = [Index("company"), Index("section"), Index("difficulty")],
 )
 data class QuestionEntity(
     @PrimaryKey val id: String,
@@ -21,7 +21,7 @@ data class QuestionEntity(
     val passage: String?,
     val sourceUrl: String?,
     val tagsJson: String,
-    val status: String
+    val status: String,
 )
 
 @Entity(tableName = "test_templates")
@@ -35,7 +35,7 @@ data class TestTemplateEntity(
     val shuffle: Boolean,
     val feedbackDuring: Boolean,
     val autoSubmit: Boolean,
-    val pause: Boolean
+    val pause: Boolean,
 )
 
 @Entity(
@@ -46,22 +46,22 @@ data class TestTemplateEntity(
             entity = TestTemplateEntity::class,
             parentColumns = ["id"],
             childColumns = ["templateId"],
-            onDelete = ForeignKey.CASCADE
-        )
+            onDelete = ForeignKey.CASCADE,
+        ),
     ],
-    indices = [Index("templateId")]
+    indices = [Index("templateId")],
 )
 data class TemplateSectionEntity(
     val templateId: String,
     val position: Int,
     val section: String,
     val questionCount: Int,
-    val minutes: Int
+    val minutes: Int,
 )
 
 @Entity(
     tableName = "attempts",
-    indices = [Index("status"), Index("startedAt")]
+    indices = [Index("status"), Index("startedAt")],
 )
 data class AttemptEntity(
     @PrimaryKey val id: String,
@@ -74,7 +74,7 @@ data class AttemptEntity(
     val deadlineAt: Long?,
     val totalQuestions: Int,
     val correctCount: Int,
-    val status: String
+    val status: String,
 )
 
 @Entity(
@@ -85,10 +85,10 @@ data class AttemptEntity(
             entity = AttemptEntity::class,
             parentColumns = ["id"],
             childColumns = ["attemptId"],
-            onDelete = ForeignKey.CASCADE
-        )
+            onDelete = ForeignKey.CASCADE,
+        ),
     ],
-    indices = [Index("attemptId"), Index("questionId")]
+    indices = [Index("attemptId"), Index("questionId")],
 )
 data class AttemptQuestionEntity(
     val attemptId: String,
@@ -98,20 +98,20 @@ data class AttemptQuestionEntity(
     val optionOrderJson: String,
     val selectedOption: Int?,
     val isCorrect: Boolean?,
-    val answeredAt: Long?
+    val answeredAt: Long?,
 )
 
 @Entity(tableName = "bookmarks")
 data class BookmarkEntity(
     @PrimaryKey val questionId: String,
-    val createdAt: Long
+    val createdAt: Long,
 )
 
 @Entity(tableName = "wrong_questions")
 data class WrongQuestionEntity(
     @PrimaryKey val questionId: String,
     val lastWrongAt: Long,
-    val resolvedAt: Long? = null
+    val resolvedAt: Long? = null,
 )
 
 @Entity(tableName = "pack_metadata")
@@ -120,5 +120,5 @@ data class PackMetadataEntity(
     val schemaVersion: Int,
     val questionCount: Int,
     val templateCount: Int,
-    val importedAt: Long
+    val importedAt: Long,
 )

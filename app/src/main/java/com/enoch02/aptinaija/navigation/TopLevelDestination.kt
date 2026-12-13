@@ -16,7 +16,7 @@ enum class TopLevelDestination(
     val titleRes: Int,
     val labelRes: Int,
     val icon: ImageVector,
-    val showBookmarksAction: Boolean
+    val showBookmarksAction: Boolean,
 ) {
     Home(
         route = HomeRoute,
@@ -24,7 +24,7 @@ enum class TopLevelDestination(
         titleRes = R.string.home,
         labelRes = R.string.home,
         icon = Icons.Filled.Home,
-        showBookmarksAction = true
+        showBookmarksAction = true,
     ),
     Companies(
         route = CompaniesRoute,
@@ -32,7 +32,7 @@ enum class TopLevelDestination(
         titleRes = R.string.companies,
         labelRes = R.string.companies,
         icon = Icons.Filled.Business,
-        showBookmarksAction = true
+        showBookmarksAction = true,
     ),
     History(
         route = HistoryRoute,
@@ -40,7 +40,7 @@ enum class TopLevelDestination(
         titleRes = R.string.history,
         labelRes = R.string.history,
         icon = Icons.Filled.History,
-        showBookmarksAction = false
+        showBookmarksAction = false,
     ),
     Wrong(
         route = WrongAnswersRoute,
@@ -48,7 +48,7 @@ enum class TopLevelDestination(
         titleRes = R.string.wrong_answers,
         labelRes = R.string.wrong,
         icon = Icons.Filled.ErrorOutline,
-        showBookmarksAction = true
+        showBookmarksAction = true,
     ),
     Settings(
         route = SettingsRoute,
@@ -56,6 +56,6 @@ enum class TopLevelDestination(
         titleRes = R.string.settings,
         labelRes = R.string.settings,
         icon = Icons.Filled.Settings,
-        showBookmarksAction = false
-    )
+        showBookmarksAction = false,
+    ),
 }

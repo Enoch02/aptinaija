@@ -19,7 +19,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class CompaniesContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -37,7 +36,8 @@ class CompaniesContentTest {
 
         composeRule.onNodeWithText("UBA").assertIsDisplayed()
         composeRule.onNodeWithText("UB").assertIsDisplayed()
-        composeRule.onNodeWithText("In-house / MS Forms · 64 q · 75 min")
+        composeRule
+            .onNodeWithText("In-house / MS Forms · 64 q · 75 min")
             .assertIsDisplayed()
         composeRule.onNodeWithText("Cross-industry (Dragnet clients)").assertIsDisplayed()
         composeRule.onNodeWithText("CI").assertIsDisplayed()
@@ -61,10 +61,11 @@ class CompaniesContentTest {
         var selectedSection: String? = null
         setCompanies(
             populatedState(),
-            onSectionSelected = { selectedSection = it }
+            onSectionSelected = { selectedSection = it },
         )
 
-        composeRule.onNodeWithTag("companies_section_Numerical Reasoning")
+        composeRule
+            .onNodeWithTag("companies_section_Numerical Reasoning")
             .performScrollTo()
             .performClick()
 
@@ -77,14 +78,16 @@ class CompaniesContentTest {
     fun selectedSections_showSelectedState() {
         setCompanies(
             populatedState().copy(
-                selectedSections = setOf("Numerical Reasoning", "Verbal Reasoning")
-            )
+                selectedSections = setOf("Numerical Reasoning", "Verbal Reasoning"),
+            ),
         )
 
-        composeRule.onNodeWithTag("companies_section_Numerical Reasoning")
+        composeRule
+            .onNodeWithTag("companies_section_Numerical Reasoning")
             .performScrollTo()
             .assertIsSelected()
-        composeRule.onNodeWithTag("companies_section_Verbal Reasoning")
+        composeRule
+            .onNodeWithTag("companies_section_Verbal Reasoning")
             .performScrollTo()
             .assertIsSelected()
     }
@@ -94,10 +97,11 @@ class CompaniesContentTest {
         val toggled = mutableListOf<String>()
         setCompanies(
             populatedState(),
-            onProviderToggled = { toggled += it }
+            onProviderToggled = { toggled += it },
         )
 
-        composeRule.onNodeWithTag("companies_provider_chip")
+        composeRule
+            .onNodeWithTag("companies_provider_chip")
             .performClick()
         composeRule.onNodeWithText("Dragnet").performClick()
         composeRule.onNodeWithText("In-house / MS Forms").performClick()
@@ -111,8 +115,8 @@ class CompaniesContentTest {
     fun selectedProviders_showCountInChip() {
         setCompanies(
             populatedState().copy(
-                selectedProviders = setOf("Dragnet", "In-house / MS Forms")
-            )
+                selectedProviders = setOf("Dragnet", "In-house / MS Forms"),
+            ),
         )
 
         composeRule.onNodeWithTag("companies_provider_chip").assertIsSelected()
@@ -123,17 +127,19 @@ class CompaniesContentTest {
     fun emptyState_showsMessageAndClearFilters() {
         var cleared = false
         setCompanies(
-            state = CompaniesUiState(
-                loading = false,
-                companies = emptyList(),
-                sections = listOf("Verbal Reasoning"),
-                providers = listOf("Dragnet"),
-                selectedSections = setOf("Verbal Reasoning")
-            ),
-            onClearFilters = { cleared = true }
+            state =
+                CompaniesUiState(
+                    loading = false,
+                    companies = emptyList(),
+                    sections = listOf("Verbal Reasoning"),
+                    providers = listOf("Dragnet"),
+                    selectedSections = setOf("Verbal Reasoning"),
+                ),
+            onClearFilters = { cleared = true },
         )
 
-        composeRule.onNodeWithText("No companies match these filters.")
+        composeRule
+            .onNodeWithText("No companies match these filters.")
             .assertIsDisplayed()
         composeRule.onNodeWithTag("companies_clear_filters").performClick()
 
@@ -144,15 +150,17 @@ class CompaniesContentTest {
 
     @Test
     fun largeFontScale_keepsCompanyRowsReachable() {
-        val companies = (1..20).map { index ->
-            companyItem(company = "Company $index")
-        }
+        val companies =
+            (1..20).map { index ->
+                companyItem(company = "Company $index")
+            }
         setCompanies(
             state = populatedState().copy(companies = companies),
-            fontScale = 2f
+            fontScale = 2f,
         )
 
-        composeRule.onNodeWithTag("companies_list")
+        composeRule
+            .onNodeWithTag("companies_list")
             .performScrollToNode(hasTestTag("company_row_Company 20"))
         composeRule.onNodeWithTag("company_row_Company 20").assertIsDisplayed()
     }
@@ -164,7 +172,7 @@ class CompaniesContentTest {
         onProviderToggled: (String) -> Unit = {},
         onClearProviders: () -> Unit = {},
         onClearFilters: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -174,40 +182,44 @@ class CompaniesContentTest {
                     onSectionSelected = onSectionSelected,
                     onProviderToggled = onProviderToggled,
                     onClearProviders = onClearProviders,
-                    onClearFilters = onClearFilters
+                    onClearFilters = onClearFilters,
                 )
             }
         }
     }
 
-    private fun populatedState() = CompaniesUiState(
-        loading = false,
-        companies = listOf(
-            companyItem(company = "UBA"),
-            companyItem(
-                companyId = "DRAGNET",
-                company = "Cross-industry (Dragnet clients)",
-                initials = "CI",
-                templateCount = 2,
-                questionCount = 95,
-                totalMinutes = 95,
-                sections = setOf(
+    private fun populatedState() =
+        CompaniesUiState(
+            loading = false,
+            companies =
+                listOf(
+                    companyItem(company = "UBA"),
+                    companyItem(
+                        companyId = "DRAGNET",
+                        company = "Cross-industry (Dragnet clients)",
+                        initials = "CI",
+                        templateCount = 2,
+                        questionCount = 95,
+                        totalMinutes = 95,
+                        sections =
+                            setOf(
+                                "Abstract Reasoning",
+                                "Logical Reasoning",
+                                "Numerical Reasoning",
+                                "Verbal Reasoning",
+                            ),
+                        providers = setOf("Dragnet"),
+                    ),
+                ),
+            sections =
+                listOf(
                     "Abstract Reasoning",
                     "Logical Reasoning",
                     "Numerical Reasoning",
-                    "Verbal Reasoning"
+                    "Verbal Reasoning",
                 ),
-                providers = setOf("Dragnet")
-            )
-        ),
-        sections = listOf(
-            "Abstract Reasoning",
-            "Logical Reasoning",
-            "Numerical Reasoning",
-            "Verbal Reasoning"
-        ),
-        providers = listOf("Dragnet", "In-house / MS Forms")
-    )
+            providers = listOf("Dragnet", "In-house / MS Forms"),
+        )
 
     private fun companyItem(
         company: String,
@@ -216,12 +228,13 @@ class CompaniesContentTest {
         templateCount: Int = 1,
         questionCount: Int = 64,
         totalMinutes: Int = 75,
-        sections: Set<String> = setOf(
-            "Numerical Reasoning",
-            "Verbal Reasoning",
-            "Logical Reasoning"
-        ),
-        providers: Set<String> = setOf("In-house / MS Forms")
+        sections: Set<String> =
+            setOf(
+                "Numerical Reasoning",
+                "Verbal Reasoning",
+                "Logical Reasoning",
+            ),
+        providers: Set<String> = setOf("In-house / MS Forms"),
     ) = CompanyListItem(
         companyId = companyId,
         company = company,
@@ -230,6 +243,6 @@ class CompaniesContentTest {
         questionCount = questionCount,
         totalMinutes = totalMinutes,
         sections = sections,
-        providers = providers
+        providers = providers,
     )
 }

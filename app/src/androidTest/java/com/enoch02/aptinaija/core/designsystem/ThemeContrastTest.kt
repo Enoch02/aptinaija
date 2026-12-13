@@ -11,7 +11,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class ThemeContrastTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -35,7 +34,10 @@ class ThemeContrastTest {
         assertEquals(onSurfaceLight, onSurface(darkTheme = false, highContrast = false))
     }
 
-    private fun onSurface(darkTheme: Boolean, highContrast: Boolean): Color {
+    private fun onSurface(
+        darkTheme: Boolean,
+        highContrast: Boolean,
+    ): Color {
         var captured: Color? = null
         composeRule.setContent {
             AptiNaijaTheme(darkTheme = darkTheme, highContrast = highContrast) {

@@ -26,8 +26,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.role
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 
 internal enum class AnswerReveal { CORRECT, WRONG }
@@ -40,7 +40,7 @@ internal fun AnswerOptionRow(
     reveal: AnswerReveal?,
     interactive: Boolean,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
     val shape = MaterialTheme.shapes.medium
@@ -58,74 +58,81 @@ internal fun AnswerOptionRow(
             contentColor = colors.onErrorContainer
         }
 
-        null -> when {
-            selected -> {
-                container = colors.primaryContainer
-                contentColor = colors.onPrimaryContainer
-            }
+        null -> {
+            when {
+                selected -> {
+                    container = colors.primaryContainer
+                    contentColor = colors.onPrimaryContainer
+                }
 
-            else -> {
-                container = colors.surfaceContainerLow
-                contentColor = colors.onSurface
+                else -> {
+                    container = colors.surfaceContainerLow
+                    contentColor = colors.onSurface
+                }
             }
         }
     }
 
-    val border = if (reveal == null && selected) {
-        BorderStroke(1.dp, colors.outline)
-    } else {
-        null
-    }
+    val border =
+        if (reveal == null && selected) {
+            BorderStroke(1.dp, colors.outline)
+        } else {
+            null
+        }
 
-    val letterBorder = when (reveal) {
-        AnswerReveal.CORRECT -> colors.primary
-        AnswerReveal.WRONG -> colors.error
-        null -> if (selected) colors.primary else colors.outline
-    }
+    val letterBorder =
+        when (reveal) {
+            AnswerReveal.CORRECT -> colors.primary
+            AnswerReveal.WRONG -> colors.error
+            null -> if (selected) colors.primary else colors.outline
+        }
     val letterFilled = reveal == null && selected
 
     // Revealed rows stay readable, so they keep semantics without a click action.
-    val interaction = if (interactive) {
-        Modifier.selectable(
-            selected = selected,
-            role = Role.RadioButton,
-            onClick = onClick
-        )
-    } else {
-        Modifier.semantics(mergeDescendants = true) {
-            role = Role.RadioButton
-            this.selected = selected
+    val interaction =
+        if (interactive) {
+            Modifier.selectable(
+                selected = selected,
+                role = Role.RadioButton,
+                onClick = onClick,
+            )
+        } else {
+            Modifier.semantics(mergeDescendants = true) {
+                role = Role.RadioButton
+                this.selected = selected
+            }
         }
-    }
 
     Row(
-        modifier = modifier
-            .fillMaxWidth()
-            .clip(shape)
-            .then(interaction)
-            .background(container, shape)
-            .then(if (border != null) Modifier.border(border, shape) else Modifier)
-            .heightIn(min = 48.dp)
-            .padding(horizontal = 16.dp, vertical = 12.dp),
-        verticalAlignment = Alignment.CenterVertically
+        modifier =
+            modifier
+                .fillMaxWidth()
+                .clip(shape)
+                .then(interaction)
+                .background(container, shape)
+                .then(if (border != null) Modifier.border(border, shape) else Modifier)
+                .heightIn(min = 48.dp)
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
         Box(
-            modifier = Modifier
-                .size(24.dp)
-                .clip(CircleShape)
-                .then(
-                    if (letterFilled) {
-                        Modifier.background(colors.primary)
-                    } else {
-                        Modifier.border(1.dp, letterBorder, CircleShape)
-                    }
-                ),
-            contentAlignment = Alignment.Center
+            modifier =
+                Modifier
+                    .size(24.dp)
+                    .clip(CircleShape)
+                    .then(
+                        if (letterFilled) {
+                            Modifier.background(colors.primary)
+                        } else {
+                            Modifier.border(1.dp, letterBorder, CircleShape)
+                        },
+                    ),
+            contentAlignment = Alignment.Center,
         ) {
             Text(
                 text = letter,
                 style = MaterialTheme.typography.labelLarge,
-                color = if (letterFilled) colors.onPrimary else contentColor
+                color = if (letterFilled) colors.onPrimary else contentColor,
             )
         }
 
@@ -135,7 +142,7 @@ internal fun AnswerOptionRow(
             text = text,
             style = MaterialTheme.typography.bodyLarge,
             color = contentColor,
-            modifier = Modifier.weight(1f)
+            modifier = Modifier.weight(1f),
         )
 
         if (reveal != null) {
@@ -144,7 +151,7 @@ internal fun AnswerOptionRow(
                 imageVector = if (reveal == AnswerReveal.CORRECT) Icons.Filled.Check else Icons.Filled.Close,
                 contentDescription = null,
                 tint = contentColor,
-                modifier = Modifier.size(16.dp)
+                modifier = Modifier.size(16.dp),
             )
         }
     }

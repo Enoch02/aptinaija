@@ -17,7 +17,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class WrongAnswersContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -33,7 +32,8 @@ class WrongAnswersContentTest {
     fun populatedState_showsCountAndQuestionRows() {
         setContent(populatedState())
 
-        composeRule.onNodeWithText("2 questions · each clears once you answer it correctly")
+        composeRule
+            .onNodeWithText("2 questions · each clears once you answer it correctly")
             .assertIsDisplayed()
         composeRule.onNodeWithTag("wrong_answers_question_q1").assertIsDisplayed()
         composeRule.onNodeWithText("Numerical Reasoning").assertIsDisplayed()
@@ -66,16 +66,17 @@ class WrongAnswersContentTest {
         var startedPractice = false
         setContent(
             WrongAnswersUiState(loading = false),
-            onStartPractice = { startedPractice = true }
+            onStartPractice = { startedPractice = true },
         )
 
         composeRule.onNodeWithTag("wrong_answers_empty_title").assertIsDisplayed()
         composeRule.onNodeWithText("Nothing to redeem yet").assertIsDisplayed()
         composeRule.onNodeWithTag("wrong_answers_empty_body").assertIsDisplayed()
-        composeRule.onNodeWithText(
-            "Questions you get wrong in practice or mock tests will collect here " +
-                "until you answer them correctly."
-        ).assertIsDisplayed()
+        composeRule
+            .onNodeWithText(
+                "Questions you get wrong in practice or mock tests will collect here " +
+                    "until you answer them correctly.",
+            ).assertIsDisplayed()
         composeRule.onNodeWithTag("wrong_answers_retest").assertDoesNotExist()
         composeRule.onNodeWithTag("wrong_answers_start_practice").performClick()
 
@@ -96,42 +97,44 @@ class WrongAnswersContentTest {
         state: WrongAnswersUiState,
         onRetest: () -> Unit = {},
         onStartPractice: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
                 WrongAnswersContent(
                     state = state,
                     onRetest = onRetest,
-                    onStartPractice = onStartPractice
+                    onStartPractice = onStartPractice,
                 )
             }
         }
     }
 
-    private fun populatedState() = WrongAnswersUiState(
-        loading = false,
-        questions = listOf(
-            Question(
-                id = "q1",
-                company = "Shell",
-                section = "Numerical Reasoning",
-                difficulty = Difficulty.MEDIUM,
-                stem = "Profit on 30 units sold at ₦3,200…",
-                options = listOf("₦18,000", "₦21,000", "₦26,000"),
-                answerIndex = 1,
-                explanation = "Profit counts only the units sold."
-            ),
-            Question(
-                id = "q2",
-                company = "UBA",
-                section = "Data Interpretation",
-                difficulty = Difficulty.MEDIUM,
-                stem = "Which quarter had the highest growth…",
-                options = listOf("Q1", "Q2", "Q3", "Q4"),
-                answerIndex = 2,
-                explanation = "Compare quarter-on-quarter growth."
-            )
+    private fun populatedState() =
+        WrongAnswersUiState(
+            loading = false,
+            questions =
+                listOf(
+                    Question(
+                        id = "q1",
+                        company = "Shell",
+                        section = "Numerical Reasoning",
+                        difficulty = Difficulty.MEDIUM,
+                        stem = "Profit on 30 units sold at ₦3,200…",
+                        options = listOf("₦18,000", "₦21,000", "₦26,000"),
+                        answerIndex = 1,
+                        explanation = "Profit counts only the units sold.",
+                    ),
+                    Question(
+                        id = "q2",
+                        company = "UBA",
+                        section = "Data Interpretation",
+                        difficulty = Difficulty.MEDIUM,
+                        stem = "Which quarter had the highest growth…",
+                        options = listOf("Q1", "Q2", "Q3", "Q4"),
+                        answerIndex = 2,
+                        explanation = "Compare quarter-on-quarter growth.",
+                    ),
+                ),
         )
-    )
 }

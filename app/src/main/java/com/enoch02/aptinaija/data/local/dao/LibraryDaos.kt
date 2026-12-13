@@ -11,13 +11,12 @@ import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface BookmarkDao {
-
     @Query(
         """
         SELECT q.* FROM questions q
         INNER JOIN bookmarks b ON b.questionId = q.id
         ORDER BY b.createdAt DESC
-        """
+        """,
     )
     fun observeAll(): Flow<List<QuestionEntity>>
 
@@ -36,14 +35,13 @@ interface BookmarkDao {
 
 @Dao
 interface WrongQuestionDao {
-
     @Query(
         """
         SELECT q.* FROM questions q
         INNER JOIN wrong_questions w ON w.questionId = q.id
         WHERE w.resolvedAt IS NULL
         ORDER BY w.lastWrongAt DESC
-        """
+        """,
     )
     fun observeUnresolved(): Flow<List<QuestionEntity>>
 
@@ -51,5 +49,8 @@ interface WrongQuestionDao {
     suspend fun upsert(wrongQuestion: WrongQuestionEntity)
 
     @Query("UPDATE wrong_questions SET resolvedAt = :resolvedAt WHERE questionId = :questionId")
-    suspend fun resolve(questionId: String, resolvedAt: Long)
+    suspend fun resolve(
+        questionId: String,
+        resolvedAt: Long,
+    )
 }

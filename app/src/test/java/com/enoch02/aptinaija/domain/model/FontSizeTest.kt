@@ -1,11 +1,10 @@
 package com.enoch02.aptinaija.domain.model
 
-import kotlin.math.abs
 import org.junit.Assert.assertEquals
 import org.junit.Test
+import kotlin.math.abs
 
 class FontSizeTest {
-
     @Test
     fun defaultIsTheMiddleStop() {
         assertEquals(FontSize.DEFAULT, FontSize.SCALES[FontSize.SCALES.size / 2])

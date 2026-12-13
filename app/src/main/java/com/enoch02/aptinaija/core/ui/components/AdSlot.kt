@@ -20,33 +20,35 @@ import com.enoch02.aptinaija.R
 @Composable
 fun AdSlot(
     modifier: Modifier = Modifier,
-    testTag: String? = null
+    testTag: String? = null,
 ) {
     val outline = MaterialTheme.colorScheme.outlineVariant
 
     Box(
-        modifier = modifier
-            .fillMaxWidth()
-            .height(50.dp)
-            .drawBehind {
-                drawRoundRect(
-                    color = outline,
-                    cornerRadius = CornerRadius(4.dp.toPx()),
-                    style = Stroke(
-                        width = 1.dp.toPx(),
-                        pathEffect = PathEffect.dashPathEffect(
-                            floatArrayOf(4.dp.toPx(), 4.dp.toPx())
-                        )
+        modifier =
+            modifier
+                .fillMaxWidth()
+                .height(50.dp)
+                .drawBehind {
+                    drawRoundRect(
+                        color = outline,
+                        cornerRadius = CornerRadius(4.dp.toPx()),
+                        style =
+                            Stroke(
+                                width = 1.dp.toPx(),
+                                pathEffect =
+                                    PathEffect.dashPathEffect(
+                                        floatArrayOf(4.dp.toPx(), 4.dp.toPx()),
+                                    ),
+                            ),
                     )
-                )
-            }
-            .then(if (testTag != null) Modifier.testTag(testTag) else Modifier),
-        contentAlignment = Alignment.Center
+                }.then(if (testTag != null) Modifier.testTag(testTag) else Modifier),
+        contentAlignment = Alignment.Center,
     ) {
         Text(
             text = stringResource(R.string.ad_slot),
             style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
 }

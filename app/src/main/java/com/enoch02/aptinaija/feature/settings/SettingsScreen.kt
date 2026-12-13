@@ -33,8 +33,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
@@ -52,9 +52,7 @@ import com.mikepenz.aboutlibraries.ui.compose.m3.LibrariesContainer
 import kotlin.math.roundToInt
 
 @Composable
-fun SettingsScreen(
-    viewModel: SettingsViewModel = hiltViewModel()
-) {
+fun SettingsScreen(viewModel: SettingsViewModel = hiltViewModel()) {
     val settings by viewModel.settings.collectAsStateWithLifecycle()
 
     SettingsContent(
@@ -65,7 +63,7 @@ fun SettingsScreen(
         onShuffleQuestions = viewModel::setShuffleQuestions,
         onShuffleOptions = viewModel::setShuffleOptions,
         onDefaultCount = viewModel::setDefaultQuestionCount,
-        onPassMarkPercent = viewModel::setPassMarkPercent
+        onPassMarkPercent = viewModel::setPassMarkPercent,
     )
 }
 
@@ -79,18 +77,19 @@ internal fun SettingsContent(
     onShuffleQuestions: (Boolean) -> Unit,
     onShuffleOptions: (Boolean) -> Unit,
     onDefaultCount: (Int) -> Unit,
-    onPassMarkPercent: (Int) -> Unit
+    onPassMarkPercent: (Int) -> Unit,
 ) {
     var showAdsDialog by rememberSaveable { mutableStateOf(false) }
     var showLibrariesSheet by rememberSaveable { mutableStateOf(false) }
     val libraries by produceLibraries(R.raw.aboutlibraries)
 
     Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = 16.dp, vertical = 8.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
+        modifier =
+            Modifier
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
         FontSizeRow(scale = settings.fontScale, onScaleChange = onFontScale)
 
@@ -101,7 +100,7 @@ internal fun SettingsContent(
             subtitle = stringResource(R.string.settings_high_contrast_body),
             checked = settings.highContrast,
             onCheckedChange = onHighContrast,
-            testTag = "settings_high_contrast"
+            testTag = "settings_high_contrast",
         )
 
         SwitchRow(
@@ -109,7 +108,7 @@ internal fun SettingsContent(
             subtitle = stringResource(R.string.settings_shuffle_questions_body),
             checked = settings.shuffleQuestions,
             onCheckedChange = onShuffleQuestions,
-            testTag = "settings_shuffle_questions"
+            testTag = "settings_shuffle_questions",
         )
 
         SwitchRow(
@@ -117,7 +116,7 @@ internal fun SettingsContent(
             subtitle = null,
             checked = settings.shuffleOptions,
             onCheckedChange = onShuffleOptions,
-            testTag = "settings_shuffle_options"
+            testTag = "settings_shuffle_options",
         )
 
         DefaultCountRow(selected = settings.defaultQuestionCount, onSelected = onDefaultCount)
@@ -128,14 +127,14 @@ internal fun SettingsContent(
             title = stringResource(R.string.settings_ads_consent),
             subtitle = stringResource(R.string.settings_ads_manage),
             testTag = "settings_ads_consent",
-            onClick = { showAdsDialog = true }
+            onClick = { showAdsDialog = true },
         )
 
         TextRow(
             title = stringResource(R.string.settings_open_source_licenses),
             subtitle = stringResource(R.string.settings_open_source_licenses_subtitle),
             testTag = "settings_open_source_licenses",
-            onClick = { showLibrariesSheet = true }
+            onClick = { showLibrariesSheet = true },
         )
     }
 
@@ -148,31 +147,35 @@ internal fun SettingsContent(
             confirmButton = {
                 TextButton(
                     onClick = { showAdsDialog = false },
-                    modifier = Modifier.testTag("settings_ads_ok")
+                    modifier = Modifier.testTag("settings_ads_ok"),
                 ) {
                     Text(stringResource(R.string.settings_ok))
                 }
-            }
+            },
         )
     }
 
     if (showLibrariesSheet) {
         ModalBottomSheet(
             onDismissRequest = { showLibrariesSheet = false },
-            sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+            sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
         ) {
             LibrariesContainer(
                 libraries = libraries,
-                modifier = Modifier
-                    .fillMaxSize()
-                    .testTag("settings_open_source_licenses_sheet")
+                modifier =
+                    Modifier
+                        .fillMaxSize()
+                        .testTag("settings_open_source_licenses_sheet"),
             )
         }
     }
 }
 
 @Composable
-private fun FontSizeRow(scale: Float, onScaleChange: (Float) -> Unit) {
+private fun FontSizeRow(
+    scale: Float,
+    onScaleChange: (Float) -> Unit,
+) {
     val stops = FontSize.SCALES
     val selectedIndex = stops.indexOf(scale).takeIf { it >= 0 } ?: stops.indexOf(FontSize.DEFAULT)
     var sliderPosition by remember(scale) { mutableFloatStateOf(selectedIndex.toFloat()) }
@@ -181,19 +184,20 @@ private fun FontSizeRow(scale: Float, onScaleChange: (Float) -> Unit) {
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
+            verticalAlignment = Alignment.CenterVertically,
         ) {
             Text(
                 text = stringResource(R.string.settings_font_size),
-                style = MaterialTheme.typography.titleMedium
+                style = MaterialTheme.typography.titleMedium,
             )
             Text(
-                text = stringResource(
-                    R.string.settings_font_size_value,
-                    (scale * 100).roundToInt()
-                ),
+                text =
+                    stringResource(
+                        R.string.settings_font_size_value,
+                        (scale * 100).roundToInt(),
+                    ),
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
         Slider(
@@ -206,17 +210,20 @@ private fun FontSizeRow(scale: Float, onScaleChange: (Float) -> Unit) {
             },
             valueRange = 0f..stops.lastIndex.toFloat(),
             steps = stops.size - 2,
-            modifier = Modifier.testTag("settings_font_size_slider")
+            modifier = Modifier.testTag("settings_font_size_slider"),
         )
     }
 }
 
 @Composable
-private fun ThemeModeRow(selected: AppThemeMode, onSelected: (AppThemeMode) -> Unit) {
+private fun ThemeModeRow(
+    selected: AppThemeMode,
+    onSelected: (AppThemeMode) -> Unit,
+) {
     Column(modifier = Modifier.testTag("settings_theme")) {
         Text(
             text = stringResource(R.string.settings_dark_mode),
-            style = MaterialTheme.typography.titleMedium
+            style = MaterialTheme.typography.titleMedium,
         )
         SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
             AppThemeMode.entries.forEachIndexed { index, mode ->
@@ -231,13 +238,14 @@ private fun ThemeModeRow(selected: AppThemeMode, onSelected: (AppThemeMode) -> U
                                     AppThemeMode.LIGHT -> R.string.settings_theme_light
                                     AppThemeMode.DARK -> R.string.settings_theme_dark
                                     AppThemeMode.AUTO -> R.string.settings_theme_auto
-                                }
-                            )
+                                },
+                            ),
                         )
                     },
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("settings_theme_${mode.name.lowercase()}")
+                    modifier =
+                        Modifier
+                            .weight(1f)
+                            .testTag("settings_theme_${mode.name.lowercase()}"),
                 )
             }
         }
@@ -250,43 +258,48 @@ private fun SwitchRow(
     subtitle: String?,
     checked: Boolean,
     onCheckedChange: (Boolean) -> Unit,
-    testTag: String
+    testTag: String,
 ) {
     ListItem(
         headlineContent = {
             Text(text = title, style = MaterialTheme.typography.titleMedium)
         },
-        supportingContent = if (subtitle != null) {
-            {
-                Text(
-                    text = subtitle,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-        } else {
-            null
-        },
+        supportingContent =
+            if (subtitle != null) {
+                {
+                    Text(
+                        text = subtitle,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            } else {
+                null
+            },
         trailingContent = {
             Switch(
                 checked = checked,
                 onCheckedChange = onCheckedChange,
-                modifier = Modifier.testTag(testTag)
+                modifier = Modifier.testTag(testTag),
             )
         },
-        modifier = Modifier
-            .fillMaxWidth()
-            .heightIn(min = 72.dp)
-            .testTag("${testTag}_row")
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .heightIn(min = 72.dp)
+                .testTag("${testTag}_row"),
     )
 }
 
 @Composable
-private fun DefaultCountRow(selected: Int, onSelected: (Int) -> Unit) {
+private fun DefaultCountRow(
+    selected: Int,
+    onSelected: (Int) -> Unit,
+) {
     Column(modifier = Modifier.testTag("settings_default_count")) {
         Text(
             text = stringResource(R.string.settings_default_count),
-            style = MaterialTheme.typography.titleMedium
+            style = MaterialTheme.typography.titleMedium,
         )
         val counts = listOf(10, 20, 40)
         SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
@@ -296,9 +309,10 @@ private fun DefaultCountRow(selected: Int, onSelected: (Int) -> Unit) {
                     onClick = { onSelected(count) },
                     shape = SegmentedButtonDefaults.itemShape(index, counts.size),
                     label = { Text(count.toString()) },
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("settings_count_$count")
+                    modifier =
+                        Modifier
+                            .weight(1f)
+                            .testTag("settings_count_$count"),
                 )
             }
         }
@@ -306,7 +320,10 @@ private fun DefaultCountRow(selected: Int, onSelected: (Int) -> Unit) {
 }
 
 @Composable
-private fun PassMarkRow(percent: Int, onPercentChange: (Int) -> Unit) {
+private fun PassMarkRow(
+    percent: Int,
+    onPercentChange: (Int) -> Unit,
+) {
     val stops = PassMark.VALUES
     val selectedIndex = stops.indexOf(percent).takeIf { it >= 0 } ?: stops.indexOf(PassMark.DEFAULT)
     var sliderPosition by remember(percent) { mutableFloatStateOf(selectedIndex.toFloat()) }
@@ -315,16 +332,16 @@ private fun PassMarkRow(percent: Int, onPercentChange: (Int) -> Unit) {
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
+            verticalAlignment = Alignment.CenterVertically,
         ) {
             Text(
                 text = stringResource(R.string.settings_pass_mark),
-                style = MaterialTheme.typography.titleMedium
+                style = MaterialTheme.typography.titleMedium,
             )
             Text(
                 text = stringResource(R.string.settings_pass_mark_value, stops[selectedIndex]),
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
         Slider(
@@ -337,7 +354,7 @@ private fun PassMarkRow(percent: Int, onPercentChange: (Int) -> Unit) {
             },
             valueRange = 0f..stops.lastIndex.toFloat(),
             steps = stops.size - 2,
-            modifier = Modifier.testTag("settings_pass_mark_slider")
+            modifier = Modifier.testTag("settings_pass_mark_slider"),
         )
     }
 }
@@ -347,33 +364,34 @@ private fun TextRow(
     title: String,
     subtitle: String,
     testTag: String,
-    onClick: () -> Unit
+    onClick: () -> Unit,
 ) {
     ListItem(
         headlineContent = {
             Text(
                 text = title,
-                style = MaterialTheme.typography.titleMedium
+                style = MaterialTheme.typography.titleMedium,
             )
         },
         supportingContent = {
             Text(
                 text = subtitle,
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         },
         trailingContent = {
             Icon(
                 imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
-                contentDescription = null
+                contentDescription = null,
             )
         },
-        modifier = Modifier
-            .fillMaxWidth()
-            .clickable(onClick = onClick)
-            .heightIn(min = 72.dp)
-            .testTag(testTag)
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .clickable(onClick = onClick)
+                .heightIn(min = 72.dp)
+                .testTag(testTag),
     )
 }
 
@@ -389,7 +407,7 @@ private fun SettingsContentPreview() {
             onShuffleQuestions = {},
             onShuffleOptions = {},
             onDefaultCount = {},
-            onPassMarkPercent = {}
+            onPassMarkPercent = {},
         )
     }
 }

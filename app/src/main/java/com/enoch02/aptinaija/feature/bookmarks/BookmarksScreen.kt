@@ -45,7 +45,7 @@ fun BookmarksScreen(
     onBack: () -> Unit,
     onRetest: (String) -> Unit,
     onStartPractice: () -> Unit,
-    viewModel: BookmarksViewModel = hiltViewModel()
+    viewModel: BookmarksViewModel = hiltViewModel(),
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
 
@@ -61,7 +61,7 @@ fun BookmarksScreen(
         onBack = onBack,
         onRemove = viewModel::remove,
         onRetest = viewModel::startRetest,
-        onStartPractice = onStartPractice
+        onStartPractice = onStartPractice,
     )
 }
 
@@ -72,27 +72,33 @@ internal fun BookmarksContent(
     onRemove: (String) -> Unit,
     onRetest: () -> Unit,
     onStartPractice: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
     ScreenScaffold(
         title = stringResource(R.string.bookmarks),
         onBack = onBack,
-        contentWindowInsets = WindowInsets(0, 0, 0, 0)
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
     ) {
         when {
-            state.loading -> LoadingState(modifier.testTag("bookmarks_loading"))
+            state.loading -> {
+                LoadingState(modifier.testTag("bookmarks_loading"))
+            }
 
-            state.questions.isEmpty() -> BookmarksEmptyState(
-                onStartPractice = onStartPractice,
-                modifier = modifier
-            )
+            state.questions.isEmpty() -> {
+                BookmarksEmptyState(
+                    onStartPractice = onStartPractice,
+                    modifier = modifier,
+                )
+            }
 
-            else -> BookmarksList(
-                state = state,
-                onRemove = onRemove,
-                onRetest = onRetest,
-                modifier = modifier
-            )
+            else -> {
+                BookmarksList(
+                    state = state,
+                    onRemove = onRemove,
+                    onRetest = onRetest,
+                    modifier = modifier,
+                )
+            }
         }
     }
 }
@@ -102,25 +108,27 @@ private fun BookmarksList(
     state: BookmarksUiState,
     onRemove: (String) -> Unit,
     onRetest: () -> Unit,
-    modifier: Modifier
+    modifier: Modifier,
 ) {
     Column(modifier = modifier.fillMaxSize()) {
         Column(
-            modifier = Modifier
-                .weight(1f)
-                .verticalScroll(rememberScrollState())
-                .padding(horizontal = 16.dp, vertical = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+            modifier =
+                Modifier
+                    .weight(1f)
+                    .verticalScroll(rememberScrollState())
+                    .padding(horizontal = 16.dp, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             Text(
-                text = pluralStringResource(
-                    R.plurals.bookmarked_questions_count,
-                    state.questions.size,
-                    state.questions.size
-                ),
+                text =
+                    pluralStringResource(
+                        R.plurals.bookmarked_questions_count,
+                        state.questions.size,
+                        state.questions.size,
+                    ),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.testTag("bookmarks_count")
+                modifier = Modifier.testTag("bookmarks_count"),
             )
 
             state.error?.let { message ->
@@ -128,7 +136,7 @@ private fun BookmarksList(
                     text = message,
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.error,
-                    modifier = Modifier.testTag("bookmarks_error")
+                    modifier = Modifier.testTag("bookmarks_error"),
                 )
             }
 
@@ -140,17 +148,18 @@ private fun BookmarksList(
         Button(
             onClick = onRetest,
             enabled = !state.starting,
-            modifier = Modifier
-                .fillMaxWidth()
-                .navigationBarsPadding()
-                .padding(horizontal = 16.dp, vertical = 12.dp)
-                .heightIn(min = 48.dp)
-                .testTag("bookmarks_retest")
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .navigationBarsPadding()
+                    .padding(horizontal = 16.dp, vertical = 12.dp)
+                    .heightIn(min = 48.dp)
+                    .testTag("bookmarks_retest"),
         ) {
             Text(
                 stringResource(
-                    if (state.starting) R.string.starting else R.string.bookmarks_retest
-                )
+                    if (state.starting) R.string.starting else R.string.bookmarks_retest,
+                ),
             )
         }
     }
@@ -159,45 +168,48 @@ private fun BookmarksList(
 @Composable
 private fun BookmarkRow(
     question: Question,
-    onRemove: (String) -> Unit
+    onRemove: (String) -> Unit,
 ) {
     Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .heightIn(min = 72.dp)
-            .padding(vertical = 8.dp)
-            .testTag("bookmarks_question_${question.id}"),
-        verticalAlignment = Alignment.CenterVertically
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .heightIn(min = 72.dp)
+                .padding(vertical = 8.dp)
+                .testTag("bookmarks_question_${question.id}"),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(modifier = Modifier.weight(1f)) {
             Text(
-                text = stringResource(
-                    R.string.bookmark_meta,
-                    question.company,
-                    question.section
-                ),
+                text =
+                    stringResource(
+                        R.string.bookmark_meta,
+                        question.company,
+                        question.section,
+                    ),
                 style = MaterialTheme.typography.labelMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                overflow = TextOverflow.Ellipsis,
             )
             Text(
                 text = question.stem,
                 style = MaterialTheme.typography.bodyMedium,
                 maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                overflow = TextOverflow.Ellipsis,
             )
         }
         IconButton(
             onClick = { onRemove(question.id) },
-            modifier = Modifier
-                .size(48.dp)
-                .testTag("bookmarks_remove_${question.id}")
+            modifier =
+                Modifier
+                    .size(48.dp)
+                    .testTag("bookmarks_remove_${question.id}"),
         ) {
             Icon(
                 imageVector = Icons.Filled.Bookmark,
                 contentDescription = stringResource(R.string.remove_bookmark),
-                tint = MaterialTheme.colorScheme.primary
+                tint = MaterialTheme.colorScheme.primary,
             )
         }
     }
@@ -206,61 +218,64 @@ private fun BookmarkRow(
 @Composable
 private fun BookmarksEmptyState(
     onStartPractice: () -> Unit,
-    modifier: Modifier
+    modifier: Modifier,
 ) {
     Column(
-        modifier = modifier
-            .fillMaxSize()
-            .navigationBarsPadding()
-            .verticalScroll(rememberScrollState())
-            .padding(24.dp),
+        modifier =
+            modifier
+                .fillMaxSize()
+                .navigationBarsPadding()
+                .verticalScroll(rememberScrollState())
+                .padding(24.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically),
-        horizontalAlignment = Alignment.CenterHorizontally
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Text(
             text = stringResource(R.string.bookmarks_empty_title),
             style = MaterialTheme.typography.headlineSmall,
-            modifier = Modifier.testTag("bookmarks_empty_title")
+            modifier = Modifier.testTag("bookmarks_empty_title"),
         )
         Text(
             text = stringResource(R.string.bookmarks_empty_body),
             style = MaterialTheme.typography.bodyMedium,
             modifier = Modifier.testTag("bookmarks_empty_body"),
-            textAlign = TextAlign.Center
+            textAlign = TextAlign.Center,
         )
         Button(
             onClick = onStartPractice,
-            modifier = Modifier
-                .heightIn(min = 48.dp)
-                .testTag("bookmarks_start_practice")
+            modifier =
+                Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("bookmarks_start_practice"),
         ) {
             Text(stringResource(R.string.start_practice))
         }
     }
 }
 
-private fun previewQuestions() = listOf(
-    Question(
-        id = "b1",
-        company = "UBA GMAP",
-        section = "Numerical",
-        difficulty = Difficulty.MEDIUM,
-        stem = "Profit on 30 units sold at ₦3,200…",
-        options = listOf("₦18,000", "₦21,000", "₦26,000"),
-        answerIndex = 1,
-        explanation = "Profit counts only the units sold."
-    ),
-    Question(
-        id = "b2",
-        company = "SHL-style",
-        section = "Inductive",
-        difficulty = Difficulty.MEDIUM,
-        stem = "Which figure completes the pattern…",
-        options = listOf("A", "B", "C", "D"),
-        answerIndex = 2,
-        explanation = "Look for the rotation rule."
+private fun previewQuestions() =
+    listOf(
+        Question(
+            id = "b1",
+            company = "UBA GMAP",
+            section = "Numerical",
+            difficulty = Difficulty.MEDIUM,
+            stem = "Profit on 30 units sold at ₦3,200…",
+            options = listOf("₦18,000", "₦21,000", "₦26,000"),
+            answerIndex = 1,
+            explanation = "Profit counts only the units sold.",
+        ),
+        Question(
+            id = "b2",
+            company = "SHL-style",
+            section = "Inductive",
+            difficulty = Difficulty.MEDIUM,
+            stem = "Which figure completes the pattern…",
+            options = listOf("A", "B", "C", "D"),
+            answerIndex = 2,
+            explanation = "Look for the rotation rule.",
+        ),
     )
-)
 
 @Preview(name = "Bookmarks · populated")
 @Composable
@@ -271,7 +286,7 @@ private fun BookmarksPopulatedPreview() {
             onBack = {},
             onRemove = {},
             onRetest = {},
-            onStartPractice = {}
+            onStartPractice = {},
         )
     }
 }
@@ -285,7 +300,7 @@ private fun BookmarksEmptyPreview() {
             onBack = {},
             onRemove = {},
             onRetest = {},
-            onStartPractice = {}
+            onStartPractice = {},
         )
     }
 }

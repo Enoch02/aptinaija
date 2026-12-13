@@ -5,8 +5,8 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.isSpecified
+import androidx.compose.ui.unit.sp
 import com.enoch02.aptinaija.R
 
 // IBM Plex Sans — single family for all type roles (design decision).
@@ -14,41 +14,46 @@ import com.enoch02.aptinaija.R
 // All four weights must be registered explicitly: M3 baseline styles request
 // Medium (500) for labels/titles, and Bold (700) for emphasized styles.
 // With only 400 registered, Compose would silently render every style as Regular.
-val plexSans = FontFamily(
-    Font(R.font.ibm_plex_sans_regular, FontWeight.Normal),
-    Font(R.font.ibm_plex_sans_medium, FontWeight.Medium),
-    Font(R.font.ibm_plex_sans_semibold, FontWeight.SemiBold),
-    Font(R.font.ibm_plex_sans_bold, FontWeight.Bold),
-)
+val plexSans =
+    FontFamily(
+        Font(R.font.ibm_plex_sans_regular, FontWeight.Normal),
+        Font(R.font.ibm_plex_sans_medium, FontWeight.Medium),
+        Font(R.font.ibm_plex_sans_semibold, FontWeight.SemiBold),
+        Font(R.font.ibm_plex_sans_bold, FontWeight.Bold),
+    )
 
 // Default Material 3 typography values
 val baseline = Typography()
 
-val AppTypography = Typography(
-    displayLarge = baseline.displayLarge.copy(fontFamily = plexSans),
-    displayMedium = baseline.displayMedium.copy(fontFamily = plexSans),
-    displaySmall = baseline.displaySmall.copy(fontFamily = plexSans),
-    headlineLarge = baseline.headlineLarge.copy(fontFamily = plexSans),
-    headlineMedium = baseline.headlineMedium.copy(fontFamily = plexSans),
-    headlineSmall = baseline.headlineSmall.copy(fontFamily = plexSans),
-    titleLarge = baseline.titleLarge.copy(fontFamily = plexSans),
-    titleMedium = baseline.titleMedium.copy(fontFamily = plexSans),
-    titleSmall = baseline.titleSmall.copy(fontFamily = plexSans),
-    bodyLarge = baseline.bodyLarge.copy(fontFamily = plexSans),
-    bodyMedium = baseline.bodyMedium.copy(fontFamily = plexSans),
-    bodySmall = baseline.bodySmall.copy(fontFamily = plexSans),
-    labelLarge = baseline.labelLarge.copy(fontFamily = plexSans),
-    labelMedium = baseline.labelMedium.copy(fontFamily = plexSans),
-    // NFR-08 deviation: M3 labelSmall is 11sp; our spec requires min 12sp.
-    labelSmall = baseline.labelSmall.copy(fontFamily = plexSans, fontSize = 12.sp),
-)
+val AppTypography =
+    Typography(
+        displayLarge = baseline.displayLarge.copy(fontFamily = plexSans),
+        displayMedium = baseline.displayMedium.copy(fontFamily = plexSans),
+        displaySmall = baseline.displaySmall.copy(fontFamily = plexSans),
+        headlineLarge = baseline.headlineLarge.copy(fontFamily = plexSans),
+        headlineMedium = baseline.headlineMedium.copy(fontFamily = plexSans),
+        headlineSmall = baseline.headlineSmall.copy(fontFamily = plexSans),
+        titleLarge = baseline.titleLarge.copy(fontFamily = plexSans),
+        titleMedium = baseline.titleMedium.copy(fontFamily = plexSans),
+        titleSmall = baseline.titleSmall.copy(fontFamily = plexSans),
+        bodyLarge = baseline.bodyLarge.copy(fontFamily = plexSans),
+        bodyMedium = baseline.bodyMedium.copy(fontFamily = plexSans),
+        bodySmall = baseline.bodySmall.copy(fontFamily = plexSans),
+        labelLarge = baseline.labelLarge.copy(fontFamily = plexSans),
+        labelMedium = baseline.labelMedium.copy(fontFamily = plexSans),
+        // NFR-08 deviation: M3 labelSmall is 11sp; our spec requires min 12sp.
+        labelSmall = baseline.labelSmall.copy(fontFamily = plexSans, fontSize = 12.sp),
+    )
 
 /**
  * Raises any text style below [minimumSp] after the [fontScale] multiplier is applied.
  * The multiplier comes from LocalDensity, so style sizes are pre-scaled by dividing.
  * Line height is scaled with the font size to keep the proportion intact.
  */
-fun Typography.withMinimumRenderedSize(minimumSp: Float, fontScale: Float): Typography {
+fun Typography.withMinimumRenderedSize(
+    minimumSp: Float,
+    fontScale: Float,
+): Typography {
     if (fontScale <= 0f) return this
     val rawMin = (minimumSp / fontScale).sp
 
@@ -58,11 +63,12 @@ fun Typography.withMinimumRenderedSize(minimumSp: Float, fontScale: Float): Typo
         val factor = rawMin.value / size.value
         return style.copy(
             fontSize = rawMin,
-            lineHeight = if (style.lineHeight.isSpecified) {
-                style.lineHeight * factor
-            } else {
-                style.lineHeight
-            }
+            lineHeight =
+                if (style.lineHeight.isSpecified) {
+                    style.lineHeight * factor
+                } else {
+                    style.lineHeight
+                },
         )
     }
 

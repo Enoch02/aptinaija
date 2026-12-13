@@ -3,15 +3,14 @@ package com.enoch02.aptinaija
 import android.app.Application
 import com.enoch02.aptinaija.data.pack.QuestionPackImporter
 import dagger.hilt.android.HiltAndroidApp
-import javax.inject.Inject
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import javax.inject.Inject
 
 @HiltAndroidApp
 class AptiNaijaApplication : Application() {
-
     @Inject
     lateinit var packImporter: QuestionPackImporter
 

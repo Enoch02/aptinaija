@@ -30,26 +30,27 @@ internal fun SummaryCard(
     title: String,
     questionCount: Int,
     minutes: Int?,
-    description: String
+    description: String,
 ) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+            ),
     ) {
         Column(
             modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Text(
                 text = title,
-                style = MaterialTheme.typography.bodyMedium
+                style = MaterialTheme.typography.bodyMedium,
             )
             Row(
                 horizontalArrangement = Arrangement.spacedBy(24.dp),
-                verticalAlignment = Alignment.Bottom
+                verticalAlignment = Alignment.Bottom,
             ) {
                 Metric(value = questionCount, label = stringResource(R.string.questions_metric))
                 if (minutes != null) {
@@ -61,25 +62,28 @@ internal fun SummaryCard(
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 maxLines = 3,
-                overflow = TextOverflow.Ellipsis
+                overflow = TextOverflow.Ellipsis,
             )
         }
     }
 }
 
 @Composable
-internal fun Metric(value: Int, label: String) {
+internal fun Metric(
+    value: Int,
+    label: String,
+) {
     Row(verticalAlignment = Alignment.Bottom) {
         Text(
             text = value.toString(),
-            style = MaterialTheme.typography.displaySmall.tabular()
+            style = MaterialTheme.typography.displaySmall.tabular(),
         )
         Spacer(modifier = Modifier.width(6.dp))
         Text(
             text = label,
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(bottom = 6.dp)
+            modifier = Modifier.padding(bottom = 6.dp),
         )
     }
 }
@@ -88,12 +92,12 @@ internal fun Metric(value: Int, label: String) {
 @Composable
 internal fun QuestionCountSelector(
     selected: Int,
-    onSelected: (Int) -> Unit
+    onSelected: (Int) -> Unit,
 ) {
     Text(
         text = stringResource(R.string.questions),
         style = MaterialTheme.typography.titleMedium,
-        modifier = Modifier.padding(top = 4.dp)
+        modifier = Modifier.padding(top = 4.dp),
     )
     val counts = listOf(10, 20, 40)
     SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
@@ -103,35 +107,40 @@ internal fun QuestionCountSelector(
                 onClick = { onSelected(count) },
                 shape = SegmentedButtonDefaults.itemShape(index = index, count = counts.size),
                 label = { Text(count.toString()) },
-                modifier = Modifier
-                    .weight(1f)
-                    .testTag("setup_questions_$count")
+                modifier =
+                    Modifier
+                        .weight(1f)
+                        .testTag("setup_questions_$count"),
             )
         }
     }
 }
 
 @Composable
-internal fun InfoCard(title: String, body: String) {
+internal fun InfoCard(
+    title: String,
+    body: String,
+) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceContainer,
+            ),
     ) {
         Column(
             modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(4.dp)
+            verticalArrangement = Arrangement.spacedBy(4.dp),
         ) {
             Text(
                 text = title,
-                style = MaterialTheme.typography.titleSmall
+                style = MaterialTheme.typography.titleSmall,
             )
             Text(
                 text = body,
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
     }

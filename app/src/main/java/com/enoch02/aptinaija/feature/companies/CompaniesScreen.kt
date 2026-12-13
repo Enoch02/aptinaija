@@ -54,7 +54,7 @@ import com.enoch02.aptinaija.core.ui.components.LoadingState
 @Composable
 fun CompaniesScreen(
     onCompany: (String) -> Unit,
-    viewModel: CompaniesViewModel = hiltViewModel()
+    viewModel: CompaniesViewModel = hiltViewModel(),
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
 
@@ -64,7 +64,7 @@ fun CompaniesScreen(
         onSectionSelected = viewModel::toggleSection,
         onProviderToggled = viewModel::toggleProvider,
         onClearProviders = viewModel::clearProviders,
-        onClearFilters = viewModel::clearFilters
+        onClearFilters = viewModel::clearFilters,
     )
 }
 
@@ -75,7 +75,7 @@ internal fun CompaniesContent(
     onSectionSelected: (String) -> Unit,
     onProviderToggled: (String) -> Unit,
     onClearProviders: () -> Unit,
-    onClearFilters: () -> Unit
+    onClearFilters: () -> Unit,
 ) {
     if (state.loading) {
         LoadingState(Modifier.testTag("companies_loading"))
@@ -83,10 +83,11 @@ internal fun CompaniesContent(
     }
 
     LazyColumn(
-        modifier = Modifier
-            .fillMaxSize()
-            .testTag("companies_list"),
-        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp)
+        modifier =
+            Modifier
+                .fillMaxSize()
+                .testTag("companies_list"),
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
     ) {
         if (state.sections.isNotEmpty() || state.providers.isNotEmpty()) {
             item {
@@ -95,7 +96,7 @@ internal fun CompaniesContent(
                     onSectionSelected = onSectionSelected,
                     onProviderToggled = onProviderToggled,
                     onClearProviders = onClearProviders,
-                    modifier = Modifier.padding(bottom = 12.dp)
+                    modifier = Modifier.padding(bottom = 12.dp),
                 )
             }
         }
@@ -104,14 +105,14 @@ internal fun CompaniesContent(
             item {
                 EmptyCompanies(
                     hasActiveFilters = state.hasActiveFilters,
-                    onClearFilters = onClearFilters
+                    onClearFilters = onClearFilters,
                 )
             }
         } else {
             items(state.companies, key = { it.companyId }) { company ->
                 CompanyRow(
                     item = company,
-                    onClick = { onCompany(company.companyId) }
+                    onClick = { onCompany(company.companyId) },
                 )
             }
         }
@@ -124,13 +125,13 @@ private fun FilterRow(
     onSectionSelected: (String) -> Unit,
     onProviderToggled: (String) -> Unit,
     onClearProviders: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
     Column(modifier = modifier) {
         Row(
             modifier = Modifier.horizontalScroll(rememberScrollState()),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
-            verticalAlignment = Alignment.CenterVertically
+            verticalAlignment = Alignment.CenterVertically,
         ) {
             state.sections.forEach { section ->
                 val selected = section in state.selectedSections
@@ -138,17 +139,18 @@ private fun FilterRow(
                     selected = selected,
                     onClick = { onSectionSelected(section) },
                     label = { Text(section) },
-                    leadingIcon = if (selected) {
-                        {
-                            Icon(
-                                imageVector = Icons.Default.Check,
-                                contentDescription = null
-                            )
-                        }
-                    } else {
-                        null
-                    },
-                    modifier = Modifier.testTag("companies_section_$section")
+                    leadingIcon =
+                        if (selected) {
+                            {
+                                Icon(
+                                    imageVector = Icons.Default.Check,
+                                    contentDescription = null,
+                                )
+                            }
+                        } else {
+                            null
+                        },
+                    modifier = Modifier.testTag("companies_section_$section"),
                 )
             }
         }
@@ -159,7 +161,7 @@ private fun FilterRow(
                 providers = state.providers,
                 onProviderToggled = onProviderToggled,
                 onClearProviders = onClearProviders,
-                modifier = Modifier.align(Alignment.End)
+                modifier = Modifier.align(Alignment.End),
             )
         }
     }
@@ -171,18 +173,27 @@ private fun ProviderFilter(
     providers: List<String>,
     onProviderToggled: (String) -> Unit,
     onClearProviders: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
     var expanded by remember { mutableStateOf(false) }
-    val label = when {
-        selectedProviders.isEmpty() -> stringResource(R.string.provider)
-        selectedProviders.size == 1 -> selectedProviders.first()
-        else -> pluralStringResource(
-            R.plurals.providers_selected,
-            selectedProviders.size,
-            selectedProviders.size
-        )
-    }
+    val label =
+        when {
+            selectedProviders.isEmpty() -> {
+                stringResource(R.string.provider)
+            }
+
+            selectedProviders.size == 1 -> {
+                selectedProviders.first()
+            }
+
+            else -> {
+                pluralStringResource(
+                    R.plurals.providers_selected,
+                    selectedProviders.size,
+                    selectedProviders.size,
+                )
+            }
+        }
 
     Box(modifier = modifier) {
         FilterChip(
@@ -192,16 +203,17 @@ private fun ProviderFilter(
             trailingIcon = {
                 Icon(
                     imageVector = Icons.Default.ArrowDropDown,
-                    contentDescription = null
+                    contentDescription = null,
                 )
             },
-            modifier = Modifier
-                .animateContentSize()
-                .testTag("companies_provider_chip")
+            modifier =
+                Modifier
+                    .animateContentSize()
+                    .testTag("companies_provider_chip"),
         )
         DropdownMenu(
             expanded = expanded,
-            onDismissRequest = { expanded = false }
+            onDismissRequest = { expanded = false },
         ) {
             DropdownMenuItem(
                 text = { Text(stringResource(R.string.all_providers)) },
@@ -209,14 +221,15 @@ private fun ProviderFilter(
                     if (selectedProviders.isEmpty()) {
                         Icon(
                             imageVector = Icons.Default.Check,
-                            contentDescription = null
+                            contentDescription = null,
                         )
                     }
                 },
                 onClick = onClearProviders,
-                modifier = Modifier.semantics {
-                    selected = selectedProviders.isEmpty()
-                }
+                modifier =
+                    Modifier.semantics {
+                        selected = selectedProviders.isEmpty()
+                    },
             )
             providers.forEach { provider ->
                 val selected = provider in selectedProviders
@@ -226,12 +239,12 @@ private fun ProviderFilter(
                         if (selected) {
                             Icon(
                                 imageVector = Icons.Default.Check,
-                                contentDescription = null
+                                contentDescription = null,
                             )
                         }
                     },
                     onClick = { onProviderToggled(provider) },
-                    modifier = Modifier.semantics { this.selected = selected }
+                    modifier = Modifier.semantics { this.selected = selected },
                 )
             }
         }
@@ -241,59 +254,62 @@ private fun ProviderFilter(
 @Composable
 private fun CompanyRow(
     item: CompanyListItem,
-    onClick: () -> Unit
+    onClick: () -> Unit,
 ) {
     Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .heightIn(min = 64.dp)
-            .clickable(onClick = onClick)
-            .padding(vertical = 8.dp)
-            .testTag("company_row_${item.companyId}"),
-        verticalAlignment = Alignment.CenterVertically
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .heightIn(min = 64.dp)
+                .clickable(onClick = onClick)
+                .padding(vertical = 8.dp)
+                .testTag("company_row_${item.companyId}"),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
         Box(
-            modifier = Modifier
-                .size(40.dp)
-                .background(
-                    color = MaterialTheme.colorScheme.primaryContainer,
-                    shape = CircleShape
-                ),
-            contentAlignment = Alignment.Center
+            modifier =
+                Modifier
+                    .size(40.dp)
+                    .background(
+                        color = MaterialTheme.colorScheme.primaryContainer,
+                        shape = CircleShape,
+                    ),
+            contentAlignment = Alignment.Center,
         ) {
             Text(
                 text = item.initials,
                 style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.onPrimaryContainer
+                color = MaterialTheme.colorScheme.onPrimaryContainer,
             )
         }
         Spacer(modifier = Modifier.width(12.dp))
         Column(modifier = Modifier.weight(1f)) {
             Text(
                 text = item.company,
-                style = MaterialTheme.typography.titleSmall
+                style = MaterialTheme.typography.titleSmall,
             )
             Text(
                 text = companySummary(item),
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
         Icon(
             imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
             contentDescription = null,
-            tint = MaterialTheme.colorScheme.onSurfaceVariant
+            tint = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
 }
 
 @Composable
 private fun companySummary(item: CompanyListItem): String {
-    val provider = if (item.providers.size == 1) {
-        item.providers.first()
-    } else {
-        stringResource(R.string.multiple_providers)
-    }
+    val provider =
+        if (item.providers.size == 1) {
+            item.providers.first()
+        } else {
+            stringResource(R.string.multiple_providers)
+        }
 
     return if (item.templateCount == 1) {
         pluralStringResource(
@@ -301,7 +317,7 @@ private fun companySummary(item: CompanyListItem): String {
             item.questionCount,
             provider,
             item.questionCount,
-            item.totalMinutes
+            item.totalMinutes,
         )
     } else {
         stringResource(
@@ -310,8 +326,8 @@ private fun companySummary(item: CompanyListItem): String {
             pluralStringResource(
                 R.plurals.papers,
                 item.templateCount,
-                item.templateCount
-            )
+                item.templateCount,
+            ),
         )
     }
 }
@@ -319,30 +335,32 @@ private fun companySummary(item: CompanyListItem): String {
 @Composable
 private fun EmptyCompanies(
     hasActiveFilters: Boolean,
-    onClearFilters: () -> Unit
+    onClearFilters: () -> Unit,
 ) {
     Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(vertical = 48.dp),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(vertical = 48.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(8.dp)
+        verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         Text(
-            text = stringResource(
-                if (hasActiveFilters) {
-                    R.string.no_companies_match
-                } else {
-                    R.string.no_companies_available
-                }
-            ),
+            text =
+                stringResource(
+                    if (hasActiveFilters) {
+                        R.string.no_companies_match
+                    } else {
+                        R.string.no_companies_available
+                    },
+                ),
             style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         if (hasActiveFilters) {
             TextButton(
                 onClick = onClearFilters,
-                modifier = Modifier.testTag("companies_clear_filters")
+                modifier = Modifier.testTag("companies_clear_filters"),
             ) {
                 Text(stringResource(R.string.clear_filters))
             }
@@ -355,46 +373,50 @@ private fun EmptyCompanies(
 private fun CompaniesContentPreview() {
     AptiNaijaTheme {
         CompaniesContent(
-            state = CompaniesUiState(
-                loading = false,
-                companies = listOf(
-                    CompanyListItem(
-                        companyId = "UBA",
-                        company = "UBA",
-                        initials = "UB",
-                        templateCount = 1,
-                        questionCount = 64,
-                        totalMinutes = 75,
-                        sections = setOf(
+            state =
+                CompaniesUiState(
+                    loading = false,
+                    companies =
+                        listOf(
+                            CompanyListItem(
+                                companyId = "UBA",
+                                company = "UBA",
+                                initials = "UB",
+                                templateCount = 1,
+                                questionCount = 64,
+                                totalMinutes = 75,
+                                sections =
+                                    setOf(
+                                        "Numerical Reasoning",
+                                        "Verbal Reasoning",
+                                        "Logical Reasoning",
+                                    ),
+                                providers = setOf("In-house / MS Forms"),
+                            ),
+                            CompanyListItem(
+                                companyId = "DRAGNET",
+                                company = "Cross-industry (Dragnet clients)",
+                                initials = "CI",
+                                templateCount = 2,
+                                questionCount = 45,
+                                totalMinutes = 45,
+                                sections = setOf("Logical Reasoning", "Verbal Reasoning"),
+                                providers = setOf("Dragnet"),
+                            ),
+                        ),
+                    sections =
+                        listOf(
+                            "Logical Reasoning",
                             "Numerical Reasoning",
                             "Verbal Reasoning",
-                            "Logical Reasoning"
                         ),
-                        providers = setOf("In-house / MS Forms")
-                    ),
-                    CompanyListItem(
-                        companyId = "DRAGNET",
-                        company = "Cross-industry (Dragnet clients)",
-                        initials = "CI",
-                        templateCount = 2,
-                        questionCount = 45,
-                        totalMinutes = 45,
-                        sections = setOf("Logical Reasoning", "Verbal Reasoning"),
-                        providers = setOf("Dragnet")
-                    )
+                    providers = listOf("Dragnet", "In-house / MS Forms"),
                 ),
-                sections = listOf(
-                    "Logical Reasoning",
-                    "Numerical Reasoning",
-                    "Verbal Reasoning"
-                ),
-                providers = listOf("Dragnet", "In-house / MS Forms")
-            ),
             onCompany = {},
             onSectionSelected = {},
             onProviderToggled = {},
             onClearProviders = {},
-            onClearFilters = {}
+            onClearFilters = {},
         )
     }
 }

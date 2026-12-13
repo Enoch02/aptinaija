@@ -1,8 +1,8 @@
 package com.enoch02.aptinaija.feature.history
 
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
-import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
@@ -19,7 +19,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class HistoryContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -36,13 +35,14 @@ class HistoryContentTest {
         var started = false
         setHistory(
             HistoryUiState(loading = false),
-            onStartPractice = { started = true }
+            onStartPractice = { started = true },
         )
 
         composeRule.onNodeWithText("No completed attempts yet").assertIsDisplayed()
-        composeRule.onNodeWithText(
-            "Finish a practice session or mock test and your scores will appear here."
-        ).assertIsDisplayed()
+        composeRule
+            .onNodeWithText(
+                "Finish a practice session or mock test and your scores will appear here.",
+            ).assertIsDisplayed()
         composeRule.onNodeWithTag("history_start_practice").performClick()
 
         composeRule.runOnIdle { assertTrue(started) }
@@ -77,10 +77,11 @@ class HistoryContentTest {
         setHistory(
             HistoryUiState(
                 loading = false,
-                entries = listOf(
-                    HistoryEntry("a2", "UBA", AttemptMode.MOCK, "12 Nov", 71, HistoryTrend.FLAT)
-                )
-            )
+                entries =
+                    listOf(
+                        HistoryEntry("a2", "UBA", AttemptMode.MOCK, "12 Nov", 71, HistoryTrend.FLAT),
+                    ),
+            ),
         )
 
         composeRule.onNodeWithContentDescription("Score unchanged").assertIsDisplayed()
@@ -106,26 +107,28 @@ class HistoryContentTest {
         state: HistoryUiState,
         onStartPractice: () -> Unit = {},
         onAttempt: (String) -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
                 HistoryContent(
                     state = state,
                     onStartPractice = onStartPractice,
-                    onAttempt = onAttempt
+                    onAttempt = onAttempt,
                 )
             }
         }
     }
 
-    private fun populatedState() = HistoryUiState(
-        loading = false,
-        entries = listOf(
-            HistoryEntry("a4", "UBA GMAP", AttemptMode.MOCK, "18 Nov", 78, HistoryTrend.UP),
-            HistoryEntry("a3", "Numerical Reasoning", AttemptMode.DRILL, "15 Nov", 54, HistoryTrend.DOWN),
-            HistoryEntry("a2", "SHL-style", AttemptMode.MOCK, "12 Nov", 71, HistoryTrend.UP),
-            HistoryEntry("a1", "UBA", AttemptMode.PRACTICE, "9 Nov", 66, HistoryTrend.NONE)
+    private fun populatedState() =
+        HistoryUiState(
+            loading = false,
+            entries =
+                listOf(
+                    HistoryEntry("a4", "UBA GMAP", AttemptMode.MOCK, "18 Nov", 78, HistoryTrend.UP),
+                    HistoryEntry("a3", "Numerical Reasoning", AttemptMode.DRILL, "15 Nov", 54, HistoryTrend.DOWN),
+                    HistoryEntry("a2", "SHL-style", AttemptMode.MOCK, "12 Nov", 71, HistoryTrend.UP),
+                    HistoryEntry("a1", "UBA", AttemptMode.PRACTICE, "9 Nov", 66, HistoryTrend.NONE),
+                ),
         )
-    )
 }

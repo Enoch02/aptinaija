@@ -54,7 +54,7 @@ fun ResultsScreen(
     onBack: () -> Unit,
     onTryAgain: (Attempt) -> Unit,
     onReview: (String) -> Unit,
-    viewModel: ResultsViewModel = hiltViewModel()
+    viewModel: ResultsViewModel = hiltViewModel(),
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
 
@@ -62,7 +62,7 @@ fun ResultsScreen(
         state = state,
         onBack = onBack,
         onTryAgain = { state.attempt?.let(onTryAgain) },
-        onReview = { state.summary?.let { onReview(it.attemptId) } }
+        onReview = { state.summary?.let { onReview(it.attemptId) } },
     )
 }
 
@@ -71,26 +71,32 @@ internal fun ResultsContent(
     state: ResultsUiState,
     onBack: () -> Unit,
     onTryAgain: () -> Unit,
-    onReview: () -> Unit
+    onReview: () -> Unit,
 ) {
     ScreenScaffold(
         title = stringResource(R.string.results),
         onBack = onBack,
-        contentWindowInsets = WindowInsets(0, 0, 0, 0)
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
     ) {
         when {
-            state.loading -> LoadingState(Modifier.testTag("results_loading"))
+            state.loading -> {
+                LoadingState(Modifier.testTag("results_loading"))
+            }
 
-            state.error != null -> MessageState(
-                message = stringResource(R.string.results_missing_attempt),
-                modifier = Modifier.testTag("results_error")
-            )
+            state.error != null -> {
+                MessageState(
+                    message = stringResource(R.string.results_missing_attempt),
+                    modifier = Modifier.testTag("results_error"),
+                )
+            }
 
-            state.summary != null -> ResultsBody(
-                state = state,
-                onTryAgain = onTryAgain,
-                onReview = onReview
-            )
+            state.summary != null -> {
+                ResultsBody(
+                    state = state,
+                    onTryAgain = onTryAgain,
+                    onReview = onReview,
+                )
+            }
         }
     }
 }
@@ -99,17 +105,18 @@ internal fun ResultsContent(
 private fun ResultsBody(
     state: ResultsUiState,
     onTryAgain: () -> Unit,
-    onReview: () -> Unit
+    onReview: () -> Unit,
 ) {
     val summary = requireNotNull(state.summary)
 
     Column(modifier = Modifier.fillMaxSize()) {
         Column(
-            modifier = Modifier
-                .weight(1f)
-                .verticalScroll(rememberScrollState())
-                .padding(horizontal = 16.dp, vertical = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+            modifier =
+                Modifier
+                    .weight(1f)
+                    .verticalScroll(rememberScrollState())
+                    .padding(horizontal = 16.dp, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             ScoreHeader(summary = summary, timeLimitSeconds = state.timeLimitSeconds)
 
@@ -117,15 +124,16 @@ private fun ResultsBody(
                 Card(
                     modifier = Modifier.fillMaxWidth(),
                     shape = MaterialTheme.shapes.medium,
-                    colors = CardDefaults.cardColors(
-                        containerColor = MaterialTheme.colorScheme.surfaceContainer
-                    )
+                    colors =
+                        CardDefaults.cardColors(
+                            containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                        ),
                 ) {
                     Text(
                         text = stringResource(R.string.results_no_sections),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.padding(16.dp)
+                        modifier = Modifier.padding(16.dp),
                     )
                 }
             } else {
@@ -136,25 +144,27 @@ private fun ResultsBody(
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 if (state.showTryAgain) {
                     OutlinedButton(
                         onClick = onTryAgain,
-                        modifier = Modifier
-                            .weight(1f)
-                            .heightIn(min = 48.dp)
-                            .testTag("results_try_again")
+                        modifier =
+                            Modifier
+                                .weight(1f)
+                                .heightIn(min = 48.dp)
+                                .testTag("results_try_again"),
                     ) {
                         Text(stringResource(R.string.results_try_again))
                     }
                 }
                 Button(
                     onClick = onReview,
-                    modifier = Modifier
-                        .weight(1f)
-                        .heightIn(min = 48.dp)
-                        .testTag("results_review")
+                    modifier =
+                        Modifier
+                            .weight(1f)
+                            .heightIn(min = 48.dp)
+                            .testTag("results_review"),
                 ) {
                     Text(stringResource(R.string.results_review_answers))
                 }
@@ -162,88 +172,98 @@ private fun ResultsBody(
         }
 
         AdSlot(
-            modifier = Modifier
-                .navigationBarsPadding()
-                .padding(horizontal = 16.dp)
-                .padding(bottom = 8.dp),
-            testTag = "results_ad_slot"
+            modifier =
+                Modifier
+                    .navigationBarsPadding()
+                    .padding(horizontal = 16.dp)
+                    .padding(bottom = 8.dp),
+            testTag = "results_ad_slot",
         )
     }
 }
 
 @Composable
-private fun ScoreHeader(summary: ScoreSummary, timeLimitSeconds: Long?) {
+private fun ScoreHeader(
+    summary: ScoreSummary,
+    timeLimitSeconds: Long?,
+) {
     Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .testTag("results_score_header"),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .testTag("results_score_header"),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+            ),
     ) {
         Column(
             modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Text(
                 text = "${summary.percent}%",
                 style = MaterialTheme.typography.displaySmall.tabular(),
-                modifier = Modifier.testTag("results_score")
+                modifier = Modifier.testTag("results_score"),
             )
 
-            val containerColor = if (summary.passed) {
-                MaterialTheme.colorScheme.primaryContainer
-            } else {
-                MaterialTheme.colorScheme.errorContainer
-            }
-            val contentColor = if (summary.passed) {
-                MaterialTheme.colorScheme.onPrimaryContainer
-            } else {
-                MaterialTheme.colorScheme.onErrorContainer
-            }
+            val containerColor =
+                if (summary.passed) {
+                    MaterialTheme.colorScheme.primaryContainer
+                } else {
+                    MaterialTheme.colorScheme.errorContainer
+                }
+            val contentColor =
+                if (summary.passed) {
+                    MaterialTheme.colorScheme.onPrimaryContainer
+                } else {
+                    MaterialTheme.colorScheme.onErrorContainer
+                }
             Badge(
                 containerColor = containerColor,
                 contentColor = contentColor,
-                modifier = Modifier.testTag("results_badge")
+                modifier = Modifier.testTag("results_badge"),
             ) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    horizontalArrangement = Arrangement.spacedBy(4.dp),
                 ) {
                     Icon(
                         imageVector = if (summary.passed) Icons.Default.Check else Icons.Default.Close,
                         contentDescription = null,
-                        modifier = Modifier.size(16.dp)
+                        modifier = Modifier.size(16.dp),
                     )
                     Text(
-                        text = if (summary.passed) {
-                            stringResource(R.string.results_passed, summary.passMarkPercent)
-                        } else {
-                            stringResource(R.string.results_failed, summary.passMarkPercent)
-                        },
+                        text =
+                            if (summary.passed) {
+                                stringResource(R.string.results_passed, summary.passMarkPercent)
+                            } else {
+                                stringResource(R.string.results_failed, summary.passMarkPercent)
+                            },
                         style = MaterialTheme.typography.labelMedium,
-                        modifier = Modifier.testTag("results_badge_text")
+                        modifier = Modifier.testTag("results_badge_text"),
                     )
                 }
             }
 
             val used = formatDuration(summary.timeUsedSeconds)
             Text(
-                text = if (timeLimitSeconds != null) {
-                    stringResource(
-                        R.string.results_score_timed,
-                        summary.correct,
-                        summary.total,
-                        used,
-                        formatDuration(timeLimitSeconds)
-                    )
-                } else {
-                    stringResource(R.string.results_score_untimed, summary.correct, summary.total, used)
-                },
+                text =
+                    if (timeLimitSeconds != null) {
+                        stringResource(
+                            R.string.results_score_timed,
+                            summary.correct,
+                            summary.total,
+                            used,
+                            formatDuration(timeLimitSeconds),
+                        )
+                    } else {
+                        stringResource(R.string.results_score_untimed, summary.correct, summary.total, used)
+                    },
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.testTag("results_time")
+                modifier = Modifier.testTag("results_time"),
             )
         }
     }
@@ -252,48 +272,50 @@ private fun ScoreHeader(summary: ScoreSummary, timeLimitSeconds: Long?) {
 @Composable
 private fun SectionBreakdownRow(section: SectionScore) {
     Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .testTag("results_section_${section.section}"),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .testTag("results_section_${section.section}"),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceContainer,
+            ),
     ) {
         Column(
             modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     text = section.section,
                     style = MaterialTheme.typography.titleSmall,
-                    modifier = Modifier.weight(1f)
+                    modifier = Modifier.weight(1f),
                 )
                 Text(
                     text = "${section.correct}/${section.total}",
                     style = MaterialTheme.typography.labelLarge.tabular(),
-                    modifier = Modifier.testTag("results_section_score_${section.section}")
+                    modifier = Modifier.testTag("results_section_score_${section.section}"),
                 )
             }
             LinearProgressIndicator(
                 progress = { section.percent / 100f },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(4.dp)
-                    .testTag("results_progress_${section.section}"),
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .height(4.dp)
+                        .testTag("results_progress_${section.section}"),
                 color = MaterialTheme.colorScheme.primary,
                 trackColor = MaterialTheme.colorScheme.surfaceContainerHigh,
                 strokeCap = StrokeCap.Round,
                 gapSize = 0.dp,
-                drawStopIndicator = {}
+                drawStopIndicator = {},
             )
         }
     }
 }
 
-private fun formatDuration(seconds: Long): String =
-    "%d:%02d".format(seconds / 60, seconds % 60)
+private fun formatDuration(seconds: Long): String = "%d:%02d".format(seconds / 60, seconds % 60)
 
 private fun TextStyle.tabular(): TextStyle = copy(fontFeatureSettings = "tnum")
 
@@ -302,39 +324,43 @@ private fun TextStyle.tabular(): TextStyle = copy(fontFeatureSettings = "tnum")
 private fun ResultsContentPreview() {
     AptiNaijaTheme {
         ResultsContent(
-            state = ResultsUiState(
-                loading = false,
-                summary = ScoreSummary(
-                    attemptId = "attempt-1",
-                    total = 64,
-                    correct = 50,
-                    percent = 78,
-                    sections = listOf(
-                        SectionScore("Numerical Reasoning", 22, 15),
-                        SectionScore("Verbal Reasoning", 22, 21),
-                        SectionScore("Logical Reasoning", 20, 14)
-                    ),
-                    timeUsedSeconds = 4092,
-                    passMarkPercent = 70
+            state =
+                ResultsUiState(
+                    loading = false,
+                    summary =
+                        ScoreSummary(
+                            attemptId = "attempt-1",
+                            total = 64,
+                            correct = 50,
+                            percent = 78,
+                            sections =
+                                listOf(
+                                    SectionScore("Numerical Reasoning", 22, 15),
+                                    SectionScore("Verbal Reasoning", 22, 21),
+                                    SectionScore("Logical Reasoning", 20, 14),
+                                ),
+                            timeUsedSeconds = 4092,
+                            passMarkPercent = 70,
+                        ),
+                    attempt =
+                        Attempt(
+                            id = "attempt-1",
+                            templateId = "UBA_GMAP",
+                            mode = AttemptMode.MOCK,
+                            company = "UBA",
+                            section = null,
+                            startedAt = 0L,
+                            completedAt = 4_092_000L,
+                            deadlineAt = 4_500_000L,
+                            totalQuestions = 64,
+                            correctCount = 50,
+                            status = AttemptStatus.COMPLETED,
+                        ),
+                    timeLimitSeconds = 4500,
                 ),
-                attempt = Attempt(
-                    id = "attempt-1",
-                    templateId = "UBA_GMAP",
-                    mode = AttemptMode.MOCK,
-                    company = "UBA",
-                    section = null,
-                    startedAt = 0L,
-                    completedAt = 4_092_000L,
-                    deadlineAt = 4_500_000L,
-                    totalQuestions = 64,
-                    correctCount = 50,
-                    status = AttemptStatus.COMPLETED
-                ),
-                timeLimitSeconds = 4500
-            ),
             onBack = {},
             onTryAgain = {},
-            onReview = {}
+            onReview = {},
         )
     }
 }
