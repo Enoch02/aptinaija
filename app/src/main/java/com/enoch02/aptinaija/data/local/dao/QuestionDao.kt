@@ -23,9 +23,6 @@ interface QuestionDao {
     @Query("SELECT COUNT(*) FROM questions")
     suspend fun count(): Int
 
-    @Query("SELECT * FROM questions WHERE id = :id")
-    suspend fun byId(id: String): QuestionEntity?
-
     @Query(
         """
         SELECT * FROM questions
@@ -36,15 +33,6 @@ interface QuestionDao {
         """
     )
     suspend fun random(company: String?, section: String?, limit: Int): List<QuestionEntity>
-
-    @Query(
-        """
-        SELECT * FROM questions
-        WHERE company = :company AND (:section IS NULL OR section = :section)
-        ORDER BY id
-        """
-    )
-    fun observeFiltered(company: String, section: String?): Flow<List<QuestionEntity>>
 
     @Query(
         """
