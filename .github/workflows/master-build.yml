@@ -42,7 +42,7 @@ jobs:
         run: sdkmanager --install "platforms;android-37.0" "build-tools;36.0.0"
 
       - name: Run lint, unit tests, and release build
-        run: ./gradlew :app:lintDebug :app:testDebugUnitTest :app:assembleRelease --stacktrace --console=plain
+        run: ./gradlew :app:ktlintCheck :app:lintDebug :app:testDebugUnitTest :app:assembleRelease --stacktrace --console=plain
 
       # The release build has no signing config yet, so this is an unsigned APK.
       - name: Upload unsigned release APK

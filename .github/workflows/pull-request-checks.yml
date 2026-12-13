@@ -42,7 +42,7 @@ jobs:
         run: sdkmanager --install "platforms;android-37.0" "build-tools;36.0.0"
 
       - name: Run lint, unit tests, and debug build
-        run: ./gradlew :app:lintDebug :app:testDebugUnitTest :app:assembleDebug --stacktrace --console=plain
+        run: ./gradlew :app:ktlintCheck :app:lintDebug :app:testDebugUnitTest :app:assembleDebug --stacktrace --console=plain
 
       - name: Upload reports on failure
         if: failure()
