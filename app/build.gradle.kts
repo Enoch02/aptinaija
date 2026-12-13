@@ -5,6 +5,7 @@ plugins {
     alias(libs.plugins.ksp)
     alias(libs.plugins.hilt)
     alias(libs.plugins.about.libraries)
+    alias(libs.plugins.ktlint)
 }
 
 android {
@@ -45,6 +46,10 @@ android {
 
 ksp {
     arg("room.schemaLocation", "$projectDir/schemas")
+}
+
+ktlint {
+    version.set(libs.versions.ktlint.get())
 }
 
 dependencies {
