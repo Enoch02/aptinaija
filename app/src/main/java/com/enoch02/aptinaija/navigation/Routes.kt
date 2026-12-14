@@ -1,5 +1,6 @@
 package com.enoch02.aptinaija.navigation
 
+import androidx.annotation.Keep
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -23,6 +24,7 @@ data class RandomQuizSetupRoute(
 )
 
 /** Which setup entry, if any, the test was launched from. */
+@Keep
 @Serializable
 enum class SetupEntry { SHARED, RANDOM_QUIZ, NONE }
 
