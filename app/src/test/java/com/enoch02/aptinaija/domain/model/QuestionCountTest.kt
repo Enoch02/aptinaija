@@ -4,7 +4,6 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 
 class QuestionCountTest {
-
     @Test
     fun normalize_keepsCustomCountsInsideSettingsBounds() {
         listOf(5, 10, 15, 20, 30, 40, 100).forEach { count ->

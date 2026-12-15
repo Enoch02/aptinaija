@@ -23,7 +23,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class ResultsContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -54,7 +53,8 @@ class ResultsContentTest {
         composeRule.onNodeWithText("50 of 64 correct · 68:12 of 75:00 used").assertIsDisplayed()
         composeRule.onNodeWithText("Numerical Reasoning").assertIsDisplayed()
         composeRule.onNodeWithText("15/22").assertIsDisplayed()
-        composeRule.onNodeWithTag("results_progress_Numerical Reasoning")
+        composeRule
+            .onNodeWithTag("results_progress_Numerical Reasoning")
             .assertRangeInfoEquals(ProgressBarRangeInfo(0.68f, 0f..1f))
         composeRule.onNodeWithTag("results_ad_slot").assertIsDisplayed()
     }
@@ -83,7 +83,7 @@ class ResultsContentTest {
             passedState(),
             onTryAgain = { triedAgain = true },
             onReview = { reviewed = true },
-            onBack = { wentBack = true }
+            onBack = { wentBack = true },
         )
 
         composeRule.onNodeWithTag("results_try_again").performClick()
@@ -119,7 +119,7 @@ class ResultsContentTest {
         onTryAgain: () -> Unit = {},
         onReview: () -> Unit = {},
         onBack: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -127,7 +127,7 @@ class ResultsContentTest {
                     state = state,
                     onBack = onBack,
                     onTryAgain = onTryAgain,
-                    onReview = onReview
+                    onReview = onReview,
                 )
             }
         }
@@ -136,35 +136,38 @@ class ResultsContentTest {
     private fun passedState(
         percent: Int = 78,
         correct: Int = 50,
-        timeLimitSeconds: Long? = 4_500L
+        timeLimitSeconds: Long? = 4_500L,
     ) = ResultsUiState(
         loading = false,
-        summary = ScoreSummary(
-            attemptId = "attempt-1",
-            total = 64,
-            correct = correct,
-            percent = percent,
-            sections = listOf(
-                SectionScore("Numerical Reasoning", 22, 15),
-                SectionScore("Verbal Reasoning", 22, 21),
-                SectionScore("Logical Reasoning", 20, 14)
+        summary =
+            ScoreSummary(
+                attemptId = "attempt-1",
+                total = 64,
+                correct = correct,
+                percent = percent,
+                sections =
+                    listOf(
+                        SectionScore("Numerical Reasoning", 22, 15),
+                        SectionScore("Verbal Reasoning", 22, 21),
+                        SectionScore("Logical Reasoning", 20, 14),
+                    ),
+                timeUsedSeconds = 4_092L,
+                passMarkPercent = 70,
             ),
-            timeUsedSeconds = 4_092L,
-            passMarkPercent = 70
-        ),
-        attempt = Attempt(
-            id = "attempt-1",
-            templateId = "UBA_GMAP",
-            mode = AttemptMode.MOCK,
-            company = "UBA",
-            section = null,
-            startedAt = 0L,
-            completedAt = 4_092_000L,
-            deadlineAt = 4_500_000L,
-            totalQuestions = 64,
-            correctCount = correct,
-            status = AttemptStatus.COMPLETED
-        ),
-        timeLimitSeconds = timeLimitSeconds
+        attempt =
+            Attempt(
+                id = "attempt-1",
+                templateId = "UBA_GMAP",
+                mode = AttemptMode.MOCK,
+                company = "UBA",
+                section = null,
+                startedAt = 0L,
+                completedAt = 4_092_000L,
+                deadlineAt = 4_500_000L,
+                totalQuestions = 64,
+                correctCount = correct,
+                status = AttemptStatus.COMPLETED,
+            ),
+        timeLimitSeconds = timeLimitSeconds,
     )
 }

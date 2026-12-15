@@ -14,7 +14,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class AppNavigationBarTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -37,7 +36,8 @@ class AppNavigationBarTest {
 
         listOf("Home", "Companies", "History", "Wrong", "Settings").forEach { label ->
             val layouts = mutableListOf<TextLayoutResult>()
-            composeRule.onNodeWithText(label, useUnmergedTree = true)
+            composeRule
+                .onNodeWithText(label, useUnmergedTree = true)
                 .performSemanticsAction(SemanticsActions.GetTextLayoutResult) { it(layouts) }
 
             assertEquals("$label must stay on one line", 1, layouts.single().lineCount)

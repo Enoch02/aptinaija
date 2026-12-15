@@ -24,7 +24,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class SettingsContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -35,8 +34,8 @@ class SettingsContentTest {
                 themeMode = AppThemeMode.DARK,
                 shuffleQuestions = false,
                 shuffleOptions = true,
-                defaultQuestionCount = 40
-            )
+                defaultQuestionCount = 40,
+            ),
         )
 
         composeRule.onNodeWithTag("settings_theme_dark").assertIsSelected()
@@ -67,7 +66,7 @@ class SettingsContentTest {
         setSettings(
             AppSettings(),
             onShuffleQuestions = { questions = it },
-            onShuffleOptions = { options = it }
+            onShuffleOptions = { options = it },
         )
 
         composeRule.onNodeWithTag("settings_shuffle_questions").performClick()
@@ -116,7 +115,8 @@ class SettingsContentTest {
         var scale: Float? = null
         setSettings(AppSettings(), onFontScale = { scale = it })
 
-        composeRule.onNodeWithTag("settings_font_size_slider")
+        composeRule
+            .onNodeWithTag("settings_font_size_slider")
             .performSemanticsAction(SemanticsActions.SetProgress) { it(4f) }
 
         composeRule.runOnIdle {
@@ -129,7 +129,8 @@ class SettingsContentTest {
         var percent: Int? = null
         setSettings(AppSettings(), onPassMarkPercent = { percent = it })
 
-        composeRule.onNodeWithTag("settings_pass_mark_slider")
+        composeRule
+            .onNodeWithTag("settings_pass_mark_slider")
             .performSemanticsAction(SemanticsActions.SetProgress) { it(4f) }
 
         composeRule.runOnIdle {
@@ -142,7 +143,8 @@ class SettingsContentTest {
         var percent: Int? = null
         setSettings(AppSettings(passMarkPercent = 70), onPassMarkPercent = { percent = it })
 
-        composeRule.onNodeWithTag("settings_pass_mark_slider")
+        composeRule
+            .onNodeWithTag("settings_pass_mark_slider")
             .performSemanticsAction(SemanticsActions.SetProgress) { it(0f) }
 
         composeRule.runOnIdle {
@@ -155,11 +157,13 @@ class SettingsContentTest {
         setSettings(AppSettings())
 
         composeRule.onNodeWithTag("settings_ads_consent").performClick()
-        composeRule.onNodeWithText("Ads are not configured in this build.", substring = true)
+        composeRule
+            .onNodeWithText("Ads are not configured in this build.", substring = true)
             .assertIsDisplayed()
 
         composeRule.onNodeWithTag("settings_ads_ok").performClick()
-        composeRule.onNodeWithText("Ads are not configured in this build.", substring = true)
+        composeRule
+            .onNodeWithText("Ads are not configured in this build.", substring = true)
             .assertDoesNotExist()
     }
 
@@ -169,7 +173,8 @@ class SettingsContentTest {
 
         composeRule.onNodeWithTag("settings_open_source_licenses_sheet").assertDoesNotExist()
 
-        composeRule.onNodeWithTag("settings_open_source_licenses")
+        composeRule
+            .onNodeWithTag("settings_open_source_licenses")
             .performScrollTo()
             .performClick()
 
@@ -180,7 +185,8 @@ class SettingsContentTest {
     fun openSourceLicensesSheet_dismissesOnSwipeDown() {
         setSettings(AppSettings())
 
-        composeRule.onNodeWithTag("settings_open_source_licenses")
+        composeRule
+            .onNodeWithTag("settings_open_source_licenses")
             .performScrollTo()
             .performClick()
         composeRule.onNodeWithTag("settings_open_source_licenses_sheet").assertIsDisplayed()
@@ -197,14 +203,17 @@ class SettingsContentTest {
         setSettings(AppSettings(), fontScale = 2f)
 
         composeRule.onNodeWithTag("settings_theme").performScrollTo().assertIsDisplayed()
-        composeRule.onNodeWithTag("settings_high_contrast_row")
+        composeRule
+            .onNodeWithTag("settings_high_contrast_row")
             .performScrollTo()
             .assertIsDisplayed()
-        composeRule.onNodeWithTag("settings_shuffle_questions_row")
+        composeRule
+            .onNodeWithTag("settings_shuffle_questions_row")
             .performScrollTo()
             .assertIsDisplayed()
         composeRule.onNodeWithTag("settings_ads_consent").performScrollTo().assertIsDisplayed()
-        composeRule.onNodeWithTag("settings_open_source_licenses")
+        composeRule
+            .onNodeWithTag("settings_open_source_licenses")
             .performScrollTo()
             .assertIsDisplayed()
     }
@@ -218,7 +227,7 @@ class SettingsContentTest {
         onShuffleOptions: (Boolean) -> Unit = {},
         onDefaultCount: (Int) -> Unit = {},
         onPassMarkPercent: (Int) -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -230,7 +239,7 @@ class SettingsContentTest {
                     onShuffleQuestions = onShuffleQuestions,
                     onShuffleOptions = onShuffleOptions,
                     onDefaultCount = onDefaultCount,
-                    onPassMarkPercent = onPassMarkPercent
+                    onPassMarkPercent = onPassMarkPercent,
                 )
             }
         }

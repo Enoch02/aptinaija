@@ -42,7 +42,7 @@ import com.enoch02.aptinaija.core.ui.components.SummaryCard
 fun RandomQuizSetupScreen(
     onBack: () -> Unit,
     onStarted: (String) -> Unit,
-    viewModel: RandomQuizSetupViewModel = hiltViewModel()
+    viewModel: RandomQuizSetupViewModel = hiltViewModel(),
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
 
@@ -54,7 +54,7 @@ fun RandomQuizSetupScreen(
         state = state,
         onBack = onBack,
         onQuestionCountSelected = viewModel::selectQuestionCount,
-        onBegin = viewModel::start
+        onBegin = viewModel::start,
     )
 }
 
@@ -63,12 +63,12 @@ internal fun RandomQuizSetupContent(
     state: RandomQuizSetupUiState,
     onBack: () -> Unit,
     onQuestionCountSelected: (Int) -> Unit,
-    onBegin: () -> Unit
+    onBegin: () -> Unit,
 ) {
     ScreenScaffold(
         title = stringResource(R.string.random_quiz),
         onBack = onBack,
-        contentWindowInsets = WindowInsets(0, 0, 0, 0)
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
     ) {
         if (state.loading) {
             LoadingState(Modifier.testTag("random_quiz_loading"))
@@ -77,52 +77,55 @@ internal fun RandomQuizSetupContent(
 
         Column(modifier = Modifier.fillMaxSize()) {
             Column(
-                modifier = Modifier
-                    .weight(1f)
-                    .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 16.dp, vertical = 8.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+                modifier =
+                    Modifier
+                        .weight(1f)
+                        .verticalScroll(rememberScrollState())
+                        .padding(horizontal = 16.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 SummaryCard(
                     title = stringResource(R.string.random_quiz_summary),
                     questionCount = state.questionCount,
                     minutes = state.minutes,
-                    description = stringResource(R.string.shuffled_summary)
+                    description = stringResource(R.string.shuffled_summary),
                 )
                 InfoCard(
                     title = stringResource(R.string.random_quiz),
-                    body = stringResource(R.string.random_quiz_mode_body)
+                    body = stringResource(R.string.random_quiz_mode_body),
                 )
                 InfoCard(
                     title = stringResource(R.string.strict_timing),
-                    body = stringResource(R.string.strict_timing_body)
+                    body = stringResource(R.string.strict_timing_body),
                 )
                 QuestionCountSelector(
                     selected = state.questionCount,
-                    onSelected = onQuestionCountSelected
+                    onSelected = onQuestionCountSelected,
                 )
                 state.error?.let { message -> ErrorBanner(message) }
             }
 
             Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .navigationBarsPadding()
-                    .padding(horizontal = 16.dp, vertical = 12.dp)
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .navigationBarsPadding()
+                        .padding(horizontal = 16.dp, vertical = 12.dp),
             ) {
                 Button(
                     onClick = onBegin,
                     enabled = !state.starting,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 48.dp)
-                        .testTag("random_quiz_begin")
+                    modifier =
+                        Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 48.dp)
+                            .testTag("random_quiz_begin"),
                 ) {
                     if (state.starting) {
                         CircularProgressIndicator(
                             modifier = Modifier.size(18.dp),
                             strokeWidth = 2.dp,
-                            color = MaterialTheme.colorScheme.onSurface
+                            color = MaterialTheme.colorScheme.onSurface,
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(stringResource(R.string.starting))
@@ -138,19 +141,21 @@ internal fun RandomQuizSetupContent(
 @Composable
 private fun ErrorBanner(message: String) {
     Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .testTag("random_quiz_error"),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .testTag("random_quiz_error"),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.errorContainer
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.errorContainer,
+            ),
     ) {
         Text(
             text = message,
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onErrorContainer,
-            modifier = Modifier.padding(16.dp)
+            modifier = Modifier.padding(16.dp),
         )
     }
 }
@@ -163,7 +168,7 @@ private fun RandomQuizSetupContentPreview() {
             state = RandomQuizSetupUiState(loading = false, questionCount = 20),
             onBack = {},
             onQuestionCountSelected = {},
-            onBegin = {}
+            onBegin = {},
         )
     }
 }

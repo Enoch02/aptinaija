@@ -17,7 +17,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class ReviewContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -96,7 +95,7 @@ class ReviewContentTest {
             onToggleWrongOnly = { wrongOnly = it },
             onPrevious = { previous = true },
             onNext = { next = true },
-            onToggleBookmark = { bookmarkedId = it }
+            onToggleBookmark = { bookmarkedId = it },
         )
 
         composeRule.onNodeWithTag("review_wrong_only").performClick()
@@ -129,7 +128,7 @@ class ReviewContentTest {
         onNext: () -> Unit = {},
         onToggleBookmark: (String) -> Unit = {},
         onBack: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -140,7 +139,7 @@ class ReviewContentTest {
                     onToggleWrongOnly = onToggleWrongOnly,
                     onPrevious = onPrevious,
                     onNext = onNext,
-                    onToggleBookmark = onToggleBookmark
+                    onToggleBookmark = onToggleBookmark,
                 )
             }
         }
@@ -148,51 +147,53 @@ class ReviewContentTest {
 
     private fun populatedState(
         answered: Boolean = true,
-        wrongOnly: Boolean = true
+        wrongOnly: Boolean = true,
     ) = ReviewUiState(
         loading = false,
         wrongOnly = wrongOnly,
-        items = listOf(
-            ReviewItemUi(
-                questionId = "q1",
-                position = 6,
-                section = "Numerical Reasoning",
-                passage = null,
-                stem = "A trader buys 40 units at ₦2,500 each and sells 30 at ₦3,200 each. " +
-                    "What is the profit on the units sold?",
-                options = listOf("₦18,000", "₦21,000", "₦26,000"),
-                selectedDisplayIndex = if (answered) 2 else null,
-                correctDisplayIndex = 1,
-                isCorrect = false,
-                explanation = "Profit counts only the 30 units sold: ₦96,000 revenue minus ₦75,000 cost.",
-                bookmarked = true
+        items =
+            listOf(
+                ReviewItemUi(
+                    questionId = "q1",
+                    position = 6,
+                    section = "Numerical Reasoning",
+                    passage = null,
+                    stem =
+                        "A trader buys 40 units at ₦2,500 each and sells 30 at ₦3,200 each. " +
+                            "What is the profit on the units sold?",
+                    options = listOf("₦18,000", "₦21,000", "₦26,000"),
+                    selectedDisplayIndex = if (answered) 2 else null,
+                    correctDisplayIndex = 1,
+                    isCorrect = false,
+                    explanation = "Profit counts only the 30 units sold: ₦96,000 revenue minus ₦75,000 cost.",
+                    bookmarked = true,
+                ),
+                ReviewItemUi(
+                    questionId = "q2",
+                    position = 7,
+                    section = "Verbal Reasoning",
+                    passage = null,
+                    stem = "Choose the correct word.",
+                    options = listOf("A", "B"),
+                    selectedDisplayIndex = 0,
+                    correctDisplayIndex = 0,
+                    isCorrect = true,
+                    explanation = "The sentence calls for a positive word.",
+                    bookmarked = false,
+                ),
+                ReviewItemUi(
+                    questionId = "q3",
+                    position = 8,
+                    section = "Logical Reasoning",
+                    passage = null,
+                    stem = "Which figure comes next?",
+                    options = listOf("Circle", "Square"),
+                    selectedDisplayIndex = 1,
+                    correctDisplayIndex = 0,
+                    isCorrect = false,
+                    explanation = "The pattern alternates shapes.",
+                    bookmarked = false,
+                ),
             ),
-            ReviewItemUi(
-                questionId = "q2",
-                position = 7,
-                section = "Verbal Reasoning",
-                passage = null,
-                stem = "Choose the correct word.",
-                options = listOf("A", "B"),
-                selectedDisplayIndex = 0,
-                correctDisplayIndex = 0,
-                isCorrect = true,
-                explanation = "The sentence calls for a positive word.",
-                bookmarked = false
-            ),
-            ReviewItemUi(
-                questionId = "q3",
-                position = 8,
-                section = "Logical Reasoning",
-                passage = null,
-                stem = "Which figure comes next?",
-                options = listOf("Circle", "Square"),
-                selectedDisplayIndex = 1,
-                correctDisplayIndex = 0,
-                isCorrect = false,
-                explanation = "The pattern alternates shapes.",
-                bookmarked = false
-            )
-        )
     )
 }

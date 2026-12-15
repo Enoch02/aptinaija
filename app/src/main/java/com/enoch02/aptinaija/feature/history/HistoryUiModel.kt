@@ -16,12 +16,12 @@ data class HistoryEntry(
     val mode: AttemptMode,
     val dateLabel: String,
     val percent: Int,
-    val trend: HistoryTrend
+    val trend: HistoryTrend,
 )
 
 data class HistoryUiState(
     val loading: Boolean = true,
-    val entries: List<HistoryEntry> = emptyList()
+    val entries: List<HistoryEntry> = emptyList(),
 )
 
 private val dateFormatter = DateTimeFormatter.ofPattern("d MMM", Locale.ENGLISH)
@@ -35,7 +35,7 @@ private val mockSuffix = Regex("(?i)(^|\\s+)mock$")
  */
 fun buildHistoryEntries(
     attempts: List<Attempt>,
-    templates: List<TestTemplate>
+    templates: List<TestTemplate>,
 ): List<HistoryEntry> {
     val templateById = templates.associateBy { it.id }
     return attempts.mapIndexed { index, attempt ->
@@ -44,28 +44,44 @@ fun buildHistoryEntries(
             id = attempt.id,
             subject = attempt.subject(templateById[attempt.templateId]),
             mode = attempt.mode,
-            dateLabel = Instant.ofEpochMilli(attempt.completedAt ?: attempt.startedAt)
-                .atZone(ZoneId.systemDefault())
-                .format(dateFormatter),
+            dateLabel =
+                Instant
+                    .ofEpochMilli(attempt.completedAt ?: attempt.startedAt)
+                    .atZone(ZoneId.systemDefault())
+                    .format(dateFormatter),
             percent = attempt.percent,
-            trend = when {
-                older == null -> HistoryTrend.NONE
-                attempt.percent > older.percent -> HistoryTrend.UP
-                attempt.percent < older.percent -> HistoryTrend.DOWN
-                else -> HistoryTrend.FLAT
-            }
+            trend =
+                when {
+                    older == null -> HistoryTrend.NONE
+                    attempt.percent > older.percent -> HistoryTrend.UP
+                    attempt.percent < older.percent -> HistoryTrend.DOWN
+                    else -> HistoryTrend.FLAT
+                },
         )
     }
 }
 
-private fun Attempt.subject(template: TestTemplate?): String = when (mode) {
-    AttemptMode.MOCK -> template?.title
-        ?.replace(mockSuffix, "")
-        ?.trim()
-        ?: company
-        ?: templateId?.replace('_', ' ')
-        ?: ""
-    AttemptMode.DRILL -> section ?: company.orEmpty()
-    AttemptMode.PRACTICE -> company ?: section.orEmpty()
-    AttemptMode.RANDOM_QUIZ -> ""
-}
+private fun Attempt.subject(template: TestTemplate?): String =
+    when (mode) {
+        AttemptMode.MOCK -> {
+            template
+                ?.title
+                ?.replace(mockSuffix, "")
+                ?.trim()
+                ?: company
+                ?: templateId?.replace('_', ' ')
+                ?: ""
+        }
+
+        AttemptMode.DRILL -> {
+            section ?: company.orEmpty()
+        }
+
+        AttemptMode.PRACTICE -> {
+            company ?: section.orEmpty()
+        }
+
+        AttemptMode.RANDOM_QUIZ -> {
+            ""
+        }
+    }

@@ -63,7 +63,7 @@ import com.enoch02.aptinaija.domain.model.TestTemplate
 fun TestSetupScreen(
     onBack: () -> Unit,
     onStarted: (String) -> Unit,
-    viewModel: TestSetupViewModel = hiltViewModel()
+    viewModel: TestSetupViewModel = hiltViewModel(),
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
 
@@ -78,7 +78,7 @@ fun TestSetupScreen(
         onSectionSelected = viewModel::selectSection,
         onTemplateSelected = viewModel::selectTemplate,
         onQuestionCountSelected = viewModel::selectQuestionCount,
-        onBegin = viewModel::start
+        onBegin = viewModel::start,
     )
 }
 
@@ -91,12 +91,12 @@ internal fun TestSetupContent(
     onSectionSelected: (String) -> Unit,
     onTemplateSelected: (String) -> Unit,
     onQuestionCountSelected: (Int) -> Unit,
-    onBegin: () -> Unit
+    onBegin: () -> Unit,
 ) {
     ScreenScaffold(
         title = state.companyName.ifBlank { stringResource(R.string.test_setup) },
         onBack = onBack,
-        contentWindowInsets = WindowInsets(0, 0, 0, 0)
+        contentWindowInsets = WindowInsets(0, 0, 0, 0),
     ) {
         if (state.loading) {
             LoadingState(Modifier.testTag("setup_loading"))
@@ -105,35 +105,44 @@ internal fun TestSetupContent(
 
         Column(modifier = Modifier.fillMaxSize()) {
             Column(
-                modifier = Modifier
-                    .weight(1f)
-                    .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 16.dp, vertical = 8.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+                modifier =
+                    Modifier
+                        .weight(1f)
+                        .verticalScroll(rememberScrollState())
+                        .padding(horizontal = 16.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 ModeSelector(
                     selected = state.mode,
-                    onSelected = onModeSelected
+                    onSelected = onModeSelected,
                 )
 
                 when (state.mode) {
-                    AttemptMode.PRACTICE -> PracticeSetup(
-                        state = state,
-                        onQuestionCountSelected = onQuestionCountSelected
-                    )
+                    AttemptMode.PRACTICE -> {
+                        PracticeSetup(
+                            state = state,
+                            onQuestionCountSelected = onQuestionCountSelected,
+                        )
+                    }
 
-                    AttemptMode.DRILL -> DrillSetup(
-                        state = state,
-                        onSectionSelected = onSectionSelected,
-                        onQuestionCountSelected = onQuestionCountSelected
-                    )
+                    AttemptMode.DRILL -> {
+                        DrillSetup(
+                            state = state,
+                            onSectionSelected = onSectionSelected,
+                            onQuestionCountSelected = onQuestionCountSelected,
+                        )
+                    }
 
-                    AttemptMode.MOCK -> MockSetup(
-                        state = state,
-                        onTemplateSelected = onTemplateSelected
-                    )
+                    AttemptMode.MOCK -> {
+                        MockSetup(
+                            state = state,
+                            onTemplateSelected = onTemplateSelected,
+                        )
+                    }
 
-                    AttemptMode.RANDOM_QUIZ -> Unit
+                    AttemptMode.RANDOM_QUIZ -> {
+                        Unit
+                    }
                 }
 
                 state.error?.let { message ->
@@ -142,24 +151,26 @@ internal fun TestSetupContent(
             }
 
             Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .navigationBarsPadding()
-                    .padding(horizontal = 16.dp, vertical = 12.dp)
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .navigationBarsPadding()
+                        .padding(horizontal = 16.dp, vertical = 12.dp),
             ) {
                 Button(
                     onClick = onBegin,
                     enabled = state.canBegin,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 48.dp)
-                        .testTag("setup_begin")
+                    modifier =
+                        Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 48.dp)
+                            .testTag("setup_begin"),
                 ) {
                     if (state.starting) {
                         CircularProgressIndicator(
                             modifier = Modifier.size(18.dp),
                             strokeWidth = 2.dp,
-                            color = MaterialTheme.colorScheme.onSurface
+                            color = MaterialTheme.colorScheme.onSurface,
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(stringResource(R.string.starting))
@@ -170,7 +181,7 @@ internal fun TestSetupContent(
                                 AttemptMode.DRILL -> stringResource(R.string.begin_drill)
                                 AttemptMode.MOCK -> stringResource(R.string.begin)
                                 AttemptMode.RANDOM_QUIZ -> stringResource(R.string.begin)
-                            }
+                            },
                         )
                     }
                 }
@@ -183,7 +194,7 @@ internal fun TestSetupContent(
 @Composable
 private fun ModeSelector(
     selected: AttemptMode,
-    onSelected: (AttemptMode) -> Unit
+    onSelected: (AttemptMode) -> Unit,
 ) {
     val modes = AttemptMode.entries.filter { it != AttemptMode.RANDOM_QUIZ }
     SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
@@ -194,19 +205,21 @@ private fun ModeSelector(
                 shape = SegmentedButtonDefaults.itemShape(index = index, count = modes.size),
                 label = {
                     Text(
-                        text = when (mode) {
-                            AttemptMode.PRACTICE -> stringResource(R.string.mode_practice)
-                            AttemptMode.DRILL -> stringResource(R.string.mode_drill)
-                            AttemptMode.MOCK -> stringResource(R.string.mock)
-                            AttemptMode.RANDOM_QUIZ -> stringResource(R.string.mode_random_quiz)
-                        },
+                        text =
+                            when (mode) {
+                                AttemptMode.PRACTICE -> stringResource(R.string.mode_practice)
+                                AttemptMode.DRILL -> stringResource(R.string.mode_drill)
+                                AttemptMode.MOCK -> stringResource(R.string.mock)
+                                AttemptMode.RANDOM_QUIZ -> stringResource(R.string.mode_random_quiz)
+                            },
                         maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        overflow = TextOverflow.Ellipsis,
                     )
                 },
-                modifier = Modifier
-                    .weight(1f)
-                    .testTag("setup_mode_${mode.name.lowercase()}")
+                modifier =
+                    Modifier
+                        .weight(1f)
+                        .testTag("setup_mode_${mode.name.lowercase()}"),
             )
         }
     }
@@ -215,7 +228,7 @@ private fun ModeSelector(
 @Composable
 private fun PracticeSetup(
     state: TestSetupUiState,
-    onQuestionCountSelected: (Int) -> Unit
+    onQuestionCountSelected: (Int) -> Unit,
 ) {
     if (state.sections.isEmpty()) {
         EmptyCard(stringResource(R.string.no_sections_available))
@@ -225,15 +238,15 @@ private fun PracticeSetup(
         title = stringResource(R.string.practice_summary, state.companyName),
         questionCount = state.questionCount,
         minutes = null,
-        description = sectionsDescription(state.sections.map { it.section })
+        description = sectionsDescription(state.sections.map { it.section }),
     )
     InfoCard(
         title = stringResource(R.string.practice_mode),
-        body = stringResource(R.string.practice_mode_body)
+        body = stringResource(R.string.practice_mode_body),
     )
     QuestionCountSelector(
         selected = state.questionCount,
-        onSelected = onQuestionCountSelected
+        onSelected = onQuestionCountSelected,
     )
 }
 
@@ -241,12 +254,12 @@ private fun PracticeSetup(
 private fun DrillSetup(
     state: TestSetupUiState,
     onSectionSelected: (String) -> Unit,
-    onQuestionCountSelected: (Int) -> Unit
+    onQuestionCountSelected: (Int) -> Unit,
 ) {
     Text(
         text = stringResource(R.string.choose_a_section),
         style = MaterialTheme.typography.titleMedium,
-        modifier = Modifier.padding(top = 4.dp)
+        modifier = Modifier.padding(top = 4.dp),
     )
     if (state.sections.isEmpty()) {
         EmptyCard(stringResource(R.string.no_sections_available))
@@ -257,25 +270,25 @@ private fun DrillSetup(
             label = section.section,
             selected = state.selectedSection == section.section,
             onClick = { onSectionSelected(section.section) },
-            testTag = "setup_section_${section.section}"
+            testTag = "setup_section_${section.section}",
         )
     }
     QuestionCountSelector(
         selected = state.questionCount,
-        onSelected = onQuestionCountSelected
+        onSelected = onQuestionCountSelected,
     )
 }
 
 @Composable
 private fun MockSetup(
     state: TestSetupUiState,
-    onTemplateSelected: (String) -> Unit
+    onTemplateSelected: (String) -> Unit,
 ) {
     if (state.templates.size > 1) {
         Text(
             text = stringResource(R.string.choose_a_mock),
             style = MaterialTheme.typography.titleMedium,
-            modifier = Modifier.padding(top = 4.dp)
+            modifier = Modifier.padding(top = 4.dp),
         )
         state.templates.forEach { template ->
             SelectableRow(
@@ -283,7 +296,7 @@ private fun MockSetup(
                 supporting = template.provider,
                 selected = state.selectedTemplateId == template.id,
                 onClick = { onTemplateSelected(template.id) },
-                testTag = "setup_template_${template.id}"
+                testTag = "setup_template_${template.id}",
             )
         }
     }
@@ -294,21 +307,22 @@ private fun MockSetup(
         return
     }
     SummaryCard(
-        title = stringResource(
-            R.string.mock_summary,
-            template.company.ifBlank { state.companyName }
-        ),
+        title =
+            stringResource(
+                R.string.mock_summary,
+                template.company.ifBlank { state.companyName },
+            ),
         questionCount = state.mockQuestionCount,
         minutes = state.mockMinutes,
-        description = sectionsDescription(template.sections.map { it.section })
+        description = sectionsDescription(template.sections.map { it.section }),
     )
     InfoCard(
         title = stringResource(R.string.strict_timing),
-        body = stringResource(R.string.strict_timing_body)
+        body = stringResource(R.string.strict_timing_body),
     )
     InfoCard(
         title = stringResource(R.string.what_to_expect),
-        body = stringResource(R.string.what_to_expect_body)
+        body = stringResource(R.string.what_to_expect_body),
     )
 }
 
@@ -318,39 +332,42 @@ private fun SelectableRow(
     selected: Boolean,
     onClick: () -> Unit,
     testTag: String,
-    supporting: String? = null
+    supporting: String? = null,
 ) {
     val shape = MaterialTheme.shapes.medium
-    val container = if (selected) {
-        MaterialTheme.colorScheme.primaryContainer
-    } else {
-        MaterialTheme.colorScheme.surfaceContainer
-    }
-    val content = if (selected) {
-        MaterialTheme.colorScheme.onPrimaryContainer
-    } else {
-        MaterialTheme.colorScheme.onSurface
-    }
+    val container =
+        if (selected) {
+            MaterialTheme.colorScheme.primaryContainer
+        } else {
+            MaterialTheme.colorScheme.surfaceContainer
+        }
+    val content =
+        if (selected) {
+            MaterialTheme.colorScheme.onPrimaryContainer
+        } else {
+            MaterialTheme.colorScheme.onSurface
+        }
 
     Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clip(shape)
-            .selectable(
-                selected = selected,
-                role = Role.RadioButton,
-                onClick = onClick
-            )
-            .testTag(testTag),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .clip(shape)
+                .selectable(
+                    selected = selected,
+                    role = Role.RadioButton,
+                    onClick = onClick,
+                ).testTag(testTag),
         shape = shape,
-        colors = CardDefaults.cardColors(containerColor = container)
+        colors = CardDefaults.cardColors(containerColor = container),
     ) {
         Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .heightIn(min = 56.dp)
-                .padding(horizontal = 16.dp, vertical = 8.dp),
-            verticalAlignment = Alignment.CenterVertically
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 56.dp)
+                    .padding(horizontal = 16.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
         ) {
             SelectionCircle(selected = selected)
             Spacer(modifier = Modifier.width(12.dp))
@@ -358,13 +375,13 @@ private fun SelectableRow(
                 Text(
                     text = label,
                     style = MaterialTheme.typography.bodyLarge,
-                    color = content
+                    color = content,
                 )
                 if (supporting != null) {
                     Text(
                         text = supporting,
                         style = MaterialTheme.typography.bodySmall,
-                        color = content.copy(alpha = 0.8f)
+                        color = content.copy(alpha = 0.8f),
                     )
                 }
             }
@@ -375,28 +392,29 @@ private fun SelectableRow(
 @Composable
 private fun SelectionCircle(selected: Boolean) {
     Box(
-        modifier = Modifier
-            .size(24.dp)
-            .clip(CircleShape)
-            .then(
-                if (selected) {
-                    Modifier.background(MaterialTheme.colorScheme.primary)
-                } else {
-                    Modifier.border(
-                        width = 1.dp,
-                        color = MaterialTheme.colorScheme.outline,
-                        shape = CircleShape
-                    )
-                }
-            ),
-        contentAlignment = Alignment.Center
+        modifier =
+            Modifier
+                .size(24.dp)
+                .clip(CircleShape)
+                .then(
+                    if (selected) {
+                        Modifier.background(MaterialTheme.colorScheme.primary)
+                    } else {
+                        Modifier.border(
+                            width = 1.dp,
+                            color = MaterialTheme.colorScheme.outline,
+                            shape = CircleShape,
+                        )
+                    },
+                ),
+        contentAlignment = Alignment.Center,
     ) {
         if (selected) {
             Icon(
                 imageVector = Icons.Default.Check,
                 contentDescription = null,
                 tint = MaterialTheme.colorScheme.onPrimary,
-                modifier = Modifier.size(16.dp)
+                modifier = Modifier.size(16.dp),
             )
         }
     }
@@ -407,15 +425,16 @@ private fun EmptyCard(message: String) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceContainer,
+            ),
     ) {
         Text(
             text = message,
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(16.dp)
+            modifier = Modifier.padding(16.dp),
         )
     }
 }
@@ -423,19 +442,21 @@ private fun EmptyCard(message: String) {
 @Composable
 private fun ErrorBanner(message: String) {
     Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .testTag("setup_error"),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .testTag("setup_error"),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.errorContainer
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.errorContainer,
+            ),
     ) {
         Text(
             text = message,
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onErrorContainer,
-            modifier = Modifier.padding(16.dp)
+            modifier = Modifier.padding(16.dp),
         )
     }
 }
@@ -445,7 +466,7 @@ private fun sectionsDescription(sections: List<String>): String {
     if (sections.isEmpty()) return stringResource(R.string.shuffled_summary)
     return stringResource(
         R.string.sections_shuffled,
-        sections.joinToString(", ")
+        sections.joinToString(", "),
     )
 }
 
@@ -454,44 +475,48 @@ private fun sectionsDescription(sections: List<String>): String {
 private fun TestSetupContentPreview() {
     AptiNaijaTheme {
         TestSetupContent(
-            state = TestSetupUiState(
-                loading = false,
-                mode = AttemptMode.MOCK,
-                companyId = "SEP",
-                companyName = "Seplat Energy",
-                sections = listOf(
-                    SectionSummary("Numerical Reasoning", 20),
-                    SectionSummary("Verbal Reasoning", 20),
-                    SectionSummary("Logical Reasoning", 10),
-                    SectionSummary("Engineering/Technical", 50)
+            state =
+                TestSetupUiState(
+                    loading = false,
+                    mode = AttemptMode.MOCK,
+                    companyId = "SEP",
+                    companyName = "Seplat Energy",
+                    sections =
+                        listOf(
+                            SectionSummary("Numerical Reasoning", 20),
+                            SectionSummary("Verbal Reasoning", 20),
+                            SectionSummary("Logical Reasoning", 10),
+                            SectionSummary("Engineering/Technical", 50),
+                        ),
+                    templates =
+                        listOf(
+                            TestTemplate(
+                                id = "SEPLAT_TECH_TRAINEE",
+                                title = "Seplat Technical Trainee Mock",
+                                companyId = "SEP",
+                                company = "Seplat Energy",
+                                provider = "HCP (Human Capital Partners)",
+                                sourceUrl = null,
+                                defaults = TestDefaults(),
+                                sections =
+                                    listOf(
+                                        TemplateSection("Numerical Reasoning", 20, 20),
+                                        TemplateSection("Verbal Reasoning", 20, 18),
+                                        TemplateSection("Logical Reasoning", 10, 12),
+                                        TemplateSection("Engineering/Technical", 50, 30),
+                                    ),
+                            ),
+                        ),
+                    selectedTemplateId = "SEPLAT_TECH_TRAINEE",
+                    selectedSection = "Numerical Reasoning",
+                    questionCount = 20,
                 ),
-                templates = listOf(
-                    TestTemplate(
-                        id = "SEPLAT_TECH_TRAINEE",
-                        title = "Seplat Technical Trainee Mock",
-                        companyId = "SEP",
-                        company = "Seplat Energy",
-                        provider = "HCP (Human Capital Partners)",
-                        sourceUrl = null,
-                        defaults = TestDefaults(),
-                        sections = listOf(
-                            TemplateSection("Numerical Reasoning", 20, 20),
-                            TemplateSection("Verbal Reasoning", 20, 18),
-                            TemplateSection("Logical Reasoning", 10, 12),
-                            TemplateSection("Engineering/Technical", 50, 30)
-                        )
-                    )
-                ),
-                selectedTemplateId = "SEPLAT_TECH_TRAINEE",
-                selectedSection = "Numerical Reasoning",
-                questionCount = 20
-            ),
             onBack = {},
             onModeSelected = {},
             onSectionSelected = {},
             onTemplateSelected = {},
             onQuestionCountSelected = {},
-            onBegin = {}
+            onBegin = {},
         )
     }
 }

@@ -26,16 +26,21 @@ import com.enoch02.aptinaija.data.local.entity.WrongQuestionEntity
         AttemptQuestionEntity::class,
         BookmarkEntity::class,
         WrongQuestionEntity::class,
-        PackMetadataEntity::class
+        PackMetadataEntity::class,
     ],
     version = 2,
-    exportSchema = true
+    exportSchema = true,
 )
 abstract class AptiNaijaDatabase : RoomDatabase() {
     abstract fun questionDao(): QuestionDao
+
     abstract fun testTemplateDao(): TestTemplateDao
+
     abstract fun attemptDao(): AttemptDao
+
     abstract fun bookmarkDao(): BookmarkDao
+
     abstract fun wrongQuestionDao(): WrongQuestionDao
+
     abstract fun packMetadataDao(): PackMetadataDao
 }

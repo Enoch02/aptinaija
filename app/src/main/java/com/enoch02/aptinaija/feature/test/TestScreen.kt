@@ -80,16 +80,16 @@ import com.enoch02.aptinaija.core.designsystem.AptiNaijaTheme
 import com.enoch02.aptinaija.core.ui.components.AnswerDeltaRow
 import com.enoch02.aptinaija.core.ui.components.AnswerReveal
 import com.enoch02.aptinaija.core.ui.components.LoadingState
+import com.enoch02.aptinaija.core.ui.components.MessageState
 import com.enoch02.aptinaija.core.ui.components.QuestionCard
 import com.enoch02.aptinaija.core.ui.components.QuestionOption
-import com.enoch02.aptinaija.core.ui.components.MessageState
 import com.enoch02.aptinaija.domain.model.AttemptMode
 
 @Composable
 fun TestScreen(
     onBack: () -> Unit,
     onFinished: (String) -> Unit,
-    viewModel: TestViewModel = hiltViewModel()
+    viewModel: TestViewModel = hiltViewModel(),
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     var showExitDialog by rememberSaveable { mutableStateOf(false) }
@@ -98,10 +98,11 @@ fun TestScreen(
         state.finishedAttemptId?.let(onFinished)
     }
 
-    val running = !state.loading &&
-        state.error == null &&
-        state.questions.isNotEmpty() &&
-        state.finishedAttemptId == null
+    val running =
+        !state.loading &&
+            state.error == null &&
+            state.questions.isNotEmpty() &&
+            state.finishedAttemptId == null
 
     // Navigation flow §7: back during a test opens the exit dialog.
     BackHandler(enabled = running) { showExitDialog = true }
@@ -112,7 +113,7 @@ fun TestScreen(
         onSelectOption = viewModel::selectOption,
         onPrevious = viewModel::previous,
         onNext = viewModel::next,
-        onToggleBookmark = viewModel::toggleBookmark
+        onToggleBookmark = viewModel::toggleBookmark,
     )
 
     if (showExitDialog) {
@@ -121,7 +122,7 @@ fun TestScreen(
             onSubmitAndExit = {
                 showExitDialog = false
                 viewModel.finish()
-            }
+            },
         )
     }
 }
@@ -133,49 +134,55 @@ internal fun TestContent(
     onSelectOption: (Int) -> Unit,
     onPrevious: () -> Unit,
     onNext: () -> Unit,
-    onToggleBookmark: () -> Unit
+    onToggleBookmark: () -> Unit,
 ) {
     val error = state.error
 
     Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .windowInsetsPadding(WindowInsets.statusBars.only(WindowInsetsSides.Top))
-            .semantics { paneTitle = state.title }
+        modifier =
+            Modifier
+                .fillMaxSize()
+                .windowInsetsPadding(WindowInsets.statusBars.only(WindowInsetsSides.Top))
+                .semantics { paneTitle = state.title },
     ) {
         TestTopBar(
             state = state,
             onClose = onClose,
-            onToggleBookmark = onToggleBookmark
+            onToggleBookmark = onToggleBookmark,
         )
 
         when {
-            state.loading -> LoadingState(
-                Modifier
-                    .weight(1f)
-                    .testTag("test_loading")
-            )
+            state.loading -> {
+                LoadingState(
+                    Modifier
+                        .weight(1f)
+                        .testTag("test_loading"),
+                )
+            }
 
-            error != null -> MessageState(
-                error,
-                Modifier
-                    .weight(1f)
-                    .testTag("test_error")
-            )
+            error != null -> {
+                MessageState(
+                    error,
+                    Modifier
+                        .weight(1f)
+                        .testTag("test_error"),
+                )
+            }
 
             else -> {
                 LinearProgressIndicator(
                     progress = { state.progress },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 16.dp)
-                        .height(4.dp)
-                        .testTag("test_progress"),
+                    modifier =
+                        Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp)
+                            .height(4.dp)
+                            .testTag("test_progress"),
                     color = MaterialTheme.colorScheme.primary,
                     trackColor = MaterialTheme.colorScheme.surfaceContainerHighest,
                     strokeCap = StrokeCap.Round,
                     gapSize = 0.dp,
-                    drawStopIndicator = {}
+                    drawStopIndicator = {},
                 )
 
                 val question = state.current
@@ -184,20 +191,20 @@ internal fun TestContent(
                         stringResource(R.string.attempt_empty),
                         Modifier
                             .weight(1f)
-                            .testTag("test_error")
+                            .testTag("test_error"),
                     )
                 } else {
                     QuestionBody(
                         state = state,
                         question = question,
                         onSelectOption = onSelectOption,
-                        modifier = Modifier.weight(1f)
+                        modifier = Modifier.weight(1f),
                     )
                     TestBottomBar(
                         isLast = state.isLast,
                         isAtStart = state.currentIndex == 0,
                         onPrevious = onPrevious,
-                        onNext = onNext
+                        onNext = onNext,
                     )
                 }
             }
@@ -209,19 +216,20 @@ internal fun TestContent(
 private fun TestTopBar(
     state: TestUiState,
     onClose: () -> Unit,
-    onToggleBookmark: () -> Unit
+    onToggleBookmark: () -> Unit,
 ) {
     Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .height(64.dp)
-            .padding(horizontal = 8.dp),
-        verticalAlignment = Alignment.CenterVertically
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .height(64.dp)
+                .padding(horizontal = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
         IconButton(onClick = onClose, modifier = Modifier.testTag("test_close")) {
             Icon(
                 imageVector = Icons.Filled.Close,
-                contentDescription = stringResource(R.string.close_test)
+                contentDescription = stringResource(R.string.close_test),
             )
         }
 
@@ -233,19 +241,20 @@ private fun TestTopBar(
                 remainingSeconds = remaining,
                 level = state.timerLevel ?: TimerLevel.NORMAL,
                 milestone = state.timerMilestone,
-                modifier = Modifier.testTag("test_timer")
+                modifier = Modifier.testTag("test_timer"),
             )
         } else {
             Text(
-                text = when (state.mode) {
-                    AttemptMode.PRACTICE -> stringResource(R.string.practice_untimed)
-                    AttemptMode.DRILL -> stringResource(R.string.drill_untimed)
-                    AttemptMode.MOCK -> stringResource(R.string.mock_untimed)
-                    AttemptMode.RANDOM_QUIZ -> stringResource(R.string.random_quiz_untimed)
-                },
+                text =
+                    when (state.mode) {
+                        AttemptMode.PRACTICE -> stringResource(R.string.practice_untimed)
+                        AttemptMode.DRILL -> stringResource(R.string.drill_untimed)
+                        AttemptMode.MOCK -> stringResource(R.string.mock_untimed)
+                        AttemptMode.RANDOM_QUIZ -> stringResource(R.string.random_quiz_untimed)
+                    },
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.testTag("test_mode_label")
+                modifier = Modifier.testTag("test_mode_label"),
             )
         }
 
@@ -253,19 +262,22 @@ private fun TestTopBar(
 
         IconButton(onClick = onToggleBookmark, modifier = Modifier.testTag("test_bookmark")) {
             Icon(
-                imageVector = if (state.isBookmarked) {
-                    Icons.Filled.Bookmark
-                } else {
-                    Icons.Outlined.BookmarkBorder
-                },
-                contentDescription = stringResource(
-                    if (state.isBookmarked) R.string.remove_bookmark else R.string.bookmark_question
-                ),
-                tint = if (state.isBookmarked) {
-                    MaterialTheme.colorScheme.primary
-                } else {
-                    MaterialTheme.colorScheme.onSurface
-                }
+                imageVector =
+                    if (state.isBookmarked) {
+                        Icons.Filled.Bookmark
+                    } else {
+                        Icons.Outlined.BookmarkBorder
+                    },
+                contentDescription =
+                    stringResource(
+                        if (state.isBookmarked) R.string.remove_bookmark else R.string.bookmark_question,
+                    ),
+                tint =
+                    if (state.isBookmarked) {
+                        MaterialTheme.colorScheme.primary
+                    } else {
+                        MaterialTheme.colorScheme.onSurface
+                    },
             )
         }
     }
@@ -280,19 +292,21 @@ internal fun TimerPill(
     remainingSeconds: Long,
     level: TimerLevel,
     milestone: TimerMilestone?,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
     val colors = MaterialTheme.colorScheme
     val critical = level == TimerLevel.CRITICAL
-    val border = if (level == TimerLevel.WARNING) {
-        BorderStroke(1.5.dp, colors.primary)
-    } else {
-        null
-    }
-    val style = MaterialTheme.typography.labelLarge.copy(
-        fontWeight = if (level == TimerLevel.WARNING) FontWeight.Bold else FontWeight.Medium,
-        fontFeatureSettings = "tnum"
-    )
+    val border =
+        if (level == TimerLevel.WARNING) {
+            BorderStroke(1.5.dp, colors.primary)
+        } else {
+            null
+        }
+    val style =
+        MaterialTheme.typography.labelLarge.copy(
+            fontWeight = if (level == TimerLevel.WARNING) FontWeight.Bold else FontWeight.Medium,
+            fontFeatureSettings = "tnum",
+        )
     val pulseAlpha = rememberPulseAlpha(enabled = critical)
 
     Box(modifier = modifier) {
@@ -301,17 +315,17 @@ internal fun TimerPill(
             color = if (critical) colors.errorContainer else colors.primaryContainer,
             contentColor = if (critical) colors.onErrorContainer else colors.onPrimaryContainer,
             border = border,
-            modifier = Modifier.alpha(pulseAlpha)
+            modifier = Modifier.alpha(pulseAlpha),
         ) {
             Row(
                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(6.dp)
+                horizontalArrangement = Arrangement.spacedBy(6.dp),
             ) {
                 Icon(
                     imageVector = Icons.Outlined.Update,
                     contentDescription = null,
-                    modifier = Modifier.size(16.dp)
+                    modifier = Modifier.size(16.dp),
                 )
                 Text(text = formatClock(remainingSeconds), style = style)
             }
@@ -319,17 +333,19 @@ internal fun TimerPill(
 
         // FR-06 / NFR-08: TalkBack hears only the 20% and 10% warnings, never the seconds.
         Text(
-            text = when (milestone) {
-                TimerMilestone.TWENTY_PERCENT -> stringResource(R.string.timer_warning_20)
-                TimerMilestone.TEN_PERCENT -> stringResource(R.string.timer_warning_10)
-                null -> " "
-            },
+            text =
+                when (milestone) {
+                    TimerMilestone.TWENTY_PERCENT -> stringResource(R.string.timer_warning_20)
+                    TimerMilestone.TEN_PERCENT -> stringResource(R.string.timer_warning_10)
+                    null -> " "
+                },
             fontSize = 1.sp,
             maxLines = 1,
-            modifier = Modifier
-                .align(Alignment.TopStart)
-                .size(1.dp)
-                .semantics { liveRegion = LiveRegionMode.Polite }
+            modifier =
+                Modifier
+                    .align(Alignment.TopStart)
+                    .size(1.dp)
+                    .semantics { liveRegion = LiveRegionMode.Polite },
         )
     }
 }
@@ -337,24 +353,26 @@ internal fun TimerPill(
 @Composable
 private fun rememberPulseAlpha(enabled: Boolean): Float {
     val context = LocalContext.current
-    val animationsEnabled = remember(context) {
-        Settings.Global.getFloat(
-            context.contentResolver,
-            Settings.Global.ANIMATOR_DURATION_SCALE,
-            1f
-        ) != 0f
-    }
+    val animationsEnabled =
+        remember(context) {
+            Settings.Global.getFloat(
+                context.contentResolver,
+                Settings.Global.ANIMATOR_DURATION_SCALE,
+                1f,
+            ) != 0f
+        }
     if (!enabled || !animationsEnabled) return 1f
 
     val transition = rememberInfiniteTransition(label = "timer_pulse")
     val alpha by transition.animateFloat(
         initialValue = 1f,
         targetValue = 0.35f,
-        animationSpec = infiniteRepeatable(
-            animation = tween(durationMillis = 750, easing = LinearEasing),
-            repeatMode = RepeatMode.Reverse
-        ),
-        label = "timer_pulse"
+        animationSpec =
+            infiniteRepeatable(
+                animation = tween(durationMillis = 750, easing = LinearEasing),
+                repeatMode = RepeatMode.Reverse,
+            ),
+        label = "timer_pulse",
     )
     return alpha
 }
@@ -364,54 +382,59 @@ private fun QuestionBody(
     state: TestUiState,
     question: TestQuestionUi,
     onSelectOption: (Int) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
     QuestionCard(
-        meta = stringResource(
-            R.string.question_meta,
-            question.position + 1,
-            state.total,
-            question.section
-        ),
+        meta =
+            stringResource(
+                R.string.question_meta,
+                question.position + 1,
+                state.total,
+                question.section,
+            ),
         passage = question.passage,
         stem = question.stem,
-        options = question.options.mapIndexed { index, option ->
-            val selected = option.originalIndex == question.selectedOriginal
-            val reveal = when {
-                !state.revealFeedback -> null
-                option.originalIndex == question.correctOriginal -> AnswerReveal.CORRECT
-                selected -> AnswerReveal.WRONG
-                else -> null
-            }
-            QuestionOption(
-                letter = ('A' + index).toString(),
-                text = option.text,
-                value = option.originalIndex,
-                selected = selected,
-                reveal = reveal
-            )
-        },
+        options =
+            question.options.mapIndexed { index, option ->
+                val selected = option.originalIndex == question.selectedOriginal
+                val reveal =
+                    when {
+                        !state.revealFeedback -> null
+                        option.originalIndex == question.correctOriginal -> AnswerReveal.CORRECT
+                        selected -> AnswerReveal.WRONG
+                        else -> null
+                    }
+                QuestionOption(
+                    letter = ('A' + index).toString(),
+                    text = option.text,
+                    value = option.originalIndex,
+                    selected = selected,
+                    reveal = reveal,
+                )
+            },
         onSelectOption = onSelectOption,
         interactive = state.canChangeAnswer,
-        modifier = modifier
-            .verticalScroll(rememberScrollState())
-            .testTag("test_content")
-            .padding(horizontal = 16.dp)
-            .padding(top = 16.dp, bottom = 12.dp),
-        footer = if (state.revealFeedback) {
-            {
-                AnswerDeltaRow(
-                    selectedLetter = optionLetter(question, question.selectedOriginal),
-                    correctLetter = optionLetter(question, question.correctOriginal),
-                    answeredCorrectly = question.selectedOriginal == question.correctOriginal,
-                    explanation = question.explanation,
-                    testTag = "test_feedback",
-                    lineTestTag = "test_feedback_line"
-                )
-            }
-        } else {
-            null
-        }
+        modifier =
+            modifier
+                .verticalScroll(rememberScrollState())
+                .testTag("test_content")
+                .padding(horizontal = 16.dp)
+                .padding(top = 16.dp, bottom = 12.dp),
+        footer =
+            if (state.revealFeedback) {
+                {
+                    AnswerDeltaRow(
+                        selectedLetter = optionLetter(question, question.selectedOriginal),
+                        correctLetter = optionLetter(question, question.correctOriginal),
+                        answeredCorrectly = question.selectedOriginal == question.correctOriginal,
+                        explanation = question.explanation,
+                        testTag = "test_feedback",
+                        lineTestTag = "test_feedback_line",
+                    )
+                }
+            } else {
+                null
+            },
     )
 }
 
@@ -420,32 +443,35 @@ private fun TestBottomBar(
     isLast: Boolean,
     isAtStart: Boolean,
     onPrevious: () -> Unit,
-    onNext: () -> Unit
+    onNext: () -> Unit,
 ) {
     Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .navigationBarsPadding()
-            .padding(horizontal = 16.dp, vertical = 12.dp),
-        horizontalArrangement = Arrangement.spacedBy(12.dp)
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .navigationBarsPadding()
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         OutlinedButton(
             onClick = onPrevious,
             enabled = !isAtStart,
-            modifier = Modifier
-                .weight(1f)
-                .heightIn(min = 48.dp)
-                .testTag("test_previous")
+            modifier =
+                Modifier
+                    .weight(1f)
+                    .heightIn(min = 48.dp)
+                    .testTag("test_previous"),
         ) {
             Text(stringResource(R.string.previous))
         }
 
         Button(
             onClick = onNext,
-            modifier = Modifier
-                .weight(1f)
-                .heightIn(min = 48.dp)
-                .testTag(if (isLast) "test_submit" else "test_next")
+            modifier =
+                Modifier
+                    .weight(1f)
+                    .heightIn(min = 48.dp)
+                    .testTag(if (isLast) "test_submit" else "test_next"),
         ) {
             Text(stringResource(if (isLast) R.string.submit else R.string.next))
         }
@@ -455,7 +481,7 @@ private fun TestBottomBar(
 @Composable
 internal fun ExitTestDialog(
     onKeepGoing: () -> Unit,
-    onSubmitAndExit: () -> Unit
+    onSubmitAndExit: () -> Unit,
 ) {
     AlertDialog(
         onDismissRequest = onKeepGoing,
@@ -463,13 +489,13 @@ internal fun ExitTestDialog(
         title = {
             Text(
                 text = stringResource(R.string.exit_test_title),
-                style = MaterialTheme.typography.titleLarge
+                style = MaterialTheme.typography.titleLarge,
             )
         },
         text = {
             Text(
                 text = stringResource(R.string.exit_test_body),
-                style = MaterialTheme.typography.bodyLarge
+                style = MaterialTheme.typography.bodyLarge,
             )
         },
         dismissButton = {
@@ -480,15 +506,18 @@ internal fun ExitTestDialog(
         confirmButton = {
             Button(
                 onClick = onSubmitAndExit,
-                modifier = Modifier.testTag("test_exit_submit")
+                modifier = Modifier.testTag("test_exit_submit"),
             ) {
                 Text(stringResource(R.string.submit_and_exit))
             }
-        }
+        },
     )
 }
 
-private fun optionLetter(question: TestQuestionUi, originalIndex: Int?): String {
+private fun optionLetter(
+    question: TestQuestionUi,
+    originalIndex: Int?,
+): String {
     val index = question.options.indexOfFirst { it.originalIndex == originalIndex }
     return if (index >= 0) ('A' + index).toString() else "?"
 }
@@ -499,67 +528,73 @@ private fun formatClock(totalSeconds: Long): String {
     return "$minutes:$seconds"
 }
 
-private fun sampleQuestions(selectedOriginal: Int? = null): List<TestQuestionUi> = listOf(
-    TestQuestionUi(
-        questionId = "q1",
-        position = 0,
-        section = "Numerical Reasoning",
-        passage = null,
-        stem = "A trader buys 40 units at ₦2,500 each and sells 30 of them at ₦3,200 each. " +
-            "What is the profit on the units sold?",
-        options = listOf(
-            TestOptionUi(originalIndex = 0, text = "₦18,000"),
-            TestOptionUi(originalIndex = 1, text = "₦21,000"),
-            TestOptionUi(originalIndex = 2, text = "₦26,000"),
-            TestOptionUi(originalIndex = 3, text = "₦96,000")
+private fun sampleQuestions(selectedOriginal: Int? = null): List<TestQuestionUi> =
+    listOf(
+        TestQuestionUi(
+            questionId = "q1",
+            position = 0,
+            section = "Numerical Reasoning",
+            passage = null,
+            stem =
+                "A trader buys 40 units at ₦2,500 each and sells 30 of them at ₦3,200 each. " +
+                    "What is the profit on the units sold?",
+            options =
+                listOf(
+                    TestOptionUi(originalIndex = 0, text = "₦18,000"),
+                    TestOptionUi(originalIndex = 1, text = "₦21,000"),
+                    TestOptionUi(originalIndex = 2, text = "₦26,000"),
+                    TestOptionUi(originalIndex = 3, text = "₦96,000"),
+                ),
+            correctOriginal = 1,
+            explanation = "Profit is on the 30 units sold: revenue ₦96,000 minus cost ₦75,000 gives ₦21,000.",
+            selectedOriginal = selectedOriginal,
+            isCorrect = selectedOriginal?.let { it == 1 },
         ),
-        correctOriginal = 1,
-        explanation = "Profit is on the 30 units sold: revenue ₦96,000 minus cost ₦75,000 gives ₦21,000.",
-        selectedOriginal = selectedOriginal,
-        isCorrect = selectedOriginal?.let { it == 1 }
-    ),
-    TestQuestionUi(
-        questionId = "q2",
-        position = 1,
-        section = "Numerical Reasoning",
-        passage = "A trader restocks every week and keeps 15% of revenue as running cost.",
-        stem = "Which week had the highest running cost?",
-        options = listOf(
-            TestOptionUi(originalIndex = 0, text = "Week 2"),
-            TestOptionUi(originalIndex = 1, text = "Week 4"),
-            TestOptionUi(originalIndex = 2, text = "Week 5")
+        TestQuestionUi(
+            questionId = "q2",
+            position = 1,
+            section = "Numerical Reasoning",
+            passage = "A trader restocks every week and keeps 15% of revenue as running cost.",
+            stem = "Which week had the highest running cost?",
+            options =
+                listOf(
+                    TestOptionUi(originalIndex = 0, text = "Week 2"),
+                    TestOptionUi(originalIndex = 1, text = "Week 4"),
+                    TestOptionUi(originalIndex = 2, text = "Week 5"),
+                ),
+            correctOriginal = 0,
+            explanation = "Week 2 had the highest revenue, so 15% of it is the highest cost.",
+            selectedOriginal = null,
+            isCorrect = null,
         ),
-        correctOriginal = 0,
-        explanation = "Week 2 had the highest revenue, so 15% of it is the highest cost.",
-        selectedOriginal = null,
-        isCorrect = null
     )
-)
 
 @Preview(name = "Mock · dark", showBackground = true)
 @Composable
 private fun TestContentMockPreview() {
     AptiNaijaTheme(darkTheme = true) {
         Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(MaterialTheme.colorScheme.background)
+            modifier =
+                Modifier
+                    .fillMaxSize()
+                    .background(MaterialTheme.colorScheme.background),
         ) {
             TestContent(
-                state = TestUiState(
-                    loading = false,
-                    mode = AttemptMode.MOCK,
-                    title = "UBA GMAP mock test",
-                    questions = sampleQuestions(),
-                    currentIndex = 0,
-                    remainingSeconds = 2700L,
-                    totalSeconds = 4500L
-                ),
+                state =
+                    TestUiState(
+                        loading = false,
+                        mode = AttemptMode.MOCK,
+                        title = "UBA GMAP mock test",
+                        questions = sampleQuestions(),
+                        currentIndex = 0,
+                        remainingSeconds = 2700L,
+                        totalSeconds = 4500L,
+                    ),
                 onClose = {},
                 onSelectOption = {},
                 onPrevious = {},
                 onNext = {},
-                onToggleBookmark = {}
+                onToggleBookmark = {},
             )
         }
     }
@@ -570,23 +605,25 @@ private fun TestContentMockPreview() {
 private fun TestContentPracticePreview() {
     AptiNaijaTheme(darkTheme = false) {
         Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .background(MaterialTheme.colorScheme.background)
+            modifier =
+                Modifier
+                    .fillMaxSize()
+                    .background(MaterialTheme.colorScheme.background),
         ) {
             TestContent(
-                state = TestUiState(
-                    loading = false,
-                    mode = AttemptMode.PRACTICE,
-                    title = "Practice",
-                    questions = sampleQuestions(selectedOriginal = 2),
-                    currentIndex = 0
-                ),
+                state =
+                    TestUiState(
+                        loading = false,
+                        mode = AttemptMode.PRACTICE,
+                        title = "Practice",
+                        questions = sampleQuestions(selectedOriginal = 2),
+                        currentIndex = 0,
+                    ),
                 onClose = {},
                 onSelectOption = {},
                 onPrevious = {},
                 onNext = {},
-                onToggleBookmark = {}
+                onToggleBookmark = {},
             )
         }
     }

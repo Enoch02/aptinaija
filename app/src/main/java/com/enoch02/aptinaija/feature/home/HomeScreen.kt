@@ -55,7 +55,7 @@ fun HomeScreen(
     onStartRandomQuiz: () -> Unit,
     onDrillStarted: (String) -> Unit,
     onOpenLastResult: (String) -> Unit,
-    viewModel: HomeViewModel = hiltViewModel()
+    viewModel: HomeViewModel = hiltViewModel(),
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
 
@@ -72,7 +72,7 @@ fun HomeScreen(
         onStartRandomQuiz = onStartRandomQuiz,
         onDrillSection = viewModel::startDrill,
         onOpenLastResult = onOpenLastResult,
-        onErrorDismissed = viewModel::dismissError
+        onErrorDismissed = viewModel::dismissError,
     )
 }
 
@@ -83,7 +83,7 @@ internal fun HomeContent(
     onStartRandomQuiz: () -> Unit,
     onDrillSection: (String) -> Unit,
     onOpenLastResult: (String) -> Unit,
-    onErrorDismissed: () -> Unit = {}
+    onErrorDismissed: () -> Unit = {},
 ) {
     if (state.loading) {
         LoadingState(Modifier.testTag("home_loading"))
@@ -95,11 +95,12 @@ internal fun HomeContent(
     val dismissLabel = stringResource(R.string.dismiss)
     LaunchedEffect(errorMessage, dismissLabel) {
         if (errorMessage == null) return@LaunchedEffect
-        val result = snackbarHostState.showSnackbar(
-            message = errorMessage,
-            actionLabel = dismissLabel,
-            duration = SnackbarDuration.Long
-        )
+        val result =
+            snackbarHostState.showSnackbar(
+                message = errorMessage,
+                actionLabel = dismissLabel,
+                duration = SnackbarDuration.Long,
+            )
         if (result == SnackbarResult.ActionPerformed || result == SnackbarResult.Dismissed) {
             onErrorDismissed()
         }
@@ -108,35 +109,38 @@ internal fun HomeContent(
     Box(modifier = Modifier.fillMaxSize()) {
         Column(modifier = Modifier.fillMaxSize()) {
             Column(
-                modifier = Modifier
-                    .weight(1f)
-                    .verticalScroll(rememberScrollState())
-                    .padding(horizontal = 16.dp, vertical = 8.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+                modifier =
+                    Modifier
+                        .weight(1f)
+                        .verticalScroll(rememberScrollState())
+                        .padding(horizontal = 16.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
                 LastScoreCard(
                     state = state,
-                    onOpenLastResult = onOpenLastResult
+                    onOpenLastResult = onOpenLastResult,
                 )
 
                 Row(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     Button(
                         onClick = onStartPractice,
-                        modifier = Modifier
-                            .weight(1f)
-                            .heightIn(min = 48.dp)
+                        modifier =
+                            Modifier
+                                .weight(1f)
+                                .heightIn(min = 48.dp),
                     ) {
                         Text(stringResource(R.string.start_practice))
                     }
                     OutlinedButton(
                         onClick = onStartRandomQuiz,
-                        modifier = Modifier
-                            .weight(1f)
-                            .heightIn(min = 48.dp)
-                            .testTag("home_start_random_quiz")
+                        modifier =
+                            Modifier
+                                .weight(1f)
+                                .heightIn(min = 48.dp)
+                                .testTag("home_start_random_quiz"),
                     ) {
                         Text(stringResource(R.string.random_quiz))
                     }
@@ -145,7 +149,7 @@ internal fun HomeContent(
                 Text(
                     text = stringResource(R.string.weakest_sections),
                     style = MaterialTheme.typography.titleMedium,
-                    modifier = Modifier.padding(top = 4.dp)
+                    modifier = Modifier.padding(top = 4.dp),
                 )
 
                 if (state.weakSections.isEmpty()) {
@@ -155,25 +159,27 @@ internal fun HomeContent(
                         WeakSectionCard(
                             weakness = weakness,
                             enabled = !state.startingDrill,
-                            onDrill = { onDrillSection(weakness.section) }
+                            onDrill = { onDrillSection(weakness.section) },
                         )
                     }
                 }
             }
 
             AdSlot(
-                modifier = Modifier
-                    .padding(horizontal = 16.dp)
-                    .padding(bottom = 8.dp),
-                testTag = "home_ad_slot"
+                modifier =
+                    Modifier
+                        .padding(horizontal = 16.dp)
+                        .padding(bottom = 8.dp),
+                testTag = "home_ad_slot",
             )
         }
 
         SnackbarHost(
             hostState = snackbarHostState,
-            modifier = Modifier
-                .align(Alignment.BottomCenter)
-                .padding(16.dp)
+            modifier =
+                Modifier
+                    .align(Alignment.BottomCenter)
+                    .padding(16.dp),
         )
     }
 }
@@ -181,72 +187,76 @@ internal fun HomeContent(
 @Composable
 private fun LastScoreCard(
     state: HomeUiState,
-    onOpenLastResult: (String) -> Unit
+    onOpenLastResult: (String) -> Unit,
 ) {
     val attempt = state.lastAttempt
-    val template = attempt?.let { last ->
-        state.templates.firstOrNull { it.id == last.templateId }
-    }
+    val template =
+        attempt?.let { last ->
+            state.templates.firstOrNull { it.id == last.templateId }
+        }
     val shape = MaterialTheme.shapes.medium
 
     Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clip(shape)
-            .then(
-                if (attempt != null) {
-                    Modifier.clickable { onOpenLastResult(attempt.id) }
-                } else {
-                    Modifier
-                }
-            )
-            .testTag("home_last_score"),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .clip(shape)
+                .then(
+                    if (attempt != null) {
+                        Modifier.clickable { onOpenLastResult(attempt.id) }
+                    } else {
+                        Modifier
+                    },
+                ).testTag("home_last_score"),
         shape = shape,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+            ),
     ) {
         Column(
             modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Text(
-                text = if (attempt == null) {
-                    stringResource(R.string.last_score)
-                } else {
-                    stringResource(
-                        R.string.last_score_with_title,
-                        template?.title ?: attempt.titleFallback()
-                    )
-                },
+                text =
+                    if (attempt == null) {
+                        stringResource(R.string.last_score)
+                    } else {
+                        stringResource(
+                            R.string.last_score_with_title,
+                            template?.title ?: attempt.titleFallback(),
+                        )
+                    },
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Text(
                 text = attempt?.let { "${it.percent}%" } ?: "—",
-                style = MaterialTheme.typography.displaySmall.tabular()
+                style = MaterialTheme.typography.displaySmall.tabular(),
             )
             Text(
-                text = if (attempt == null) {
-                    stringResource(R.string.no_completed_attempts)
-                } else {
-                    val timeUsed = formatDuration(attempt.startedAt, attempt.completedAt)
-                    if (attempt.percent >= state.passMarkPercent) {
-                        stringResource(
-                            R.string.passed_benchmark,
-                            state.passMarkPercent,
-                            timeUsed
-                        )
+                text =
+                    if (attempt == null) {
+                        stringResource(R.string.no_completed_attempts)
                     } else {
-                        stringResource(
-                            R.string.failed_benchmark,
-                            state.passMarkPercent,
-                            timeUsed
-                        )
-                    }
-                },
+                        val timeUsed = formatDuration(attempt.startedAt, attempt.completedAt)
+                        if (attempt.percent >= state.passMarkPercent) {
+                            stringResource(
+                                R.string.passed_benchmark,
+                                state.passMarkPercent,
+                                timeUsed,
+                            )
+                        } else {
+                            stringResource(
+                                R.string.failed_benchmark,
+                                state.passMarkPercent,
+                                timeUsed,
+                            )
+                        }
+                    },
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
     }
@@ -256,55 +266,59 @@ private fun LastScoreCard(
 private fun WeakSectionCard(
     weakness: SectionWeakness,
     enabled: Boolean = true,
-    onDrill: () -> Unit
+    onDrill: () -> Unit,
 ) {
-    val percent = if (weakness.total == 0) {
-        0
-    } else {
-        ((weakness.total - weakness.wrong) * 100) / weakness.total
-    }
+    val percent =
+        if (weakness.total == 0) {
+            0
+        } else {
+            ((weakness.total - weakness.wrong) * 100) / weakness.total
+        }
 
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceContainer,
+            ),
     ) {
         Column(
             modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     text = weakness.section,
                     style = MaterialTheme.typography.titleSmall,
-                    modifier = Modifier.weight(1f)
+                    modifier = Modifier.weight(1f),
                 )
                 Text(
                     text = "$percent%",
-                    style = MaterialTheme.typography.titleSmall.tabular()
+                    style = MaterialTheme.typography.titleSmall.tabular(),
                 )
             }
             LinearProgressIndicator(
                 progress = { percent / 100f },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(4.dp)
-                    .testTag("home_progress_${weakness.section}"),
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .height(4.dp)
+                        .testTag("home_progress_${weakness.section}"),
                 color = MaterialTheme.colorScheme.primary,
                 trackColor = MaterialTheme.colorScheme.surfaceContainerHigh,
                 strokeCap = StrokeCap.Round,
                 gapSize = 0.dp,
-                drawStopIndicator = {}
+                drawStopIndicator = {},
             )
             AssistChip(
                 onClick = onDrill,
                 enabled = enabled,
                 label = { Text(stringResource(R.string.drill_this)) },
-                modifier = Modifier
-                    .padding(top = 4.dp)
-                    .testTag("home_drill_${weakness.section}")
+                modifier =
+                    Modifier
+                        .padding(top = 4.dp)
+                        .testTag("home_drill_${weakness.section}"),
             )
         }
     }
@@ -315,28 +329,33 @@ private fun EmptyWeakSectionsCard() {
     Card(
         modifier = Modifier.fillMaxWidth(),
         shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer
-        )
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceContainer,
+            ),
     ) {
         Text(
             text = stringResource(R.string.no_weak_sections),
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(16.dp)
+            modifier = Modifier.padding(16.dp),
         )
     }
 }
 
 @Composable
-private fun Attempt.titleFallback(): String = when (mode) {
-    AttemptMode.MOCK -> stringResource(R.string.mode_mock)
-    AttemptMode.DRILL -> stringResource(R.string.mode_drill)
-    AttemptMode.PRACTICE -> stringResource(R.string.mode_practice)
-    AttemptMode.RANDOM_QUIZ -> stringResource(R.string.mode_random_quiz)
-}
+private fun Attempt.titleFallback(): String =
+    when (mode) {
+        AttemptMode.MOCK -> stringResource(R.string.mode_mock)
+        AttemptMode.DRILL -> stringResource(R.string.mode_drill)
+        AttemptMode.PRACTICE -> stringResource(R.string.mode_practice)
+        AttemptMode.RANDOM_QUIZ -> stringResource(R.string.mode_random_quiz)
+    }
 
-private fun formatDuration(startedAt: Long, completedAt: Long?): String {
+private fun formatDuration(
+    startedAt: Long,
+    completedAt: Long?,
+): String {
     val seconds = ((completedAt ?: startedAt) - startedAt).coerceAtLeast(0) / 1000
     return "%d:%02d".format(seconds / 60, seconds % 60)
 }
@@ -347,41 +366,45 @@ private fun TextStyle.tabular(): TextStyle = copy(fontFeatureSettings = "tnum")
 @Composable
 private fun HomeContentPreview() {
     HomeContent(
-        state = HomeUiState(
-            loading = false,
-            lastAttempt = Attempt(
-                id = "attempt-1",
-                templateId = "UBA_GMAP",
-                mode = AttemptMode.MOCK,
-                company = "UBA",
-                section = null,
-                startedAt = 0,
-                completedAt = 4_092_000,
-                deadlineAt = null,
-                totalQuestions = 100,
-                correctCount = 78,
-                status = AttemptStatus.COMPLETED
+        state =
+            HomeUiState(
+                loading = false,
+                lastAttempt =
+                    Attempt(
+                        id = "attempt-1",
+                        templateId = "UBA_GMAP",
+                        mode = AttemptMode.MOCK,
+                        company = "UBA",
+                        section = null,
+                        startedAt = 0,
+                        completedAt = 4_092_000,
+                        deadlineAt = null,
+                        totalQuestions = 100,
+                        correctCount = 78,
+                        status = AttemptStatus.COMPLETED,
+                    ),
+                weakSections =
+                    listOf(
+                        SectionWeakness(section = "Numerical Reasoning", wrong = 10, total = 22),
+                        SectionWeakness(section = "Data Interpretation", wrong = 9, total = 23),
+                    ),
+                templates =
+                    listOf(
+                        TestTemplate(
+                            id = "UBA_GMAP",
+                            title = "UBA GMAP Mock",
+                            companyId = "UBA",
+                            company = "UBA",
+                            provider = "In-house / MS Forms",
+                            sourceUrl = null,
+                            defaults = TestDefaults(),
+                            sections = emptyList(),
+                        ),
+                    ),
             ),
-            weakSections = listOf(
-                SectionWeakness(section = "Numerical Reasoning", wrong = 10, total = 22),
-                SectionWeakness(section = "Data Interpretation", wrong = 9, total = 23)
-            ),
-            templates = listOf(
-                TestTemplate(
-                    id = "UBA_GMAP",
-                    title = "UBA GMAP Mock",
-                    companyId = "UBA",
-                    company = "UBA",
-                    provider = "In-house / MS Forms",
-                    sourceUrl = null,
-                    defaults = TestDefaults(),
-                    sections = emptyList()
-                )
-            )
-        ),
         onStartPractice = {},
         onStartRandomQuiz = {},
         onDrillSection = {},
-        onOpenLastResult = {}
+        onOpenLastResult = {},
     )
 }

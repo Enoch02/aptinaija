@@ -1,9 +1,9 @@
 package com.enoch02.aptinaija.feature.test
 
-import androidx.compose.ui.test.assertIsDisplayed
-import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.assertHasClickAction
 import androidx.compose.ui.test.assertHasNoClickAction
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsNotEnabled
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -22,7 +22,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class TestContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -48,8 +47,8 @@ class TestContentTest {
             baseState().copy(
                 mode = AttemptMode.MOCK,
                 remainingSeconds = 2700L,
-                totalSeconds = 4500L
-            )
+                totalSeconds = 4500L,
+            ),
         )
 
         composeRule.onNodeWithTag("test_timer").assertIsDisplayed()
@@ -64,8 +63,8 @@ class TestContentTest {
             baseState().copy(
                 mode = AttemptMode.RANDOM_QUIZ,
                 remainingSeconds = 1200L,
-                totalSeconds = 1200L
-            )
+                totalSeconds = 1200L,
+            ),
         )
 
         composeRule.onNodeWithTag("test_timer").assertIsDisplayed()
@@ -113,7 +112,7 @@ class TestContentTest {
         var chosen: Int? = null
         setTest(
             baseState().copy(mode = AttemptMode.MOCK).withSelection(question = 0, option = 0),
-            onSelectOption = { chosen = it }
+            onSelectOption = { chosen = it },
         )
 
         composeRule.onNodeWithTag("test_option_1").performClick()
@@ -128,7 +127,7 @@ class TestContentTest {
         var chosen: Int? = null
         setTest(
             baseState().copy(mode = AttemptMode.RANDOM_QUIZ).withSelection(question = 0, option = 0),
-            onSelectOption = { chosen = it }
+            onSelectOption = { chosen = it },
         )
 
         composeRule.onNodeWithTag("test_option_1").performClick()
@@ -144,12 +143,13 @@ class TestContentTest {
         var chosen: Int? = null
         setTest(
             baseState().withSelection(question = 0, option = 0),
-            onSelectOption = { chosen = it }
+            onSelectOption = { chosen = it },
         )
 
         composeRule.onNodeWithTag("test_option_0").assertHasNoClickAction()
         composeRule.onNodeWithTag("test_feedback").assertIsDisplayed()
-        composeRule.onNodeWithText("Week 2 had the highest revenue", substring = true)
+        composeRule
+            .onNodeWithText("Week 2 had the highest revenue", substring = true)
             .assertIsDisplayed()
         assertNull(chosen)
     }
@@ -244,13 +244,15 @@ class TestContentTest {
     fun largeFontScale_keepsQuestionContentReachable() {
         setTest(
             baseState().copy(currentIndex = 2).withSelection(question = 2, option = 0),
-            fontScale = 2f
+            fontScale = 2f,
         )
 
-        composeRule.onNodeWithTag("test_stem")
+        composeRule
+            .onNodeWithTag("test_stem")
             .performScrollTo()
             .assertIsDisplayed()
-        composeRule.onNodeWithTag("test_feedback")
+        composeRule
+            .onNodeWithTag("test_feedback")
             .performScrollTo()
             .assertIsDisplayed()
         composeRule.onNodeWithTag("test_progress").assertIsDisplayed()
@@ -264,15 +266,16 @@ class TestContentTest {
             AptiNaijaTheme {
                 ExitTestDialog(
                     onKeepGoing = { keptGoing = true },
-                    onSubmitAndExit = { submitted = true }
+                    onSubmitAndExit = { submitted = true },
                 )
             }
         }
 
         composeRule.onNodeWithText("Exit test?").assertIsDisplayed()
-        composeRule.onNodeWithText(
-            "Your progress will be submitted and scored. Unanswered questions count as incorrect."
-        ).assertIsDisplayed()
+        composeRule
+            .onNodeWithText(
+                "Your progress will be submitted and scored. Unanswered questions count as incorrect.",
+            ).assertIsDisplayed()
 
         composeRule.onNodeWithText("Keep going").performClick()
         composeRule.runOnIdle {
@@ -288,7 +291,7 @@ class TestContentTest {
             AptiNaijaTheme {
                 ExitTestDialog(
                     onKeepGoing = {},
-                    onSubmitAndExit = { submitted = true }
+                    onSubmitAndExit = { submitted = true },
                 )
             }
         }
@@ -307,7 +310,7 @@ class TestContentTest {
         onPrevious: () -> Unit = {},
         onNext: () -> Unit = {},
         onToggleBookmark: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -317,60 +320,69 @@ class TestContentTest {
                     onSelectOption = onSelectOption,
                     onPrevious = onPrevious,
                     onNext = onNext,
-                    onToggleBookmark = onToggleBookmark
+                    onToggleBookmark = onToggleBookmark,
                 )
             }
         }
     }
 
-    private fun baseState() = TestUiState(
-        loading = false,
-        mode = AttemptMode.PRACTICE,
-        title = "Practice",
-        questions = listOf(
-            question(
-                id = "q1",
-                position = 0,
-                options = listOf(
-                    TestOptionUi(originalIndex = 2, text = "₦26,000"),
-                    TestOptionUi(originalIndex = 1, text = "₦21,000"),
-                    TestOptionUi(originalIndex = 0, text = "₦18,000"),
-                    TestOptionUi(originalIndex = 3, text = "₦96,000")
+    private fun baseState() =
+        TestUiState(
+            loading = false,
+            mode = AttemptMode.PRACTICE,
+            title = "Practice",
+            questions =
+                listOf(
+                    question(
+                        id = "q1",
+                        position = 0,
+                        options =
+                            listOf(
+                                TestOptionUi(originalIndex = 2, text = "₦26,000"),
+                                TestOptionUi(originalIndex = 1, text = "₦21,000"),
+                                TestOptionUi(originalIndex = 0, text = "₦18,000"),
+                                TestOptionUi(originalIndex = 3, text = "₦96,000"),
+                            ),
+                        correctOriginal = 1,
+                    ),
+                    question(id = "q2", position = 1),
+                    question(id = "q3", position = 2),
                 ),
-                correctOriginal = 1
-            ),
-            question(id = "q2", position = 1),
-            question(id = "q3", position = 2)
-        ),
-        currentIndex = 0
-    )
+            currentIndex = 0,
+        )
 
-    private fun TestUiState.withSelection(question: Int, option: Int): TestUiState {
-        val updated = questions.mapIndexed { index, item ->
-            if (index == question) {
-                item.copy(
-                    selectedOriginal = option,
-                    isCorrect = option == item.correctOriginal
-                )
-            } else {
-                item
+    private fun TestUiState.withSelection(
+        question: Int,
+        option: Int,
+    ): TestUiState {
+        val updated =
+            questions.mapIndexed { index, item ->
+                if (index == question) {
+                    item.copy(
+                        selectedOriginal = option,
+                        isCorrect = option == item.correctOriginal,
+                    )
+                } else {
+                    item
+                }
             }
-        }
         return copy(questions = updated)
     }
 
-    private fun questionWithPassage() = question(id = "qp", position = 0)
-        .copy(passage = "A trader restocks every week and keeps 15% of revenue as running cost.")
+    private fun questionWithPassage() =
+        question(id = "qp", position = 0)
+            .copy(passage = "A trader restocks every week and keeps 15% of revenue as running cost.")
 
     private fun question(
         id: String,
         position: Int,
-        options: List<TestOptionUi> = listOf(
-            TestOptionUi(originalIndex = 0, text = "Week 1"),
-            TestOptionUi(originalIndex = 1, text = "Week 2"),
-            TestOptionUi(originalIndex = 2, text = "Week 3")
-        ),
-        correctOriginal: Int = 0
+        options: List<TestOptionUi> =
+            listOf(
+                TestOptionUi(originalIndex = 0, text = "Week 1"),
+                TestOptionUi(originalIndex = 1, text = "Week 2"),
+                TestOptionUi(originalIndex = 2, text = "Week 3"),
+            ),
+        correctOriginal: Int = 0,
     ) = TestQuestionUi(
         questionId = id,
         position = position,
@@ -381,6 +393,6 @@ class TestContentTest {
         correctOriginal = correctOriginal,
         explanation = "Week 2 had the highest revenue, so 15% of it is the highest cost.",
         selectedOriginal = null,
-        isCorrect = null
+        isCorrect = null,
     )
 }

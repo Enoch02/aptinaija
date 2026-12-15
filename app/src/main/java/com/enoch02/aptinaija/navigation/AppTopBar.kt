@@ -19,7 +19,7 @@ import com.enoch02.aptinaija.R
 fun AppTopBar(
     destination: TopLevelDestination,
     bookmarkCount: Int,
-    onBookmarks: () -> Unit
+    onBookmarks: () -> Unit,
 ) {
     TopAppBar(
         title = { Text(stringResource(destination.titleRes)) },
@@ -31,23 +31,24 @@ fun AppTopBar(
                             if (bookmarkCount > 0) {
                                 Badge { Text(bookmarkCount.toString()) }
                             }
-                        }
+                        },
                     ) {
                         Icon(
                             imageVector = Icons.Default.BookmarkBorder,
-                            contentDescription = if (bookmarkCount > 0) {
-                                pluralStringResource(
-                                    R.plurals.bookmarks_saved,
-                                    bookmarkCount,
-                                    bookmarkCount
-                                )
-                            } else {
-                                stringResource(R.string.saved_questions)
-                            }
+                            contentDescription =
+                                if (bookmarkCount > 0) {
+                                    pluralStringResource(
+                                        R.plurals.bookmarks_saved,
+                                        bookmarkCount,
+                                        bookmarkCount,
+                                    )
+                                } else {
+                                    stringResource(R.string.saved_questions)
+                                },
                         )
                     }
                 }
             }
-        }
+        },
     )
 }

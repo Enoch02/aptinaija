@@ -36,71 +36,77 @@ internal fun AnswerDeltaRow(
     explanation: String,
     modifier: Modifier = Modifier,
     testTag: String? = null,
-    lineTestTag: String? = null
+    lineTestTag: String? = null,
 ) {
     val colors = MaterialTheme.colorScheme
     val lineColor = if (answeredCorrectly) colors.primary else colors.error
 
-    val delta = buildAnnotatedString {
-        if (selectedLetter == null) {
-            append(stringResource(R.string.review_not_answered))
-        } else {
-            append(stringResource(R.string.delta_your_answer, selectedLetter))
-            appendInlineContent(MARK_YOUR_ANSWER, if (answeredCorrectly) "✓" else "✗")
+    val delta =
+        buildAnnotatedString {
+            if (selectedLetter == null) {
+                append(stringResource(R.string.review_not_answered))
+            } else {
+                append(stringResource(R.string.delta_your_answer, selectedLetter))
+                appendInlineContent(MARK_YOUR_ANSWER, if (answeredCorrectly) "✓" else "✗")
+            }
+            if (!answeredCorrectly) {
+                append(" · ")
+                append(stringResource(R.string.delta_correct, correctLetter))
+                appendInlineContent(MARK_CORRECT_ANSWER, "✓")
+            }
         }
-        if (!answeredCorrectly) {
-            append(" · ")
-            append(stringResource(R.string.delta_correct, correctLetter))
-            appendInlineContent(MARK_CORRECT_ANSWER, "✓")
-        }
-    }
 
-    val placeholder = Placeholder(
-        width = 16.sp,
-        height = 16.sp,
-        placeholderVerticalAlign = PlaceholderVerticalAlign.TextCenter
-    )
-    val inlineContent = mapOf(
-        MARK_YOUR_ANSWER to InlineTextContent(placeholder) {
-            Icon(
-                imageVector = if (answeredCorrectly) Icons.Filled.Check else Icons.Filled.Close,
-                contentDescription = null,
-                tint = lineColor,
-                modifier = Modifier.size(16.dp)
-            )
-        },
-        MARK_CORRECT_ANSWER to InlineTextContent(placeholder) {
-            Icon(
-                imageVector = Icons.Filled.Check,
-                contentDescription = null,
-                tint = colors.primary,
-                modifier = Modifier.size(16.dp)
-            )
-        }
-    )
+    val placeholder =
+        Placeholder(
+            width = 16.sp,
+            height = 16.sp,
+            placeholderVerticalAlign = PlaceholderVerticalAlign.TextCenter,
+        )
+    val inlineContent =
+        mapOf(
+            MARK_YOUR_ANSWER to
+                InlineTextContent(placeholder) {
+                    Icon(
+                        imageVector = if (answeredCorrectly) Icons.Filled.Check else Icons.Filled.Close,
+                        contentDescription = null,
+                        tint = lineColor,
+                        modifier = Modifier.size(16.dp),
+                    )
+                },
+            MARK_CORRECT_ANSWER to
+                InlineTextContent(placeholder) {
+                    Icon(
+                        imageVector = Icons.Filled.Check,
+                        contentDescription = null,
+                        tint = colors.primary,
+                        modifier = Modifier.size(16.dp),
+                    )
+                },
+        )
 
     Surface(
-        modifier = modifier
-            .fillMaxWidth()
-            .then(if (testTag != null) Modifier.testTag(testTag) else Modifier),
+        modifier =
+            modifier
+                .fillMaxWidth()
+                .then(if (testTag != null) Modifier.testTag(testTag) else Modifier),
         shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.surfaceContainer
+        color = MaterialTheme.colorScheme.surfaceContainer,
     ) {
         Column(
             modifier = Modifier.padding(16.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Text(
                 text = delta,
                 style = MaterialTheme.typography.titleSmall,
                 color = lineColor,
                 inlineContent = inlineContent,
-                modifier = if (lineTestTag != null) Modifier.testTag(lineTestTag) else Modifier
+                modifier = if (lineTestTag != null) Modifier.testTag(lineTestTag) else Modifier,
             )
             Text(
                 text = explanation,
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurface
+                color = MaterialTheme.colorScheme.onSurface,
             )
         }
     }

@@ -22,7 +22,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class TestSetupContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -61,8 +60,8 @@ class TestSetupContentTest {
         setSetup(
             baseState().copy(
                 mode = AttemptMode.MOCK,
-                selectedTemplateId = "SEPLAT_TECH_TRAINEE"
-            )
+                selectedTemplateId = "SEPLAT_TECH_TRAINEE",
+            ),
         )
 
         composeRule.onNodeWithText("Mock test · Seplat Energy").assertIsDisplayed()
@@ -88,7 +87,7 @@ class TestSetupContentTest {
         var selectedSection: String? = null
         setSetup(
             baseState().copy(mode = AttemptMode.DRILL),
-            onSectionSelected = { selectedSection = it }
+            onSectionSelected = { selectedSection = it },
         )
 
         composeRule.onNodeWithText("Choose a section").assertIsDisplayed()
@@ -126,18 +125,19 @@ class TestSetupContentTest {
     @Test
     fun multipleTemplates_showsTemplateChooser() {
         var selectedTemplate: String? = null
-        val second = template(
-            id = "SECOND_MOCK",
-            title = "Second Mock",
-            sections = listOf(TemplateSection("Verbal Reasoning", 10, 10))
-        )
+        val second =
+            template(
+                id = "SECOND_MOCK",
+                title = "Second Mock",
+                sections = listOf(TemplateSection("Verbal Reasoning", 10, 10)),
+            )
         setSetup(
             baseState().copy(
                 mode = AttemptMode.MOCK,
                 templates = listOf(template(), second),
-                selectedTemplateId = "SEPLAT_TECH_TRAINEE"
+                selectedTemplateId = "SEPLAT_TECH_TRAINEE",
             ),
-            onTemplateSelected = { selectedTemplate = it }
+            onTemplateSelected = { selectedTemplate = it },
         )
 
         composeRule.onNodeWithText("Choose a mock test").assertIsDisplayed()
@@ -155,11 +155,12 @@ class TestSetupContentTest {
                 sections = emptyList(),
                 templates = emptyList(),
                 selectedSection = null,
-                selectedTemplateId = null
-            )
+                selectedTemplateId = null,
+            ),
         )
 
-        composeRule.onNodeWithText("No sections available for this company.")
+        composeRule
+            .onNodeWithText("No sections available for this company.")
             .assertIsDisplayed()
         composeRule.onNodeWithTag("setup_begin").assertIsNotEnabled()
     }
@@ -170,11 +171,12 @@ class TestSetupContentTest {
             baseState().copy(
                 mode = AttemptMode.MOCK,
                 templates = emptyList(),
-                selectedTemplateId = null
-            )
+                selectedTemplateId = null,
+            ),
         )
 
-        composeRule.onNodeWithText("No mock tests available for this company.")
+        composeRule
+            .onNodeWithText("No mock tests available for this company.")
             .assertIsDisplayed()
         composeRule.onNodeWithTag("setup_begin").assertIsNotEnabled()
     }
@@ -183,10 +185,12 @@ class TestSetupContentTest {
     fun errorState_showsMessage() {
         setSetup(baseState().copy(error = "No questions are available for this selection yet."))
 
-        composeRule.onNodeWithTag("setup_error")
+        composeRule
+            .onNodeWithTag("setup_error")
             .performScrollTo()
             .assertIsDisplayed()
-        composeRule.onNodeWithText("No questions are available for this selection yet.")
+        composeRule
+            .onNodeWithText("No questions are available for this selection yet.")
             .assertIsDisplayed()
     }
 
@@ -202,10 +206,11 @@ class TestSetupContentTest {
     fun largeFontScale_keepsMockContentReachable() {
         setSetup(
             baseState().copy(mode = AttemptMode.MOCK),
-            fontScale = 2f
+            fontScale = 2f,
         )
 
-        composeRule.onNodeWithText("What to expect")
+        composeRule
+            .onNodeWithText("What to expect")
             .performScrollTo()
             .assertIsDisplayed()
         composeRule.onNodeWithTag("setup_begin").assertIsDisplayed()
@@ -218,7 +223,7 @@ class TestSetupContentTest {
         onTemplateSelected: (String) -> Unit = {},
         onQuestionCountSelected: (Int) -> Unit = {},
         onBegin: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -229,39 +234,42 @@ class TestSetupContentTest {
                     onSectionSelected = onSectionSelected,
                     onTemplateSelected = onTemplateSelected,
                     onQuestionCountSelected = onQuestionCountSelected,
-                    onBegin = onBegin
+                    onBegin = onBegin,
                 )
             }
         }
     }
 
-    private fun baseState() = TestSetupUiState(
-        loading = false,
-        mode = AttemptMode.PRACTICE,
-        companyId = "SEP",
-        companyName = "Seplat Energy",
-        sections = listOf(
-            SectionSummary("General Knowledge", 60),
-            SectionSummary("Numerical Reasoning", 20),
-            SectionSummary("Verbal Reasoning", 20),
-            SectionSummary("Logical Reasoning", 10),
-            SectionSummary("Engineering/Technical", 50)
-        ),
-        templates = listOf(template()),
-        selectedSection = "Numerical Reasoning",
-        selectedTemplateId = "SEPLAT_TECH_TRAINEE",
-        questionCount = 20
-    )
+    private fun baseState() =
+        TestSetupUiState(
+            loading = false,
+            mode = AttemptMode.PRACTICE,
+            companyId = "SEP",
+            companyName = "Seplat Energy",
+            sections =
+                listOf(
+                    SectionSummary("General Knowledge", 60),
+                    SectionSummary("Numerical Reasoning", 20),
+                    SectionSummary("Verbal Reasoning", 20),
+                    SectionSummary("Logical Reasoning", 10),
+                    SectionSummary("Engineering/Technical", 50),
+                ),
+            templates = listOf(template()),
+            selectedSection = "Numerical Reasoning",
+            selectedTemplateId = "SEPLAT_TECH_TRAINEE",
+            questionCount = 20,
+        )
 
     private fun template(
         id: String = "SEPLAT_TECH_TRAINEE",
         title: String = "Seplat Technical Trainee Mock",
-        sections: List<TemplateSection> = listOf(
-            TemplateSection("Numerical Reasoning", 20, 20),
-            TemplateSection("Verbal Reasoning", 20, 18),
-            TemplateSection("Logical Reasoning", 10, 12),
-            TemplateSection("Engineering/Technical", 50, 30)
-        )
+        sections: List<TemplateSection> =
+            listOf(
+                TemplateSection("Numerical Reasoning", 20, 20),
+                TemplateSection("Verbal Reasoning", 20, 18),
+                TemplateSection("Logical Reasoning", 10, 12),
+                TemplateSection("Engineering/Technical", 50, 30),
+            ),
     ) = TestTemplate(
         id = id,
         title = title,
@@ -270,6 +278,6 @@ class TestSetupContentTest {
         provider = "HCP (Human Capital Partners)",
         sourceUrl = null,
         defaults = TestDefaults(),
-        sections = sections
+        sections = sections,
     )
 }

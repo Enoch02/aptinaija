@@ -19,7 +19,7 @@ import kotlin.reflect.KClass
 @Composable
 fun AppNavigationBar(
     currentDestination: NavDestination?,
-    onNavigate: (Any) -> Unit
+    onNavigate: (Any) -> Unit,
 ) {
     NavigationBar {
         val fontScale = LocalDensity.current.fontScale
@@ -35,18 +35,18 @@ fun AppNavigationBar(
                         maxLines = 1,
                         softWrap = false,
                         overflow = TextOverflow.Ellipsis,
-                        autoSize = TextAutoSize.StepBased(
-                            // Keep rendered text at 12sp or larger (NFR-08).
-                            minFontSize = (12f / fontScale).sp,
-                            maxFontSize = labelSize,
-                            stepSize = 0.25.sp
-                        )
+                        autoSize =
+                            TextAutoSize.StepBased(
+                                // Keep rendered text at 12sp or larger (NFR-08).
+                                minFontSize = (12f / fontScale).sp,
+                                maxFontSize = labelSize,
+                                stepSize = 0.25.sp,
+                            ),
                     )
-                }
+                },
             )
         }
     }
 }
 
-private fun NavDestination?.isOn(route: KClass<*>): Boolean =
-    this?.hierarchy?.any { it.hasRoute(route) } == true
+private fun NavDestination?.isOn(route: KClass<*>): Boolean = this?.hierarchy?.any { it.hasRoute(route) } == true

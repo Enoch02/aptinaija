@@ -17,7 +17,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class RandomQuizSetupContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -34,9 +33,10 @@ class RandomQuizSetupContentTest {
         setSetup(RandomQuizSetupUiState(loading = false, questionCount = 20))
 
         composeRule.onNodeWithText("Questions and options shuffled").assertIsDisplayed()
-        composeRule.onNodeWithText(
-            "Questions are drawn at random from the whole question bank. You get one minute per question."
-        ).assertIsDisplayed()
+        composeRule
+            .onNodeWithText(
+                "Questions are drawn at random from the whole question bank. You get one minute per question.",
+            ).assertIsDisplayed()
         composeRule.onNodeWithText("Strict timing").assertIsDisplayed()
         composeRule.onNodeWithText("Begin").assertIsDisplayed()
     }
@@ -46,7 +46,7 @@ class RandomQuizSetupContentTest {
         var count: Int? = null
         setSetup(
             RandomQuizSetupUiState(loading = false, questionCount = 20),
-            onQuestionCountSelected = { count = it }
+            onQuestionCountSelected = { count = it },
         )
 
         composeRule.onNodeWithTag("setup_questions_40").performClick()
@@ -61,7 +61,7 @@ class RandomQuizSetupContentTest {
         var started = false
         setSetup(
             RandomQuizSetupUiState(loading = false, questionCount = 20),
-            onBegin = { started = true }
+            onBegin = { started = true },
         )
 
         composeRule.onNodeWithTag("random_quiz_begin").performClick()
@@ -77,14 +77,16 @@ class RandomQuizSetupContentTest {
             RandomQuizSetupUiState(
                 loading = false,
                 questionCount = 20,
-                error = "No questions are available for this selection yet."
-            )
+                error = "No questions are available for this selection yet.",
+            ),
         )
 
-        composeRule.onNodeWithTag("random_quiz_error")
+        composeRule
+            .onNodeWithTag("random_quiz_error")
             .performScrollTo()
             .assertIsDisplayed()
-        composeRule.onNodeWithText("No questions are available for this selection yet.")
+        composeRule
+            .onNodeWithText("No questions are available for this selection yet.")
             .assertIsDisplayed()
     }
 
@@ -100,7 +102,8 @@ class RandomQuizSetupContentTest {
     fun largeFontScale_keepsContentReachable() {
         setSetup(RandomQuizSetupUiState(loading = false, questionCount = 20), fontScale = 2f)
 
-        composeRule.onNodeWithText("Strict timing")
+        composeRule
+            .onNodeWithText("Strict timing")
             .performScrollTo()
             .assertIsDisplayed()
         composeRule.onNodeWithTag("random_quiz_begin").assertIsDisplayed()
@@ -110,7 +113,7 @@ class RandomQuizSetupContentTest {
         state: RandomQuizSetupUiState,
         onQuestionCountSelected: (Int) -> Unit = {},
         onBegin: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -118,7 +121,7 @@ class RandomQuizSetupContentTest {
                     state = state,
                     onBack = {},
                     onQuestionCountSelected = onQuestionCountSelected,
-                    onBegin = onBegin
+                    onBegin = onBegin,
                 )
             }
         }

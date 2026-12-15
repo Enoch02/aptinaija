@@ -43,7 +43,7 @@ fun AptiNaijaApp(navController: NavHostController = rememberNavController()) {
             checkNotNull(LocalViewModelStoreOwner.current) {
                 "No ViewModelStoreOwner was provided via LocalViewModelStoreOwner"
             },
-            null
+            null,
         )
     val settings by settingsViewModel.settings.collectAsStateWithLifecycle()
 
@@ -54,16 +54,17 @@ fun AptiNaijaApp(navController: NavHostController = rememberNavController()) {
     val currentDestination = backStackEntry?.destination
     val topLevelDestination = currentDestination.topLevelDestination()
 
-    val darkTheme = when (settings.themeMode) {
-        AppThemeMode.LIGHT -> false
-        AppThemeMode.DARK -> true
-        AppThemeMode.AUTO -> isSystemInDarkTheme()
-    }
+    val darkTheme =
+        when (settings.themeMode) {
+            AppThemeMode.LIGHT -> false
+            AppThemeMode.DARK -> true
+            AppThemeMode.AUTO -> isSystemInDarkTheme()
+        }
 
     AptiNaijaTheme(
         darkTheme = darkTheme,
         fontScale = settings.fontScale,
-        highContrast = settings.highContrast
+        highContrast = settings.highContrast,
     ) {
         Scaffold(
             contentWindowInsets = WindowInsets(0, 0, 0, 0),
@@ -72,7 +73,7 @@ fun AptiNaijaApp(navController: NavHostController = rememberNavController()) {
                     AppTopBar(
                         destination = destination,
                         bookmarkCount = bookmarkCount,
-                        onBookmarks = { navController.navigate(BookmarksRoute) }
+                        onBookmarks = { navController.navigate(BookmarksRoute) },
                     )
                 }
             },
@@ -80,14 +81,14 @@ fun AptiNaijaApp(navController: NavHostController = rememberNavController()) {
                 if (topLevelDestination != null) {
                     AppNavigationBar(
                         currentDestination = currentDestination,
-                        onNavigate = navController::navigateToTopLevel
+                        onNavigate = navController::navigateToTopLevel,
                     )
                 }
-            }
+            },
         ) { innerPadding ->
             AptiNaijaNavHost(
                 navController = navController,
-                modifier = Modifier.padding(innerPadding)
+                modifier = Modifier.padding(innerPadding),
             )
         }
     }
@@ -103,12 +104,12 @@ private fun NavDestination?.topLevelDestination(): TopLevelDestination? =
 @Composable
 private fun AptiNaijaNavHost(
     navController: NavHostController,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
     NavHost(
         navController = navController,
         startDestination = HomeRoute,
-        modifier = modifier
+        modifier = modifier,
     ) {
         composable<HomeRoute> {
             HomeScreen(
@@ -118,12 +119,12 @@ private fun AptiNaijaNavHost(
                 },
                 onDrillStarted = { attemptId ->
                     navController.navigate(
-                        TestRoute(attemptId, setupEntry = SetupEntry.NONE)
+                        TestRoute(attemptId, setupEntry = SetupEntry.NONE),
                     )
                 },
                 onOpenLastResult = { attemptId ->
                     navController.navigate(ResultsRoute(attemptId))
-                }
+                },
             )
         }
 
@@ -131,9 +132,9 @@ private fun AptiNaijaNavHost(
             CompaniesScreen(
                 onCompany = { companyId ->
                     navController.navigate(
-                        TestSetupRoute(mode = "PRACTICE", company = companyId)
+                        TestSetupRoute(mode = "PRACTICE", company = companyId),
                     )
-                }
+                },
             )
         }
 
@@ -142,7 +143,7 @@ private fun AptiNaijaNavHost(
                 onBack = { navController.popBackStack() },
                 onStarted = { attemptId ->
                     navController.navigate(TestRoute(attemptId))
-                }
+                },
             )
         }
 
@@ -151,7 +152,7 @@ private fun AptiNaijaNavHost(
                 onBack = { navController.popBackStack() },
                 onStarted = { attemptId ->
                     navController.navigate(TestRoute(attemptId, setupEntry = SetupEntry.RANDOM_QUIZ))
-                }
+                },
             )
         }
 
@@ -161,19 +162,25 @@ private fun AptiNaijaNavHost(
                 onBack = { navController.popBackStack() },
                 onFinished = { attemptId ->
                     navController.navigate(
-                        ResultsRoute(attemptId, hideTryAgain = route.hideTryAgain)
+                        ResultsRoute(attemptId, hideTryAgain = route.hideTryAgain),
                     ) {
                         // Remove the entries the test was launched from so Results
                         // returns to its origin instead of the finished test.
                         when {
-                            route.hideTryAgain || route.setupEntry == SetupEntry.NONE ->
+                            route.hideTryAgain || route.setupEntry == SetupEntry.NONE -> {
                                 popUpTo<TestRoute> { inclusive = true }
-                            route.setupEntry == SetupEntry.RANDOM_QUIZ ->
+                            }
+
+                            route.setupEntry == SetupEntry.RANDOM_QUIZ -> {
                                 popUpTo<RandomQuizSetupRoute> { inclusive = true }
-                            else -> popUpTo<TestSetupRoute> { inclusive = true }
+                            }
+
+                            else -> {
+                                popUpTo<TestSetupRoute> { inclusive = true }
+                            }
                         }
                     }
-                }
+                },
             )
         }
 
@@ -181,26 +188,28 @@ private fun AptiNaijaNavHost(
             ResultsScreen(
                 onBack = { navController.popBackStack() },
                 onTryAgain = { attempt ->
-                    val setupRoute = if (attempt.mode == AttemptMode.RANDOM_QUIZ) {
-                        RandomQuizSetupRoute(questionCount = attempt.totalQuestions)
-                    } else {
-                        TestSetupRoute(
-                            mode = attempt.mode.name,
-                            company = attempt.company,
-                            section = attempt.section,
-                            templateId = attempt.templateId,
-                            questionCount = when (attempt.mode) {
-                                AttemptMode.MOCK -> null
-                                else -> attempt.totalQuestions
-                            }
-                        )
-                    }
+                    val setupRoute =
+                        if (attempt.mode == AttemptMode.RANDOM_QUIZ) {
+                            RandomQuizSetupRoute(questionCount = attempt.totalQuestions)
+                        } else {
+                            TestSetupRoute(
+                                mode = attempt.mode.name,
+                                company = attempt.company,
+                                section = attempt.section,
+                                templateId = attempt.templateId,
+                                questionCount =
+                                    when (attempt.mode) {
+                                        AttemptMode.MOCK -> null
+                                        else -> attempt.totalQuestions
+                                    },
+                            )
+                        }
                     navController.navigate(setupRoute) {
                         // Drop the finished result so back never returns to a stale attempt.
                         popUpTo<ResultsRoute> { inclusive = true }
                     }
                 },
-                onReview = { attemptId -> navController.navigate(ReviewRoute(attemptId)) }
+                onReview = { attemptId -> navController.navigate(ReviewRoute(attemptId)) },
             )
         }
 
@@ -213,7 +222,7 @@ private fun AptiNaijaNavHost(
                 onRetest = { attemptId ->
                     navController.navigate(TestRoute(attemptId, hideTryAgain = true))
                 },
-                onStartPractice = { navController.navigateToTopLevel(CompaniesRoute) }
+                onStartPractice = { navController.navigateToTopLevel(CompaniesRoute) },
             )
         }
 
@@ -223,14 +232,14 @@ private fun AptiNaijaNavHost(
                 onRetest = { attemptId ->
                     navController.navigate(TestRoute(attemptId, hideTryAgain = true))
                 },
-                onStartPractice = { navController.navigateToTopLevel(CompaniesRoute) }
+                onStartPractice = { navController.navigateToTopLevel(CompaniesRoute) },
             )
         }
 
         composable<HistoryRoute> {
             HistoryScreen(
                 onStartPractice = { navController.navigateToTopLevel(CompaniesRoute) },
-                onAttempt = { attemptId -> navController.navigate(ResultsRoute(attemptId)) }
+                onAttempt = { attemptId -> navController.navigate(ResultsRoute(attemptId)) },
             )
         }
 

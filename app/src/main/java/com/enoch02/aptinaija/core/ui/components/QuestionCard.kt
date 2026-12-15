@@ -36,7 +36,7 @@ internal data class QuestionOption(
     val text: String,
     val value: Int,
     val selected: Boolean,
-    val reveal: AnswerReveal? = null
+    val reveal: AnswerReveal? = null,
 )
 
 @Composable
@@ -49,17 +49,17 @@ internal fun QuestionCard(
     modifier: Modifier = Modifier,
     interactive: Boolean = true,
     testTagPrefix: String = "test",
-    footer: (@Composable () -> Unit)? = null
+    footer: (@Composable () -> Unit)? = null,
 ) {
     Column(
         modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+        verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         Text(
             text = meta,
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.testTag("${testTagPrefix}_meta")
+            modifier = Modifier.testTag("${testTagPrefix}_meta"),
         )
 
         if (passage != null) {
@@ -69,14 +69,15 @@ internal fun QuestionCard(
         Text(
             text = stem,
             style = stemStyle(stem),
-            modifier = Modifier.testTag("${testTagPrefix}_stem")
+            modifier = Modifier.testTag("${testTagPrefix}_stem"),
         )
 
         Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .testTag("${testTagPrefix}_options"),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .testTag("${testTagPrefix}_options"),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             options.forEachIndexed { index, option ->
                 AnswerOptionRow(
@@ -86,7 +87,7 @@ internal fun QuestionCard(
                     reveal = option.reveal,
                     interactive = interactive,
                     onClick = { onSelectOption(option.value) },
-                    modifier = Modifier.testTag("${testTagPrefix}_option_$index")
+                    modifier = Modifier.testTag("${testTagPrefix}_option_$index"),
                 )
             }
         }
@@ -96,38 +97,44 @@ internal fun QuestionCard(
 }
 
 @Composable
-private fun PassageBlock(passage: String, testTagPrefix: String) {
+private fun PassageBlock(
+    passage: String,
+    testTagPrefix: String,
+) {
     var expanded by rememberSaveable(passage) { mutableStateOf(false) }
 
     Surface(
-        modifier = Modifier
-            .fillMaxWidth()
-            .testTag("${testTagPrefix}_passage"),
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .testTag("${testTagPrefix}_passage"),
         shape = MaterialTheme.shapes.medium,
-        color = MaterialTheme.colorScheme.surfaceContainerLow
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
     ) {
         Column {
-            val passageState = stringResource(
-                if (expanded) R.string.passage_expanded else R.string.passage_collapsed
-            )
+            val passageState =
+                stringResource(
+                    if (expanded) R.string.passage_expanded else R.string.passage_collapsed,
+                )
             Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clickable { expanded = !expanded }
-                    .heightIn(min = 48.dp)
-                    .padding(horizontal = 16.dp, vertical = 12.dp)
-                    .semantics { stateDescription = passageState },
-                verticalAlignment = Alignment.CenterVertically
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .clickable { expanded = !expanded }
+                        .heightIn(min = 48.dp)
+                        .padding(horizontal = 16.dp, vertical = 12.dp)
+                        .semantics { stateDescription = passageState },
+                verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(
                     text = stringResource(R.string.reading_passage),
                     style = MaterialTheme.typography.titleSmall,
-                    modifier = Modifier.weight(1f)
+                    modifier = Modifier.weight(1f),
                 )
                 Icon(
                     imageVector = if (expanded) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
                     contentDescription = null,
-                    modifier = Modifier.size(20.dp)
+                    modifier = Modifier.size(20.dp),
                 )
             }
 
@@ -136,10 +143,11 @@ private fun PassageBlock(passage: String, testTagPrefix: String) {
                     text = passage,
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(start = 16.dp, end = 16.dp, bottom = 16.dp)
-                        .testTag("${testTagPrefix}_passage_body")
+                    modifier =
+                        Modifier
+                            .fillMaxWidth()
+                            .padding(start = 16.dp, end = 16.dp, bottom = 16.dp)
+                            .testTag("${testTagPrefix}_passage_body"),
                 )
             }
         }
@@ -148,10 +156,11 @@ private fun PassageBlock(passage: String, testTagPrefix: String) {
 
 @Composable
 private fun stemStyle(stem: String): TextStyle {
-    val base = if (stem.length <= 160) {
-        MaterialTheme.typography.titleLarge
-    } else {
-        MaterialTheme.typography.titleMedium
-    }
+    val base =
+        if (stem.length <= 160) {
+            MaterialTheme.typography.titleLarge
+        } else {
+            MaterialTheme.typography.titleMedium
+        }
     return base.copy(fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface)
 }

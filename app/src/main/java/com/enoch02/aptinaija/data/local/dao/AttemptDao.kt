@@ -24,24 +24,23 @@ data class AttemptItemRow(
     val passage: String?,
     val sourceUrl: String?,
     val tagsJson: String,
-    val status: String
+    val status: String,
 )
 
 data class SectionScoreRow(
     val section: String,
     val total: Int,
-    val correct: Long
+    val correct: Long,
 )
 
 data class SectionWeaknessRow(
     val section: String,
     val wrong: Long,
-    val total: Int
+    val total: Int,
 )
 
 @Dao
 interface AttemptDao {
-
     @Insert
     suspend fun insertAttempt(attempt: AttemptEntity)
 
@@ -58,7 +57,7 @@ interface AttemptDao {
         INNER JOIN questions q ON q.id = aq.questionId
         WHERE aq.attemptId = :attemptId
         ORDER BY aq.position
-        """
+        """,
     )
     suspend fun items(attemptId: String): List<AttemptItemRow>
 
@@ -71,7 +70,7 @@ interface AttemptDao {
         WHERE status = 'COMPLETED'
         ORDER BY completedAt DESC
         LIMIT 1
-        """
+        """,
     )
     fun observeLastCompleted(): Flow<AttemptEntity?>
 
@@ -82,7 +81,7 @@ interface AttemptDao {
         WHERE attemptId = :attemptId
         GROUP BY section
         ORDER BY MIN(position)
-        """
+        """,
     )
     suspend fun sectionScores(attemptId: String): List<SectionScoreRow>
 
@@ -97,7 +96,7 @@ interface AttemptDao {
         GROUP BY aq.section
         ORDER BY wrong DESC
         LIMIT :limit
-        """
+        """,
     )
     fun observeWeakSections(limit: Int): Flow<List<SectionWeaknessRow>>
 
@@ -106,27 +105,34 @@ interface AttemptDao {
         UPDATE attempt_questions
         SET selectedOption = :selectedOption, isCorrect = :isCorrect, answeredAt = :answeredAt
         WHERE attemptId = :attemptId AND position = :position
-        """
+        """,
     )
     suspend fun recordAnswer(
         attemptId: String,
         position: Int,
         selectedOption: Int,
         isCorrect: Boolean,
-        answeredAt: Long
+        answeredAt: Long,
     )
 
     @Query(
-        "SELECT questionId FROM attempt_questions WHERE attemptId = :attemptId AND position = :position"
+        "SELECT questionId FROM attempt_questions WHERE attemptId = :attemptId AND position = :position",
     )
-    suspend fun questionIdAt(attemptId: String, position: Int): String?
+    suspend fun questionIdAt(
+        attemptId: String,
+        position: Int,
+    ): String?
 
     @Query(
         """
         UPDATE attempts
         SET status = 'COMPLETED', correctCount = :correctCount, completedAt = :completedAt
         WHERE id = :attemptId
-        """
+        """,
     )
-    suspend fun complete(attemptId: String, correctCount: Int, completedAt: Long)
+    suspend fun complete(
+        attemptId: String,
+        correctCount: Int,
+        completedAt: Long,
+    )
 }
