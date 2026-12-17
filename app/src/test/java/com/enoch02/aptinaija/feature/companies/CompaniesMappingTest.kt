@@ -8,7 +8,6 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class CompaniesMappingTest {
-
     @Test
     fun buildCompanyItems_groupsTemplatesByCompany() {
         val items = buildCompanyItems(sampleTemplates())
@@ -16,7 +15,7 @@ class CompaniesMappingTest {
         assertEquals(2, items.size)
         assertEquals(
             listOf("Cross-industry (Dragnet clients)", "UBA"),
-            items.map { it.company }
+            items.map { it.company },
         )
         assertEquals(listOf("DRAGNET", "UBA"), items.map { it.companyId })
 
@@ -27,7 +26,7 @@ class CompaniesMappingTest {
         assertEquals(setOf("In-house / MS Forms"), uba.providers)
         assertEquals(
             setOf("Numerical Reasoning", "Verbal Reasoning", "Logical Reasoning"),
-            uba.sections
+            uba.sections,
         )
 
         val dragnet = items.single { it.company.startsWith("Cross-industry") }
@@ -40,12 +39,13 @@ class CompaniesMappingTest {
 
     @Test
     fun buildCompanyItems_groupsCompanyIdsIgnoringCase() {
-        val items = buildCompanyItems(
-            listOf(
-                template("one", "UBA", "UBA", "In-house", "Numerical Reasoning" to (10 to 10)),
-                template("two", "uba", "uba", "In-house", "Verbal Reasoning" to (5 to 5))
+        val items =
+            buildCompanyItems(
+                listOf(
+                    template("one", "UBA", "UBA", "In-house", "Numerical Reasoning" to (10 to 10)),
+                    template("two", "uba", "uba", "In-house", "Verbal Reasoning" to (5 to 5)),
+                ),
             )
-        )
 
         assertEquals(1, items.size)
         assertEquals(2, items.single().templateCount)
@@ -69,13 +69,13 @@ class CompaniesMappingTest {
                 "Abstract Reasoning",
                 "Logical Reasoning",
                 "Numerical Reasoning",
-                "Verbal Reasoning"
+                "Verbal Reasoning",
             ),
-            sectionOptions(templates)
+            sectionOptions(templates),
         )
         assertEquals(
             listOf("Dragnet", "In-house / MS Forms"),
-            providerOptions(templates)
+            providerOptions(templates),
         )
     }
 
@@ -87,15 +87,15 @@ class CompaniesMappingTest {
             listOf("Cross-industry (Dragnet clients)"),
             filterCompanies(
                 items,
-                CompaniesFilters(sections = setOf("Abstract Reasoning"))
-            ).map { it.company }
+                CompaniesFilters(sections = setOf("Abstract Reasoning")),
+            ).map { it.company },
         )
         assertEquals(
             listOf("UBA"),
             filterCompanies(
                 items,
-                CompaniesFilters(providers = setOf("In-house / MS Forms"))
-            ).map { it.company }
+                CompaniesFilters(providers = setOf("In-house / MS Forms")),
+            ).map { it.company },
         )
         assertEquals(
             listOf("Cross-industry (Dragnet clients)"),
@@ -103,43 +103,44 @@ class CompaniesMappingTest {
                 items,
                 CompaniesFilters(
                     sections = setOf("Verbal Reasoning"),
-                    providers = setOf("Dragnet")
-                )
-            ).map { it.company }
+                    providers = setOf("Dragnet"),
+                ),
+            ).map { it.company },
         )
         assertTrue(
             filterCompanies(
                 items,
-                CompaniesFilters(sections = setOf("Banking Awareness"))
-            ).isEmpty()
+                CompaniesFilters(sections = setOf("Banking Awareness")),
+            ).isEmpty(),
         )
     }
 
     @Test
     fun filterCompanies_usesOrWithinEachCategoryAndAndAcrossCategories() {
-        val items = buildCompanyItems(
-            listOf(
-                template("alpha", "ALPHA", "Alpha", "Provider A", "Numerical Reasoning" to (1 to 1)),
-                template("beta", "BETA", "Beta", "Provider B", "Logical Reasoning" to (1 to 1)),
-                template("gamma", "GAMMA", "Gamma", "Provider A", "Verbal Reasoning" to (1 to 1))
+        val items =
+            buildCompanyItems(
+                listOf(
+                    template("alpha", "ALPHA", "Alpha", "Provider A", "Numerical Reasoning" to (1 to 1)),
+                    template("beta", "BETA", "Beta", "Provider B", "Logical Reasoning" to (1 to 1)),
+                    template("gamma", "GAMMA", "Gamma", "Provider A", "Verbal Reasoning" to (1 to 1)),
+                ),
             )
-        )
 
         assertEquals(
             listOf("Alpha", "Beta"),
             filterCompanies(
                 items,
                 CompaniesFilters(
-                    sections = setOf("Numerical Reasoning", "Logical Reasoning")
-                )
-            ).map { it.company }
+                    sections = setOf("Numerical Reasoning", "Logical Reasoning"),
+                ),
+            ).map { it.company },
         )
         assertEquals(
             listOf("Alpha", "Beta", "Gamma"),
             filterCompanies(
                 items,
-                CompaniesFilters(providers = setOf("Provider A", "Provider B"))
-            ).map { it.company }
+                CompaniesFilters(providers = setOf("Provider A", "Provider B")),
+            ).map { it.company },
         )
         assertEquals(
             listOf("Alpha", "Gamma"),
@@ -147,46 +148,47 @@ class CompaniesMappingTest {
                 items,
                 CompaniesFilters(
                     sections = setOf("Numerical Reasoning", "Verbal Reasoning"),
-                    providers = setOf("Provider A")
-                )
-            ).map { it.company }
+                    providers = setOf("Provider A"),
+                ),
+            ).map { it.company },
         )
     }
 
-    private fun sampleTemplates() = listOf(
-        template(
-            id = "UBA_GMAP",
-            companyId = "UBA",
-            company = "UBA",
-            provider = "In-house / MS Forms",
-            "Numerical Reasoning" to (22 to 25),
-            "Verbal Reasoning" to (22 to 25),
-            "Logical Reasoning" to (20 to 25)
-        ),
-        template(
-            id = "DRAGNET_ONLINE",
-            companyId = "DRAGNET",
-            company = "Cross-industry (Dragnet clients)",
-            provider = "Dragnet",
-            "Logical Reasoning" to (20 to 20)
-        ),
-        template(
-            id = "DRAGNET_FULL",
-            companyId = "DRAGNET",
-            company = "Cross-industry (Dragnet clients)",
-            provider = "Dragnet",
-            "Numerical Reasoning" to (25 to 25),
-            "Verbal Reasoning" to (25 to 25),
-            "Abstract Reasoning" to (25 to 25)
+    private fun sampleTemplates() =
+        listOf(
+            template(
+                id = "UBA_GMAP",
+                companyId = "UBA",
+                company = "UBA",
+                provider = "In-house / MS Forms",
+                "Numerical Reasoning" to (22 to 25),
+                "Verbal Reasoning" to (22 to 25),
+                "Logical Reasoning" to (20 to 25),
+            ),
+            template(
+                id = "DRAGNET_ONLINE",
+                companyId = "DRAGNET",
+                company = "Cross-industry (Dragnet clients)",
+                provider = "Dragnet",
+                "Logical Reasoning" to (20 to 20),
+            ),
+            template(
+                id = "DRAGNET_FULL",
+                companyId = "DRAGNET",
+                company = "Cross-industry (Dragnet clients)",
+                provider = "Dragnet",
+                "Numerical Reasoning" to (25 to 25),
+                "Verbal Reasoning" to (25 to 25),
+                "Abstract Reasoning" to (25 to 25),
+            ),
         )
-    )
 
     private fun template(
         id: String,
         companyId: String,
         company: String,
         provider: String,
-        vararg sections: Pair<String, Pair<Int, Int>>
+        vararg sections: Pair<String, Pair<Int, Int>>,
     ) = TestTemplate(
         id = id,
         title = id,
@@ -195,12 +197,13 @@ class CompaniesMappingTest {
         provider = provider,
         sourceUrl = null,
         defaults = TestDefaults(),
-        sections = sections.map { (section, values) ->
-            TemplateSection(
-                section = section,
-                questionCount = values.first,
-                minutes = values.second
-            )
-        }
+        sections =
+            sections.map { (section, values) ->
+                TemplateSection(
+                    section = section,
+                    questionCount = values.first,
+                    minutes = values.second,
+                )
+            },
     )
 }

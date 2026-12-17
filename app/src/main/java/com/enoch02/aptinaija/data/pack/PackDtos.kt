@@ -4,15 +4,16 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
-val AppJson = Json {
-    ignoreUnknownKeys = true
-    encodeDefaults = true
-}
+val AppJson =
+    Json {
+        ignoreUnknownKeys = true
+        encodeDefaults = true
+    }
 
 @Serializable
 data class QuestionPackDto(
     @SerialName("schema_version") val schemaVersion: Int,
-    val questions: List<QuestionDto>
+    val questions: List<QuestionDto>,
 )
 
 @Serializable
@@ -28,14 +29,14 @@ data class QuestionDto(
     val passage: String? = null,
     val source: String? = null,
     val tags: List<String> = emptyList(),
-    val status: String = "draft"
+    val status: String = "draft",
 )
 
 @Serializable
 data class TemplatesPackDto(
     @SerialName("schema_version") val schemaVersion: Int,
     val defaults: TemplateFlagsDto = TemplateFlagsDto(),
-    val templates: Map<String, TemplateDto> = emptyMap()
+    val templates: Map<String, TemplateDto> = emptyMap(),
 )
 
 @Serializable
@@ -43,7 +44,7 @@ data class TemplateFlagsDto(
     val shuffle: Boolean = true,
     @SerialName("feedback_during") val feedbackDuring: Boolean = false,
     @SerialName("auto_submit") val autoSubmit: Boolean = true,
-    val pause: Boolean = false
+    val pause: Boolean = false,
 )
 
 @Serializable
@@ -53,12 +54,12 @@ data class TemplateDto(
     val company: String,
     val provider: String,
     val sections: List<TemplateSectionDto>,
-    val source: String? = null
+    val source: String? = null,
 )
 
 @Serializable
 data class TemplateSectionDto(
     val section: String,
     val count: Int,
-    val minutes: Int
+    val minutes: Int,
 )

@@ -8,35 +8,36 @@ import com.enoch02.aptinaija.domain.model.PackImportState
 import com.enoch02.aptinaija.domain.model.Question
 import com.enoch02.aptinaija.domain.model.SectionSummary
 import com.enoch02.aptinaija.domain.repository.QuestionRepository
-import javax.inject.Inject
-import javax.inject.Singleton
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.map
+import javax.inject.Inject
+import javax.inject.Singleton
 
 @Singleton
-class QuestionRepositoryImpl @Inject constructor(
-    private val questionDao: QuestionDao,
-    private val importer: QuestionPackImporter
-) : QuestionRepository {
+class QuestionRepositoryImpl
+    @Inject
+    constructor(
+        private val questionDao: QuestionDao,
+        private val importer: QuestionPackImporter,
+    ) : QuestionRepository {
+        override val packImportState: StateFlow<PackImportState> = importer.state
 
-    override val packImportState: StateFlow<PackImportState> = importer.state
+        override suspend fun ensurePackImported() = importer.importIfNeeded()
 
-    override suspend fun ensurePackImported() = importer.importIfNeeded()
+        override fun observeCompanies(): Flow<List<CompanySummary>> =
+            questionDao.observeCompanyCounts().map { rows ->
+                rows.map { CompanySummary(company = it.company, questionCount = it.questionCount) }
+            }
 
-    override fun observeCompanies(): Flow<List<CompanySummary>> =
-        questionDao.observeCompanyCounts().map { rows ->
-            rows.map { CompanySummary(company = it.company, questionCount = it.questionCount) }
-        }
+        override fun observeSections(company: String): Flow<List<SectionSummary>> =
+            questionDao.observeSectionCounts(company).map { rows ->
+                rows.map { SectionSummary(section = it.section, questionCount = it.questionCount) }
+            }
 
-    override fun observeSections(company: String): Flow<List<SectionSummary>> =
-        questionDao.observeSectionCounts(company).map { rows ->
-            rows.map { SectionSummary(section = it.section, questionCount = it.questionCount) }
-        }
-
-    override suspend fun randomQuestions(
-        company: String?,
-        section: String?,
-        limit: Int
-    ): List<Question> = questionDao.random(company, section, limit).map { it.toDomain() }
-}
+        override suspend fun randomQuestions(
+            company: String?,
+            section: String?,
+            limit: Int,
+        ): List<Question> = questionDao.random(company, section, limit).map { it.toDomain() }
+    }

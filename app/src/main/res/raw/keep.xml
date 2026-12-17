@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The font license ships in the APK for OFL compliance but has no code reference. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/ibm_plex_sans_ofl" />

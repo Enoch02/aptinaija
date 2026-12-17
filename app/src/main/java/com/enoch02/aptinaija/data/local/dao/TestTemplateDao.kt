@@ -15,12 +15,11 @@ import kotlinx.coroutines.flow.Flow
 data class TestTemplateWithSections(
     @Embedded val template: TestTemplateEntity,
     @Relation(parentColumn = "id", entityColumn = "templateId")
-    val sections: List<TemplateSectionEntity>
+    val sections: List<TemplateSectionEntity>,
 )
 
 @Dao
 interface TestTemplateDao {
-
     @Transaction
     @Query("SELECT * FROM test_templates ORDER BY title")
     fun observeAll(): Flow<List<TestTemplateWithSections>>
@@ -44,7 +43,6 @@ interface TestTemplateDao {
 
 @Dao
 interface PackMetadataDao {
-
     @Query("SELECT * FROM pack_metadata WHERE id = 1")
     suspend fun get(): PackMetadataEntity?
 

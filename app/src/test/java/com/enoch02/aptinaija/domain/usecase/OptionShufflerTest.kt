@@ -7,7 +7,6 @@ import org.junit.Assert.assertNotEquals
 import org.junit.Test
 
 class OptionShufflerTest {
-
     private val shuffler = OptionShuffler()
 
     @Test
@@ -31,21 +30,23 @@ class OptionShufflerTest {
 
     @Test
     fun `positional options keep their authored order`() {
-        val question = question(
-            options = listOf("10", "20", "All of the above", "None of the above")
-        )
+        val question =
+            question(
+                options = listOf("10", "20", "All of the above", "None of the above"),
+            )
 
         assertEquals(listOf(0, 1, 2, 3), shuffler.orderFor(seed = 7L, question = question))
     }
 
-    private fun question(options: List<String>) = Question(
-        id = "UBA-NUM-0001",
-        company = "UBA",
-        section = "Numerical Reasoning",
-        difficulty = Difficulty.EASY,
-        stem = "Sample stem",
-        options = options,
-        answerIndex = 0,
-        explanation = "Sample explanation"
-    )
+    private fun question(options: List<String>) =
+        Question(
+            id = "UBA-NUM-0001",
+            company = "UBA",
+            section = "Numerical Reasoning",
+            difficulty = Difficulty.EASY,
+            stem = "Sample stem",
+            options = options,
+            answerIndex = 0,
+            explanation = "Sample explanation",
+        )
 }

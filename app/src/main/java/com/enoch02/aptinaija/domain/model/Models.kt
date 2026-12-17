@@ -1,11 +1,13 @@
 package com.enoch02.aptinaija.domain.model
 
 enum class Difficulty {
-    EASY, MEDIUM, HARD;
+    EASY,
+    MEDIUM,
+    HARD,
+    ;
 
     companion object {
-        fun fromRaw(value: String): Difficulty =
-            entries.firstOrNull { it.name.equals(value, ignoreCase = true) } ?: MEDIUM
+        fun fromRaw(value: String): Difficulty = entries.firstOrNull { it.name.equals(value, ignoreCase = true) } ?: MEDIUM
     }
 }
 
@@ -25,20 +27,20 @@ data class Question(
     val passage: String? = null,
     val sourceUrl: String? = null,
     val tags: List<String> = emptyList(),
-    val status: String = "published"
+    val status: String = "published",
 )
 
 data class TestDefaults(
     val shuffle: Boolean = true,
     val feedbackDuring: Boolean = false,
     val autoSubmit: Boolean = true,
-    val pause: Boolean = false
+    val pause: Boolean = false,
 )
 
 data class TemplateSection(
     val section: String,
     val questionCount: Int,
-    val minutes: Int
+    val minutes: Int,
 )
 
 data class TestTemplate(
@@ -49,7 +51,7 @@ data class TestTemplate(
     val provider: String,
     val sourceUrl: String?,
     val defaults: TestDefaults,
-    val sections: List<TemplateSection>
+    val sections: List<TemplateSection>,
 )
 
 data class Attempt(
@@ -63,7 +65,7 @@ data class Attempt(
     val deadlineAt: Long?,
     val totalQuestions: Int,
     val correctCount: Int,
-    val status: AttemptStatus
+    val status: AttemptStatus,
 ) {
     val percent: Int
         get() = if (totalQuestions == 0) 0 else (correctCount * 100) / totalQuestions
@@ -74,18 +76,18 @@ data class AttemptItem(
     val question: Question,
     val optionOrder: List<Int>,
     val selectedOption: Int? = null,
-    val isCorrect: Boolean? = null
+    val isCorrect: Boolean? = null,
 )
 
 data class AttemptSession(
     val attempt: Attempt,
-    val items: List<AttemptItem>
+    val items: List<AttemptItem>,
 )
 
 data class SectionScore(
     val section: String,
     val total: Int,
-    val correct: Int
+    val correct: Int,
 ) {
     val percent: Int
         get() = if (total == 0) 0 else (correct * 100) / total
@@ -98,7 +100,7 @@ data class ScoreSummary(
     val percent: Int,
     val sections: List<SectionScore>,
     val timeUsedSeconds: Long,
-    val passMarkPercent: Int
+    val passMarkPercent: Int,
 ) {
     val passed: Boolean
         get() = percent >= passMarkPercent
@@ -106,26 +108,28 @@ data class ScoreSummary(
 
 data class CompanySummary(
     val company: String,
-    val questionCount: Int
+    val questionCount: Int,
 )
 
 data class SectionSummary(
     val section: String,
-    val questionCount: Int
+    val questionCount: Int,
 )
 
 data class SectionWeakness(
     val section: String,
     val wrong: Int,
-    val total: Int
+    val total: Int,
 )
 
 enum class AppThemeMode {
-    LIGHT, DARK, AUTO;
+    LIGHT,
+    DARK,
+    AUTO,
+    ;
 
     companion object {
-        fun fromRaw(value: String): AppThemeMode =
-            entries.firstOrNull { it.name.equals(value, ignoreCase = true) } ?: AUTO
+        fun fromRaw(value: String): AppThemeMode = entries.firstOrNull { it.name.equals(value, ignoreCase = true) } ?: AUTO
     }
 }
 
@@ -154,7 +158,7 @@ data class AppSettings(
     val shuffleQuestions: Boolean = true,
     val shuffleOptions: Boolean = true,
     val defaultQuestionCount: Int = QuestionCount.DEFAULT,
-    val passMarkPercent: Int = PassMark.DEFAULT
+    val passMarkPercent: Int = PassMark.DEFAULT,
 )
 
 /**
@@ -165,6 +169,5 @@ object FontSize {
     val SCALES = listOf(0.85f, 0.95f, 1.00f, 1.15f, 1.30f)
     val DEFAULT = 1.00f
 
-    fun normalize(value: Float): Float =
-        SCALES.minByOrNull { kotlin.math.abs(it - value) } ?: DEFAULT
+    fun normalize(value: Float): Float = SCALES.minByOrNull { kotlin.math.abs(it - value) } ?: DEFAULT
 }

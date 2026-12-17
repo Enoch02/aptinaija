@@ -17,7 +17,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class PackImportContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -26,7 +25,8 @@ class PackImportContentTest {
         setContent(PackImportState.Importing(0.4f))
 
         composeRule.onNodeWithText("Loading question bank").assertIsDisplayed()
-        composeRule.onNodeWithTag("test_pack_import_progress")
+        composeRule
+            .onNodeWithTag("test_pack_import_progress")
             .assertRangeInfoEquals(ProgressBarRangeInfo(0.4f, 0f..1f))
         composeRule.onNodeWithText("Loading questions… 40%").assertIsDisplayed()
         composeRule.onNodeWithTag("test_pack_import_retry").assertDoesNotExist()
@@ -36,7 +36,8 @@ class PackImportContentTest {
     fun idle_showsZeroProgress() {
         setContent(PackImportState.Idle)
 
-        composeRule.onNodeWithTag("test_pack_import_progress")
+        composeRule
+            .onNodeWithTag("test_pack_import_progress")
             .assertRangeInfoEquals(ProgressBarRangeInfo(0f, 0f..1f))
         composeRule.onNodeWithText("Loading questions… 0%").assertIsDisplayed()
     }
@@ -48,9 +49,10 @@ class PackImportContentTest {
 
         composeRule.onNodeWithText("Couldn’t load the question bank").assertIsDisplayed()
         composeRule.onNodeWithTag("test_pack_import_error").assertIsDisplayed()
-        composeRule.onNodeWithText(
-            "The bundled question pack couldn’t be read. Try again. If this keeps happening, reinstall the app."
-        ).assertIsDisplayed()
+        composeRule
+            .onNodeWithText(
+                "The bundled question pack couldn’t be read. Try again. If this keeps happening, reinstall the app.",
+            ).assertIsDisplayed()
         composeRule.onNodeWithTag("test_pack_import_retry").performClick()
 
         composeRule.runOnIdle {
@@ -60,7 +62,7 @@ class PackImportContentTest {
 
     private fun setContent(
         state: PackImportState,
-        onRetry: () -> Unit = {}
+        onRetry: () -> Unit = {},
     ) {
         composeRule.setContent {
             AptiNaijaTheme(darkTheme = false) {

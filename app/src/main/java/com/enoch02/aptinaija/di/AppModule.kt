@@ -28,26 +28,29 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
-import javax.inject.Singleton
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
+import javax.inject.Singleton
 
 @Module
 @InstallIn(SingletonComponent::class)
 object DatabaseModule {
-
-    private val MIGRATION_1_2 = object : Migration(1, 2) {
-        override fun migrate(db: SupportSQLiteDatabase) {
-            db.execSQL(
-                "ALTER TABLE test_templates ADD COLUMN companyId TEXT NOT NULL DEFAULT ''"
-            )
+    private val MIGRATION_1_2 =
+        object : Migration(1, 2) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(
+                    "ALTER TABLE test_templates ADD COLUMN companyId TEXT NOT NULL DEFAULT ''",
+                )
+            }
         }
-    }
 
     @Provides
     @Singleton
-    fun database(@ApplicationContext context: Context): AptiNaijaDatabase =
-        Room.databaseBuilder(context, AptiNaijaDatabase::class.java, "aptinaija.db")
+    fun database(
+        @ApplicationContext context: Context,
+    ): AptiNaijaDatabase =
+        Room
+            .databaseBuilder(context, AptiNaijaDatabase::class.java, "aptinaija.db")
             .addMigrations(MIGRATION_1_2)
             .build()
 
@@ -77,7 +80,6 @@ object DatabaseModule {
 @Module
 @InstallIn(SingletonComponent::class)
 abstract class RepositoryModule {
-
     @Binds
     @Singleton
     abstract fun questionRepository(impl: QuestionRepositoryImpl): QuestionRepository

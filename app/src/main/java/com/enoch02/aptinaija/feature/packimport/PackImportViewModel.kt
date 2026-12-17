@@ -5,24 +5,25 @@ import androidx.lifecycle.viewModelScope
 import com.enoch02.aptinaija.domain.model.PackImportState
 import com.enoch02.aptinaija.domain.repository.QuestionRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
-import javax.inject.Inject
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
+import javax.inject.Inject
 
 @HiltViewModel
-class PackImportViewModel @Inject constructor(
-    private val questions: QuestionRepository
-) : ViewModel() {
+class PackImportViewModel
+    @Inject
+    constructor(
+        private val questions: QuestionRepository,
+    ) : ViewModel() {
+        val state: StateFlow<PackImportState> = questions.packImportState
 
-    val state: StateFlow<PackImportState> = questions.packImportState
+        init {
+            retry()
+        }
 
-    init {
-        retry()
-    }
-
-    fun retry() {
-        viewModelScope.launch {
-            runCatching { questions.ensurePackImported() }
+        fun retry() {
+            viewModelScope.launch {
+                runCatching { questions.ensurePackImported() }
+            }
         }
     }
-}

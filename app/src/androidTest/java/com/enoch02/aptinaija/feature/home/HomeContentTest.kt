@@ -29,7 +29,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class HomeContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -39,7 +38,8 @@ class HomeContentTest {
 
         composeRule.onNodeWithText("Last score").assertIsDisplayed()
         composeRule.onNodeWithText("No completed attempts yet").assertIsDisplayed()
-        composeRule.onNodeWithText("Answer some questions to see your weakest sections.")
+        composeRule
+            .onNodeWithText("Answer some questions to see your weakest sections.")
             .assertIsDisplayed()
         composeRule.onNodeWithTag("home_ad_slot").assertIsDisplayed()
     }
@@ -63,9 +63,11 @@ class HomeContentTest {
         composeRule.onNodeWithText("54%").assertIsDisplayed()
         composeRule.onNodeWithText("Data Interpretation").assertIsDisplayed()
         composeRule.onNodeWithText("60%").assertIsDisplayed()
-        composeRule.onNodeWithTag("home_progress_Numerical Reasoning")
+        composeRule
+            .onNodeWithTag("home_progress_Numerical Reasoning")
             .assertRangeInfoEquals(ProgressBarRangeInfo(0.54f, 0f..1f))
-        composeRule.onNodeWithTag("home_progress_Data Interpretation")
+        composeRule
+            .onNodeWithTag("home_progress_Data Interpretation")
             .assertRangeInfoEquals(ProgressBarRangeInfo(0.60f, 0f..1f))
     }
 
@@ -84,7 +86,7 @@ class HomeContentTest {
         setHome(
             state = HomeUiState(loading = false),
             onStartPractice = { startPractice = true },
-            onStartRandomQuiz = { startRandomQuiz = true }
+            onStartRandomQuiz = { startRandomQuiz = true },
         )
 
         composeRule.onNodeWithText("Start practice").performClick()
@@ -100,17 +102,19 @@ class HomeContentTest {
     fun drillThis_invokesCallbackWithSection() {
         var drilledSection: String? = null
         setHome(
-            state = HomeUiState(
-                loading = false,
-                weakSections = listOf(
-                    SectionWeakness(
-                        section = "Numerical Reasoning",
-                        wrong = 10,
-                        total = 22
-                    )
-                )
-            ),
-            onDrillSection = { drilledSection = it }
+            state =
+                HomeUiState(
+                    loading = false,
+                    weakSections =
+                        listOf(
+                            SectionWeakness(
+                                section = "Numerical Reasoning",
+                                wrong = 10,
+                                total = 22,
+                            ),
+                        ),
+                ),
+            onDrillSection = { drilledSection = it },
         )
 
         composeRule.onNodeWithTag("home_drill_Numerical Reasoning").performClick()
@@ -125,7 +129,7 @@ class HomeContentTest {
         var dismissed = false
         setHome(
             HomeUiState(loading = false, error = "Could not start the drill."),
-            onErrorDismissed = { dismissed = true }
+            onErrorDismissed = { dismissed = true },
         )
 
         composeRule.onNodeWithText("Could not start the drill.").assertIsDisplayed()
@@ -148,10 +152,11 @@ class HomeContentTest {
         var openedAttemptId: String? = null
         setHome(
             state = populatedState(),
-            onOpenLastResult = { openedAttemptId = it }
+            onOpenLastResult = { openedAttemptId = it },
         )
 
-        composeRule.onNodeWithTag("home_last_score")
+        composeRule
+            .onNodeWithTag("home_last_score")
             .assertHasClickAction()
             .performClick()
 
@@ -165,7 +170,7 @@ class HomeContentTest {
         setHome(HomeUiState(loading = false))
 
         composeRule.onNodeWithTag("home_last_score").assert(
-            SemanticsMatcher.keyNotDefined(SemanticsActions.OnClick)
+            SemanticsMatcher.keyNotDefined(SemanticsActions.OnClick),
         )
     }
 
@@ -173,10 +178,12 @@ class HomeContentTest {
     fun largeFontScale_keepsContentReachableByScrolling() {
         setHome(populatedState(), fontScale = 2f)
 
-        composeRule.onNodeWithText("Start practice")
+        composeRule
+            .onNodeWithText("Start practice")
             .performScrollTo()
             .assertIsDisplayed()
-        composeRule.onNodeWithTag("home_drill_Numerical Reasoning")
+        composeRule
+            .onNodeWithTag("home_drill_Numerical Reasoning")
             .performScrollTo()
             .assertIsDisplayed()
         composeRule.onNodeWithTag("home_ad_slot").assertIsDisplayed()
@@ -189,7 +196,7 @@ class HomeContentTest {
         onDrillSection: (String) -> Unit = {},
         onOpenLastResult: (String) -> Unit = {},
         onErrorDismissed: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -199,51 +206,55 @@ class HomeContentTest {
                     onStartRandomQuiz = onStartRandomQuiz,
                     onDrillSection = onDrillSection,
                     onOpenLastResult = onOpenLastResult,
-                    onErrorDismissed = onErrorDismissed
+                    onErrorDismissed = onErrorDismissed,
                 )
             }
         }
     }
 
-    private fun populatedState(correctCount: Int = 78) = HomeUiState(
-        loading = false,
-        lastAttempt = Attempt(
-            id = "attempt-1",
-            templateId = "UBA_GMAP",
-            mode = AttemptMode.MOCK,
-            company = "UBA",
-            section = null,
-            startedAt = 0L,
-            completedAt = 4_092_000L,
-            deadlineAt = null,
-            totalQuestions = 100,
-            correctCount = correctCount,
-            status = AttemptStatus.COMPLETED
-        ),
-        weakSections = listOf(
-            SectionWeakness(
-                section = "Numerical Reasoning",
-                wrong = 10,
-                total = 22
-            ),
-            SectionWeakness(
-                section = "Data Interpretation",
-                wrong = 9,
-                total = 23
-            )
-        ),
-        templates = listOf(
-            TestTemplate(
-                id = "UBA_GMAP",
-                title = "UBA GMAP Mock",
-                companyId = "UBA",
-                company = "UBA",
-                provider = "In-house / MS Forms",
-                sourceUrl = null,
-                defaults = TestDefaults(),
-                sections = emptyList()
-            )
-        ),
-        passMarkPercent = 70
-    )
+    private fun populatedState(correctCount: Int = 78) =
+        HomeUiState(
+            loading = false,
+            lastAttempt =
+                Attempt(
+                    id = "attempt-1",
+                    templateId = "UBA_GMAP",
+                    mode = AttemptMode.MOCK,
+                    company = "UBA",
+                    section = null,
+                    startedAt = 0L,
+                    completedAt = 4_092_000L,
+                    deadlineAt = null,
+                    totalQuestions = 100,
+                    correctCount = correctCount,
+                    status = AttemptStatus.COMPLETED,
+                ),
+            weakSections =
+                listOf(
+                    SectionWeakness(
+                        section = "Numerical Reasoning",
+                        wrong = 10,
+                        total = 22,
+                    ),
+                    SectionWeakness(
+                        section = "Data Interpretation",
+                        wrong = 9,
+                        total = 23,
+                    ),
+                ),
+            templates =
+                listOf(
+                    TestTemplate(
+                        id = "UBA_GMAP",
+                        title = "UBA GMAP Mock",
+                        companyId = "UBA",
+                        company = "UBA",
+                        provider = "In-house / MS Forms",
+                        sourceUrl = null,
+                        defaults = TestDefaults(),
+                        sections = emptyList(),
+                    ),
+                ),
+            passMarkPercent = 70,
+        )
 }

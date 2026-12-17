@@ -31,11 +31,11 @@ import kotlin.math.roundToInt
 fun PackImportScreen(
     state: PackImportState,
     onRetry: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
 ) {
     Surface(
         modifier = modifier.fillMaxSize(),
-        color = MaterialTheme.colorScheme.background
+        color = MaterialTheme.colorScheme.background,
     ) {
         PackImportContent(state = state, onRetry = onRetry)
     }
@@ -44,7 +44,7 @@ fun PackImportScreen(
 @Composable
 internal fun PackImportContent(
     state: PackImportState,
-    onRetry: () -> Unit
+    onRetry: () -> Unit,
 ) {
     when (state) {
         is PackImportState.Failed -> ImportError(onRetry = onRetry)
@@ -59,29 +59,31 @@ private fun ImportProgress(progress: Float) {
     val clamped = progress.coerceIn(0f, 1f)
     val percent = (clamped * 100).roundToInt()
     Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .safeDrawingPadding()
-            .padding(horizontal = 16.dp, vertical = 24.dp),
+        modifier =
+            Modifier
+                .fillMaxSize()
+                .safeDrawingPadding()
+                .padding(horizontal = 16.dp, vertical = 24.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
-        horizontalAlignment = Alignment.CenterHorizontally
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Text(
             text = stringResource(R.string.pack_import_title),
             style = MaterialTheme.typography.headlineSmall,
-            color = MaterialTheme.colorScheme.onSurface
+            color = MaterialTheme.colorScheme.onSurface,
         )
         CircularProgressIndicator(
             progress = { clamped },
-            modifier = Modifier
-                .size(56.dp)
-                .testTag("test_pack_import_progress")
+            modifier =
+                Modifier
+                    .size(56.dp)
+                    .testTag("test_pack_import_progress"),
         )
         Text(
             text = stringResource(R.string.pack_import_progress, percent),
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.testTag("test_pack_import_progress_label")
+            modifier = Modifier.testTag("test_pack_import_progress_label"),
         )
     }
 }
@@ -89,38 +91,41 @@ private fun ImportProgress(progress: Float) {
 @Composable
 private fun ImportError(onRetry: () -> Unit) {
     Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .safeDrawingPadding()
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = 16.dp, vertical = 24.dp),
+        modifier =
+            Modifier
+                .fillMaxSize()
+                .safeDrawingPadding()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp, vertical = 24.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
-        horizontalAlignment = Alignment.CenterHorizontally
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Text(
             text = stringResource(R.string.pack_import_error_title),
             style = MaterialTheme.typography.headlineSmall,
-            color = MaterialTheme.colorScheme.onSurface
+            color = MaterialTheme.colorScheme.onSurface,
         )
         Surface(
-            modifier = Modifier
-                .fillMaxWidth()
-                .testTag("test_pack_import_error"),
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .testTag("test_pack_import_error"),
             shape = MaterialTheme.shapes.medium,
-            color = MaterialTheme.colorScheme.errorContainer
+            color = MaterialTheme.colorScheme.errorContainer,
         ) {
             Text(
                 text = stringResource(R.string.pack_import_error_body),
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onErrorContainer,
-                modifier = Modifier.padding(16.dp)
+                modifier = Modifier.padding(16.dp),
             )
         }
         Button(
             onClick = onRetry,
-            modifier = Modifier
-                .heightIn(min = 48.dp)
-                .testTag("test_pack_import_retry")
+            modifier =
+                Modifier
+                    .heightIn(min = 48.dp)
+                    .testTag("test_pack_import_retry"),
         ) {
             Text(stringResource(R.string.retry))
         }

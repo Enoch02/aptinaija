@@ -15,7 +15,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class AppTopBarTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -27,14 +26,15 @@ class AppTopBarTest {
                 AppTopBar(
                     destination = TopLevelDestination.Home,
                     bookmarkCount = 3,
-                    onBookmarks = { clicked = true }
+                    onBookmarks = { clicked = true },
                 )
             }
         }
 
         composeRule.onNodeWithText("Home").assertIsDisplayed()
         composeRule.onNodeWithText("3").assertIsDisplayed()
-        composeRule.onNodeWithContentDescription("3 saved bookmarks")
+        composeRule
+            .onNodeWithContentDescription("3 saved bookmarks")
             .assertHasClickAction()
             .performClick()
 
@@ -50,13 +50,14 @@ class AppTopBarTest {
                 AppTopBar(
                     destination = TopLevelDestination.Home,
                     bookmarkCount = 0,
-                    onBookmarks = {}
+                    onBookmarks = {},
                 )
             }
         }
 
         composeRule.onNodeWithText("0").assertDoesNotExist()
-        composeRule.onNodeWithContentDescription("Saved Questions")
+        composeRule
+            .onNodeWithContentDescription("Saved Questions")
             .assertHasClickAction()
             .assertIsDisplayed()
     }
@@ -68,7 +69,7 @@ class AppTopBarTest {
                 AppTopBar(
                     destination = TopLevelDestination.Settings,
                     bookmarkCount = 3,
-                    onBookmarks = {}
+                    onBookmarks = {},
                 )
             }
         }
@@ -84,7 +85,7 @@ class AppTopBarTest {
                 AppTopBar(
                     destination = TopLevelDestination.History,
                     bookmarkCount = 3,
-                    onBookmarks = {}
+                    onBookmarks = {},
                 )
             }
         }

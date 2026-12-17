@@ -1,5 +1,6 @@
 package com.enoch02.aptinaija.navigation
 
+import androidx.annotation.Keep
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -14,13 +15,16 @@ data class TestSetupRoute(
     val company: String? = null,
     val section: String? = null,
     val templateId: String? = null,
-    val questionCount: Int? = null
+    val questionCount: Int? = null,
 )
 
 @Serializable
-data class RandomQuizSetupRoute(val questionCount: Int? = null)
+data class RandomQuizSetupRoute(
+    val questionCount: Int? = null,
+)
 
 /** Which setup entry, if any, the test was launched from. */
+@Keep
 @Serializable
 enum class SetupEntry { SHARED, RANDOM_QUIZ, NONE }
 
@@ -30,18 +34,20 @@ data class TestRoute(
     /** Retests have no setup screen, so their Results must not offer "Try again". */
     val hideTryAgain: Boolean = false,
     /** Determines which entry to pop when the test finishes. */
-    val setupEntry: SetupEntry = SetupEntry.SHARED
+    val setupEntry: SetupEntry = SetupEntry.SHARED,
 )
 
 @Serializable
 data class ResultsRoute(
     val attemptId: String,
     /** Retests have no company to rebuild a setup screen from. */
-    val hideTryAgain: Boolean = false
+    val hideTryAgain: Boolean = false,
 )
 
 @Serializable
-data class ReviewRoute(val attemptId: String)
+data class ReviewRoute(
+    val attemptId: String,
+)
 
 @Serializable
 data object WrongAnswersRoute

@@ -18,7 +18,6 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class BookmarksContentTest {
-
     @get:Rule
     val composeRule = createComposeRule()
 
@@ -79,15 +78,16 @@ class BookmarksContentTest {
         var startedPractice = false
         setContent(
             BookmarksUiState(loading = false),
-            onStartPractice = { startedPractice = true }
+            onStartPractice = { startedPractice = true },
         )
 
         composeRule.onNodeWithTag("bookmarks_empty_title").assertIsDisplayed()
         composeRule.onNodeWithText("No bookmarks yet").assertIsDisplayed()
         composeRule.onNodeWithTag("bookmarks_empty_body").assertIsDisplayed()
-        composeRule.onNodeWithText(
-            "Bookmark a question during a test and it will collect here for later review."
-        ).assertIsDisplayed()
+        composeRule
+            .onNodeWithText(
+                "Bookmark a question during a test and it will collect here for later review.",
+            ).assertIsDisplayed()
         composeRule.onNodeWithTag("bookmarks_retest").assertDoesNotExist()
         composeRule.onNodeWithTag("bookmarks_start_practice").performClick()
 
@@ -108,7 +108,7 @@ class BookmarksContentTest {
         onRemove: (String) -> Unit = {},
         onRetest: () -> Unit = {},
         onStartPractice: () -> Unit = {},
-        fontScale: Float = 1f
+        fontScale: Float = 1f,
     ) {
         composeRule.setContent {
             AptiNaijaTheme(fontScale = fontScale) {
@@ -117,35 +117,37 @@ class BookmarksContentTest {
                     onBack = onBack,
                     onRemove = onRemove,
                     onRetest = onRetest,
-                    onStartPractice = onStartPractice
+                    onStartPractice = onStartPractice,
                 )
             }
         }
     }
 
-    private fun populatedState() = BookmarksUiState(
-        loading = false,
-        questions = listOf(
-            Question(
-                id = "b1",
-                company = "UBA GMAP",
-                section = "Numerical",
-                difficulty = Difficulty.MEDIUM,
-                stem = "Profit on 30 units sold at ₦3,200…",
-                options = listOf("₦18,000", "₦21,000", "₦26,000"),
-                answerIndex = 1,
-                explanation = "Profit counts only the units sold."
-            ),
-            Question(
-                id = "b2",
-                company = "SHL-style",
-                section = "Inductive",
-                difficulty = Difficulty.MEDIUM,
-                stem = "Which figure completes the pattern…",
-                options = listOf("A", "B", "C", "D"),
-                answerIndex = 2,
-                explanation = "Look for the rotation rule."
-            )
+    private fun populatedState() =
+        BookmarksUiState(
+            loading = false,
+            questions =
+                listOf(
+                    Question(
+                        id = "b1",
+                        company = "UBA GMAP",
+                        section = "Numerical",
+                        difficulty = Difficulty.MEDIUM,
+                        stem = "Profit on 30 units sold at ₦3,200…",
+                        options = listOf("₦18,000", "₦21,000", "₦26,000"),
+                        answerIndex = 1,
+                        explanation = "Profit counts only the units sold.",
+                    ),
+                    Question(
+                        id = "b2",
+                        company = "SHL-style",
+                        section = "Inductive",
+                        difficulty = Difficulty.MEDIUM,
+                        stem = "Which figure completes the pattern…",
+                        options = listOf("A", "B", "C", "D"),
+                        answerIndex = 2,
+                        explanation = "Look for the rotation rule.",
+                    ),
+                ),
         )
-    )
 }
