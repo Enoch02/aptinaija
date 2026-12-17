@@ -4,10 +4,12 @@ import com.enoch02.aptinaija.data.local.dao.QuestionDao
 import com.enoch02.aptinaija.data.mapper.toDomain
 import com.enoch02.aptinaija.data.pack.QuestionPackImporter
 import com.enoch02.aptinaija.domain.model.CompanySummary
+import com.enoch02.aptinaija.domain.model.PackImportState
 import com.enoch02.aptinaija.domain.model.Question
 import com.enoch02.aptinaija.domain.model.SectionSummary
 import com.enoch02.aptinaija.domain.repository.QuestionRepository
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.map
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -19,6 +21,8 @@ class QuestionRepositoryImpl
         private val questionDao: QuestionDao,
         private val importer: QuestionPackImporter,
     ) : QuestionRepository {
+        override val packImportState: StateFlow<PackImportState> = importer.state
+
         override suspend fun ensurePackImported() = importer.importIfNeeded()
 
         override fun observeCompanies(): Flow<List<CompanySummary>> =

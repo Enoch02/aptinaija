@@ -8,6 +8,7 @@ import com.enoch02.aptinaija.domain.model.AttemptMode
 import com.enoch02.aptinaija.domain.model.AttemptSession
 import com.enoch02.aptinaija.domain.model.CompanySummary
 import com.enoch02.aptinaija.domain.model.Difficulty
+import com.enoch02.aptinaija.domain.model.PackImportState
 import com.enoch02.aptinaija.domain.model.Question
 import com.enoch02.aptinaija.domain.model.SectionScore
 import com.enoch02.aptinaija.domain.model.SectionSummary
@@ -21,6 +22,8 @@ import com.enoch02.aptinaija.domain.repository.QuestionRepository
 import com.enoch02.aptinaija.domain.repository.SettingsRepository
 import com.enoch02.aptinaija.domain.repository.TestRepository
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -244,6 +247,9 @@ class BuildAttemptUseCaseTest {
 
     private class RecordingQuestionRepository : QuestionRepository {
         val queries = mutableListOf<QuestionQuery>()
+
+        override val packImportState: StateFlow<PackImportState> =
+            MutableStateFlow(PackImportState.Ready)
 
         override suspend fun ensurePackImported() = Unit
 
