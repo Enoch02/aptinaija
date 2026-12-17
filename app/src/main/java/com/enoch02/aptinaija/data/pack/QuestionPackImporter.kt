@@ -9,10 +9,15 @@ import com.enoch02.aptinaija.data.local.entity.PackMetadataEntity
 import com.enoch02.aptinaija.data.local.entity.TemplateSectionEntity
 import com.enoch02.aptinaija.data.local.entity.TestTemplateEntity
 import com.enoch02.aptinaija.data.mapper.toEntity
+import com.enoch02.aptinaija.domain.model.PackImportState
 import dagger.hilt.android.qualifiers.ApplicationContext
 import javax.inject.Inject
 import javax.inject.Singleton
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
@@ -33,28 +38,46 @@ class QuestionPackImporter @Inject constructor(
     @Volatile
     private var importedThisProcess = false
 
+    private val _state = MutableStateFlow<PackImportState>(PackImportState.Idle)
+    val state: StateFlow<PackImportState> = _state.asStateFlow()
+
     suspend fun importIfNeeded() {
         if (importedThisProcess) return
         mutex.withLock {
             if (importedThisProcess) return
-            val questionPack = readPack(QUESTION_PACK_ASSET, QuestionPackDto.serializer())
-            val templatePack = readPack(TEMPLATE_PACK_ASSET, TemplatesPackDto.serializer())
-            require(questionPack.schemaVersion == 2 && templatePack.schemaVersion == 2) {
-                "Question and template packs must use schema_version 2"
-            }
-            val existing = metadataDao.get()
+            _state.value = PackImportState.Importing(0f)
+            try {
+                val questionPack = readPack(QUESTION_PACK_ASSET, QuestionPackDto.serializer())
+                _state.value = PackImportState.Importing(0.25f)
+                val templatePack = readPack(TEMPLATE_PACK_ASSET, TemplatesPackDto.serializer())
+                _state.value = PackImportState.Importing(0.5f)
+                require(questionPack.schemaVersion == 2 && templatePack.schemaVersion == 2) {
+                    "Question and template packs must use schema_version 2"
+                }
+                val existing = metadataDao.get()
 
-            val upToDate = existing != null &&
-                existing.schemaVersion == questionPack.schemaVersion &&
-                existing.questionCount == questionPack.questions.size &&
-                existing.templateCount == templatePack.templates.size
-            if (upToDate) {
+                val upToDate = existing != null &&
+                    existing.schemaVersion == questionPack.schemaVersion &&
+                    existing.questionCount == questionPack.questions.size &&
+                    existing.templateCount == templatePack.templates.size
+                if (upToDate) {
+                    importedThisProcess = true
+                    _state.value = PackImportState.Ready
+                    return
+                }
+
+                _state.value = PackImportState.Importing(0.75f)
+                importLocked(questionPack, templatePack)
                 importedThisProcess = true
-                return
+                _state.value = PackImportState.Ready
+            } catch (error: CancellationException) {
+                throw error
+            } catch (error: Exception) {
+                _state.value = PackImportState.Failed(
+                    error.message ?: "Question pack import failed"
+                )
+                throw error
             }
-
-            importLocked(questionPack, templatePack)
-            importedThisProcess = true
         }
     }
 

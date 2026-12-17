@@ -23,10 +23,13 @@ import androidx.navigation.toRoute
 import com.enoch02.aptinaija.core.designsystem.AptiNaijaTheme
 import com.enoch02.aptinaija.domain.model.AppThemeMode
 import com.enoch02.aptinaija.domain.model.AttemptMode
+import com.enoch02.aptinaija.domain.model.PackImportState
 import com.enoch02.aptinaija.feature.bookmarks.BookmarksScreen
 import com.enoch02.aptinaija.feature.companies.CompaniesScreen
 import com.enoch02.aptinaija.feature.history.HistoryScreen
 import com.enoch02.aptinaija.feature.home.HomeScreen
+import com.enoch02.aptinaija.feature.packimport.PackImportScreen
+import com.enoch02.aptinaija.feature.packimport.PackImportViewModel
 import com.enoch02.aptinaija.feature.randomquiz.RandomQuizSetupScreen
 import com.enoch02.aptinaija.feature.results.ResultsScreen
 import com.enoch02.aptinaija.feature.review.ReviewScreen
@@ -47,6 +50,9 @@ fun AptiNaijaApp(navController: NavHostController = rememberNavController()) {
         )
     val settings by settingsViewModel.settings.collectAsStateWithLifecycle()
 
+    val importViewModel: PackImportViewModel = hiltViewModel()
+    val importState by importViewModel.state.collectAsStateWithLifecycle()
+
     val shellViewModel: AppShellViewModel = hiltViewModel()
     val bookmarkCount by shellViewModel.bookmarkCount.collectAsStateWithLifecycle()
 
@@ -65,30 +71,37 @@ fun AptiNaijaApp(navController: NavHostController = rememberNavController()) {
         fontScale = settings.fontScale,
         highContrast = settings.highContrast
     ) {
-        Scaffold(
-            contentWindowInsets = WindowInsets(0, 0, 0, 0),
-            topBar = {
-                topLevelDestination?.let { destination ->
-                    AppTopBar(
-                        destination = destination,
-                        bookmarkCount = bookmarkCount,
-                        onBookmarks = { navController.navigate(BookmarksRoute) }
-                    )
-                }
-            },
-            bottomBar = {
-                if (topLevelDestination != null) {
-                    AppNavigationBar(
-                        currentDestination = currentDestination,
-                        onNavigate = navController::navigateToTopLevel
-                    )
-                }
-            }
-        ) { innerPadding ->
-            AptiNaijaNavHost(
-                navController = navController,
-                modifier = Modifier.padding(innerPadding)
+        if (importState != PackImportState.Ready) {
+            PackImportScreen(
+                state = importState,
+                onRetry = importViewModel::retry
             )
+        } else {
+            Scaffold(
+                contentWindowInsets = WindowInsets(0, 0, 0, 0),
+                topBar = {
+                    topLevelDestination?.let { destination ->
+                        AppTopBar(
+                            destination = destination,
+                            bookmarkCount = bookmarkCount,
+                            onBookmarks = { navController.navigate(BookmarksRoute) }
+                        )
+                    }
+                },
+                bottomBar = {
+                    if (topLevelDestination != null) {
+                        AppNavigationBar(
+                            currentDestination = currentDestination,
+                            onNavigate = navController::navigateToTopLevel
+                        )
+                    }
+                }
+            ) { innerPadding ->
+                AptiNaijaNavHost(
+                    navController = navController,
+                    modifier = Modifier.padding(innerPadding)
+                )
+            }
         }
     }
 }

@@ -161,4 +161,9 @@
     <string name="attempt_empty">This attempt has no questions.</string>
     <string name="settings_open_source_licenses">Open source acknowledgements</string>
     <string name="settings_open_source_licenses_subtitle">Credits for the libraries used in this app</string>
+    <string name="pack_import_title">Loading question bank</string>
+    <string name="pack_import_progress">Loading questions… %1$d%%</string>
+    <string name="pack_import_error_title">Couldn’t load the question bank</string>
+    <string name="pack_import_error_body">The bundled question pack couldn’t be read. Try again. If this keeps happening, reinstall the app.</string>
+    <string name="retry">Retry</string>
 </resources>

@@ -6,14 +6,18 @@ import com.enoch02.aptinaija.domain.model.Attempt
 import com.enoch02.aptinaija.domain.model.AttemptItem
 import com.enoch02.aptinaija.domain.model.AttemptSession
 import com.enoch02.aptinaija.domain.model.CompanySummary
+import com.enoch02.aptinaija.domain.model.PackImportState
 import com.enoch02.aptinaija.domain.model.Question
 import com.enoch02.aptinaija.domain.model.SectionScore
 import com.enoch02.aptinaija.domain.model.SectionSummary
 import com.enoch02.aptinaija.domain.model.SectionWeakness
 import com.enoch02.aptinaija.domain.model.TestTemplate
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.StateFlow
 
 interface QuestionRepository {
+    val packImportState: StateFlow<PackImportState>
+
     suspend fun ensurePackImported()
     fun observeCompanies(): Flow<List<CompanySummary>>
     fun observeSections(company: String): Flow<List<SectionSummary>>
